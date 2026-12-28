@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Vish Contractors — Architectural Woodwork, Doors &amp; Turnkey Interiors</title>
+  <meta name="description" content="Vish Contractors, led by Sanjay Vishwakarma — precision architectural woodwork, high-rise door & frame execution, custom furniture, and turnkey interior contracting across Mumbai & MMR." />
+  <meta property="og:title" content="Vish Contractors — Precision Woodwork &amp; Turnkey Contracting" />
+  <meta property="og:description" content="Trusted execution partner for residential towers, commercial fit-outs, custom doors & frames, and bespoke interiors." />
+  <meta property="og:image" content="./icons/logo.png" />
+  <meta name="theme-color" content="#0B1933" />
+  <link rel="icon" href="./icons/logo.png" type="image/png" />
+  <link rel="apple-touch-icon" href="./icons/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #0B1933;
+      --navy-mid: #162B52;
+      --navy-soft: #EEF3FA;
+      --gold: #C8942A;
+      --gold-light: #F3D17A;
+      --gold-tint: #FDF8EC;
+      --ink: #0F172A;
+      --muted: #526076;
+      --bg: #F7F8FB;
+      --card: #FFFFFF;
+      --border: #E2E8F0;
+      --green: #127B52;
+      --radius: 16px;
+      --shadow: 0 12px 32px rgba(11, 25, 51, 0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container { width: 100%; max-width: 1160px; margin: 0 auto; padding: 0 20px; }
+
+    /* Top Nav */
+    .topbar {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(11, 25, 51, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .topbar-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 16px; min-height: 68px;
+    }
+    .brand {
+      display: flex; align-items: center; gap: 12px;
+      text-decoration: none; color: #fff;
+    }
+    .brand-logo {
+      width: 42px; height: 42px; border-radius: 11px; object-fit: cover;
+      border: 1.5px solid rgba(243, 209, 122, 0.45);
+      background: #fff;
+    }
+    .brand-name {
+      font-weight: 800; font-size: 1.05rem; letter-spacing: 0.01em; line-height: 1.15;
+    }
+    .brand-sub {
+      font-size: 0.71rem; color: var(--gold-light); font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase;
+    }
+    .nav-links {
+      display: flex; align-items: center; gap: 22px;
+    }
+    .nav-links a {
+      color: rgba(255, 255, 255, 0.85); text-decoration: none;
+      font-size: 0.86rem; font-weight: 600; transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--gold-light); }
+    .nav-cta {
+      padding: 9px 16px; border-radius: 999px;
+      background: linear-gradient(135deg, #D9A538, #B8801C);
+      color: #fff !important; font-weight: 700 !important;
+      box-shadow: 0 4px 14px rgba(200, 148, 42, 0.35);
+    }
+
+    @media (max-width: 767px) {
+      .nav-links a:not(.nav-cta) { display: none; }
+    }
+
+    /* Hero */
+    .hero {
+      background: radial-gradient(circle at 82% 20%, rgba(200, 148, 42, 0.18), transparent 45%),
+                  linear-gradient(145deg, #09152B 0%, #12264B 55%, #0D1E3C 100%);
+      color: #fff;
+      padding: 64px 0 72px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-grid {
+      display: grid; grid-template-columns: 1.25fr 0.9fr; gap: 36px; align-items: center;
+    }
+    @media (max-width: 900px) {
+      .hero { padding: 44px 0 52px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 28px; }
+    }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 5px 12px; border-radius: 999px;
+      background: rgba(200, 148, 42, 0.16);
+      border: 1px solid rgba(243, 209, 122, 0.35);
+      color: var(--gold-light); font-size: 0.74rem; font-weight: 700;
+      letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 16px;
+    }
+    .hero h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(2.25rem, 4.8vw, 3.65rem);
+      font-weight: 700; line-height: 1.06; margin-bottom: 16px;
+      letter-spacing: -0.01em;
+    }
+    .hero h1 span { color: var(--gold-light); }
+    .hero-lead {
+      font-size: 1.02rem; color: rgba(255, 255, 255, 0.84);
+      max-width: 58ch; margin-bottom: 26px;
+    }
+    .hero-actions {
+      display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px;
+    }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 22px; border-radius: 12px; font-weight: 700; font-size: 0.9rem;
+      text-decoration: none; border: 0; cursor: pointer; transition: transform 0.18s, box-shadow 0.18s;
+      font-family: inherit;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-gold {
+      background: linear-gradient(135deg, #D9A538, #B8801C); color: #fff;
+      box-shadow: 0 8px 22px rgba(200, 148, 42, 0.32);
+    }
+    .btn-outline-light {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.25); color: #fff;
+    }
+    .btn-navy {
+      background: var(--navy); color: #fff;
+      box-shadow: 0 6px 18px rgba(11, 25, 51, 0.2);
+    }
+    .btn-ghost {
+      background: var(--navy-soft); color: var(--navy); border: 1px solid #CBD8EB;
+    }
+
+    .trust-strip {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px;
+      padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .trust-item strong {
+      display: block; font-size: 1.35rem; font-weight: 800; color: var(--gold-light);
+    }
+    .trust-item span { font-size: 0.78rem; color: rgba(255, 255, 255, 0.75); }
+
+    .hero-card {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 20px; padding: 24px;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.25);
+    }
+    .hero-card-head {
+      display: flex; align-items: center; gap: 14px; margin-bottom: 18px;
+      padding-bottom: 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .hero-card-head img {
+      width: 56px; height: 56px; border-radius: 14px; object-fit: cover;
+      border: 1.5px solid var(--gold-light); background: #fff;
+    }
+    .spec-list { display: flex; flex-direction: column; gap: 12px; }
+    .spec-row {
+      display: flex; align-items: flex-start; gap: 10px; font-size: 0.86rem;
+      color: rgba(255, 255, 255, 0.9);
+    }
+    .spec-dot {
+      width: 22px; height: 22px; border-radius: 7px; flex-shrink: 0;
+      background: rgba(200, 148, 42, 0.22); color: var(--gold-light);
+      display: inline-flex; align-items: center; justify-content: center; font-size: 0.75rem; font-weight: 800;
+    }
+
+    /* Sections */
+    section { padding: 64px 0; }
+    .sec-alt { background: #FFFFFF; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .sec-head { margin-bottom: 30px; }
+    .sec-kicker {
+      font-size: 0.75rem; font-weight: 800; text-transform: uppercase;
+      letter-spacing: 0.08em; color: var(--gold); margin-bottom: 6px;
+    }
+    .sec-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(1.85rem, 3.2vw, 2.5rem); font-weight: 700; color: var(--navy); line-height: 1.15;
+    }
+    .sec-sub { color: var(--muted); font-size: 0.94rem; max-width: 62ch; margin-top: 6px; }
+
+    /* Capabilities */
+    .grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+    @media (max-width: 960px) { .grid-4, .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 640px) { .grid-4, .grid-3, .grid-2 { grid-template-columns: 1fr; } }
+
+    .cap-card {
+      background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 22px; box-shadow: 0 4px 16px rgba(11, 25, 51, 0.04);
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .cap-card:hover { transform: translateY(-3px); border-color: #CBD5E1; }
+    .cap-ico {
+      width: 44px; height: 44px; border-radius: 12px;
+      background: var(--navy-soft); color: var(--navy);
+      display: flex; align-items: center; justify-content: center; font-size: 1.3rem; margin-bottom: 14px;
+    }
+    .cap-card h3 { font-size: 1.02rem; font-weight: 800; color: var(--navy); margin-bottom: 6px; }
+    .cap-card p { font-size: 0.85rem; color: var(--muted); }
+
+    /* Filter Pills & Project Cards */
+    .filter-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+    .pill {
+      padding: 7px 15px; border-radius: 999px; font-size: 0.8rem; font-weight: 700;
+      border: 1px solid var(--border); background: #fff; color: var(--muted);
+      cursor: pointer; font-family: inherit; transition: all 0.18s;
+    }
+    .pill.active {
+      background: var(--navy); color: #fff; border-color: var(--navy);
+    }
+
+    .proj-card {
+      background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+      overflow: hidden; box-shadow: var(--shadow); cursor: pointer;
+      display: flex; flex-direction: column; transition: transform 0.22s;
+    }
+    .proj-card:hover { transform: translateY(-4px); }
+    .proj-thumb {
+      height: 196px; position: relative; overflow: hidden;
+      background: linear-gradient(135deg, #102447, #1E3B6E);
+      display: flex; align-items: center; justify-content: center; color: #fff;
+    }
+    .proj-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .proj-badge {
+      position: absolute; top: 12px; left: 12px;
+      padding: 4px 10px; border-radius: 999px; font-size: 0.7rem; font-weight: 800;
+      background: rgba(11, 25, 51, 0.84); color: var(--gold-light);
+      backdrop-filter: blur(6px);
+    }
+    .proj-status {
+      position: absolute; top: 12px; right: 12px;
+      padding: 4px 10px; border-radius: 999px; font-size: 0.7rem; font-weight: 800;
+      background: rgba(18, 123, 82, 0.9); color: #fff;
+    }
+    .proj-body { padding: 18px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+    .proj-title { font-size: 1.04rem; font-weight: 800; color: var(--navy); }
+    .proj-meta { font-size: 0.78rem; font-weight: 600; color: var(--gold); }
+    .proj-desc { font-size: 0.84rem; color: var(--muted); }
+    .proj-foot {
+      margin-top: auto; padding-top: 10px; border-top: 1px dashed var(--border);
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 0.78rem; font-weight: 700; color: var(--navy);
+    }
+
+    /* Process */
+    .step-card {
+      background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 22px; position: relative;
+    }
+    .step-num {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 2.1rem; font-weight: 700; color: var(--gold); line-height: 1; margin-bottom: 8px;
+    }
+    .step-card h3 { font-size: 1rem; font-weight: 800; color: var(--navy); margin-bottom: 6px; }
+    .step-card p { font-size: 0.84rem; color: var(--muted); }
+
+    /* Contact */
+    .contact-wrap {
+      background: linear-gradient(145deg, #0B1933, #152D58);
+      color: #fff; border-radius: 22px; padding: 34px;
+      display: grid; grid-template-columns: 1fr 1.05fr; gap: 28px; align-items: start;
+      box-shadow: 0 24px 48px rgba(11, 25, 51, 0.18);
+    }
+    @media (max-width: 820px) {
+      .contact-wrap { grid-template-columns: 1fr; padding: 24px; }
+    }
+    .form-box {
+      background: #fff; color: var(--ink); border-radius: 16px; padding: 22px;
+      display: flex; flex-direction: column; gap: 12px;
+    }
+    .f-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    @media (max-width: 560px) { .f-row { grid-template-columns: 1fr; } }
+    .f-lbl { display: block; font-size: 0.75rem; font-weight: 700; color: var(--navy); margin-bottom: 4px; }
+    .f-inp {
+      width: 100%; padding: 10px 12px; border-radius: 10px; border: 1px solid #CBD5E1;
+      font-family: inherit; font-size: 0.88rem; outline: none;
+    }
+    .f-inp:focus { border-color: var(--gold); box-shadow: 0 0 0 3px rgba(200, 148, 42, 0.16); }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed; inset: 0; z-index: 500;
+      background: rgba(8, 17, 36, 0.75); backdrop-filter: blur(6px);
+      display: none; align-items: center; justify-content: center; padding: 16px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-card {
+      background: #fff; border-radius: 18px; max-width: 620px; width: 100%;
+      overflow: hidden; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+      max-height: 90vh; display: flex; flex-direction: column;
+    }
+    .modal-body { padding: 20px; overflow-y: auto; }
+
+    footer {
+      background: #071124; color: rgba(255, 255, 255, 0.72);
+      padding: 28px 0; font-size: 0.82rem;
+    }
+    .foot-inner {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand">
+        <img src="./icons/logo.png" alt="Vish Contractors Logo" class="brand-logo" />
+        <div>
+          <div class="brand-name">Vish Contractors</div>
+          <div class="brand-sub">Woodwork &amp; Turnkey Interiors</div>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#standards">Quality Process</a>
+        <a href="#contact" class="nav-cta">Request Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Trusted Contracting Partner • Mumbai &amp; MMR</div>
+          <h1>Precision <span>Woodwork</span>, High-Rise Doors &amp; Complete Interiors.</h1>
+          <p class="hero-lead">
+            Led by <strong>Sanjay Vishwakarma</strong>, Vish Contractors delivers dependable, builder-grade carpentry execution — from multi-floor residential door &amp; frame installations to bespoke home &amp; office interiors.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-gold">Request Site Visit / Quote</a>
+            <a href="#projects" class="btn btn-outline-light">View Executed Work</a>
+          </div>
+          <div class="trust-strip">
+            <div class="trust-item">
+              <strong id="statProjects">650+</strong>
+              <span>Doors &amp; Frames Tracked</span>
+            </div>
+            <div class="trust-item">
+              <strong>3-Stage</strong>
+              <span>Verified Quality Checks</span>
+            </div>
+            <div class="trust-item">
+              <strong>On-Time</strong>
+              <span>Builder Handover Focus</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-card">
+          <div class="hero-card-head">
+            <img src="./icons/logo.png" alt="Vish Contractors Emblem" />
+            <div>
+              <div style="font-weight:800;font-size:1.05rem;">Sanjay Vishwakarma</div>
+              <div style="font-size:0.78rem;color:var(--gold-light);font-weight:600;">Principal Contractor • Vish Contractors</div>
+            </div>
+          </div>
+          <div class="spec-list">
+            <div class="spec-row">
+              <span class="spec-dot">✓</span>
+              <span><strong>Multi-Floor Builder Execution:</strong> Main, bedroom &amp; bathroom doors, frames, locks, handles &amp; hardware with floor-wise progress tracking.</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-dot">✓</span>
+              <span><strong>Turnkey Residential &amp; Office Fit-Outs:</strong> Modular kitchens, custom wardrobes, paneling, false ceiling &amp; workstations.</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-dot">✓</span>
+              <span><strong>Zero-Surprise Accountability:</strong> Every stage personally inspected and verified before handover.</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker">Core Capabilities</div>
+          <h2 class="sec-title">Built for Builders, Architects &amp; Homeowners</h2>
+          <p class="sec-sub">Structured team execution for large residential towers as well as detail-focused custom residential interiors.</p>
+        </div>
+        <div class="grid-4">
+          <article class="cap-card">
+            <div class="cap-ico">🚪</div>
+            <h3>High-Rise Doors &amp; Frames</h3>
+            <p>End-to-end frame fixing, flush/laminated/teak door hanging, mortise locks, hinges, handles, and tower-wise handover.</p>
+          </article>
+          <article class="cap-card">
+            <div class="cap-ico">🛋️</div>
+            <h3>Turnkey Home Interiors</h3>
+            <p>Complete apartment carpentry including wardrobes, beds, TV units, mandirs, storage lofts, and veneer/laminate finishing.</p>
+          </article>
+          <article class="cap-card">
+            <div class="cap-ico">🍳</div>
+            <h3>Modular &amp; Custom Kitchens</h3>
+            <p>Marine-ply &amp; HDHMR kitchen carcasses, soft-close hardware, tall pantry units, and precision site fitting.</p>
+          </article>
+          <article class="cap-card">
+            <div class="cap-ico">🏢</div>
+            <h3>Commercial &amp; Office Fit-Outs</h3>
+            <p>Executive cabins, conference tables, acoustic wall paneling, reception desks, and fast-track commercial woodwork.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="sec-alt">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker">Portfolio Showcase</div>
+          <h2 class="sec-title">Selected Site &amp; Craft Highlights</h2>
+          <p class="sec-sub">Click any project card to inspect scope details. Connect a Google Sheet in 1 click to publish new site photos anytime.</p>
+        </div>
+
+        <div class="filter-row" id="projFilters">
+          <button type="button" class="pill active" onclick="setProjFilter('ALL', this)">All Work</button>
+          <button type="button" class="pill" onclick="setProjFilter('Doors & Frames', this)">Doors &amp; Frames</button>
+          <button type="button" class="pill" onclick="setProjFilter('Turnkey Interiors', this)">Turnkey Interiors</button>
+          <button type="button" class="pill" onclick="setProjFilter('Custom Furniture', this)">Custom Furniture</button>
+        </div>
+
+        <div class="grid-3" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <section id="standards">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker">Execution Discipline</div>
+          <h2 class="sec-title">How Vish Contractors Guarantees Finish</h2>
+          <p class="sec-sub">A disciplined site workflow trusted by builders and families alike.</p>
+        </div>
+        <div class="grid-3">
+          <div class="step-card">
+            <div class="step-num">01</div>
+            <h3>Site Measurement &amp; Rate Clarity</h3>
+            <p>Transparent scope breakdown across rooms, floors, hardware, and material specifications before work starts.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">02</div>
+            <h3>Skilled Karigar Deployment</h3>
+            <p>Dedicated specialist teams for frames, door fitting, laminates, and fine finishing — tracked daily on site.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">03</div>
+            <h3>Principal Inspection &amp; Handover</h3>
+            <p>Every door, lock, alignment, and laminate edge is personally verified by Sanjay Vishwakarma prior to client handover.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="sec-alt" style="display:none;">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker">Client Trust</div>
+          <h2 class="sec-title">What Builders &amp; Clients Say</h2>
+        </div>
+        <div class="grid-3" id="testimonialsGrid"></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="contact-wrap">
+          <div>
+            <div class="eyebrow" style="margin-bottom:12px;">Direct Contact</div>
+            <h2 class="sec-title" style="color:#fff;margin-bottom:12px;">Discuss Your Upcoming Site or Home Interior</h2>
+            <p style="color:rgba(255,255,255,0.82);font-size:0.94rem;margin-bottom:22px;">
+              Share your building or apartment scope for a prompt site inspection and itemized quotation from Vish Contractors.
+            </p>
+            <div id="directContactBtns" style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px;"></div>
+            <div style="font-size:0.82rem;color:rgba(255,255,255,0.72);">
+              📍 Service Area: <strong style="color:#fff;" id="cityLabel">Mumbai &amp; MMR</strong><br />
+              👷 Principal Contractor: <strong style="color:#fff;">Sanjay Vishwakarma</strong>
+            </div>
+          </div>
+
+          <form class="form-box" onsubmit="submitInquiry(event)">
+            <div style="font-weight:800;font-size:1.05rem;color:var(--navy);">Send Project Inquiry</div>
+            <div class="f-row">
+              <div>
+                <label class="f-lbl" for="qName">Your Name *</label>
+                <input id="qName" class="f-inp" type="text" placeholder="Builder / Architect / Owner" required />
+              </div>
+              <div>
+                <label class="f-lbl" for="qPhone">Phone / WhatsApp *</label>
+                <input id="qPhone" class="f-inp" type="tel" placeholder="+91 98..." required />
+              </div>
+            </div>
+            <div class="f-row">
+              <div>
+                <label class="f-lbl" for="qType">Work Type *</label>
+                <select id="qType" class="f-inp">
+                  <option>High-Rise Doors &amp; Frames</option>
+                  <option>Full Home Interior / Carpentry</option>
+                  <option>Modular Kitchen &amp; Wardrobes</option>
+                  <option>Commercial / Office Fit-Out</option>
+                </select>
+              </div>
+              <div>
+                <label class="f-lbl" for="qLocation">Site Location *</label>
+                <input id="qLocation" class="f-inp" type="text" placeholder="e.g. Andheri, Borivali, Bandra" required />
+              </div>
+            </div>
+            <div>
+              <label class="f-lbl" for="qMsg">Project Scope / Quantity</label>
+              <textarea id="qMsg" class="f-inp" rows="3" placeholder="e.g. 2 BHK full woodwork or 300+ doors & frames..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-gold" id="qSubmitBtn" style="width:100%;">Send Inquiry →</button>
+            <div id="qStatus" style="font-size:0.8rem;font-weight:700;color:var(--green);display:none;"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container foot-inner">
+      <div>© <span id="yr"></span> <strong>Vish Contractors</strong> — Architectural Woodwork &amp; Interior Execution.</div>
+      <div>Managed by Sanjay Vishwakarma &amp; Family</div>
+    </div>
+  </footer>
+
+  <div id="projModal" class="modal-backdrop" onclick="if(event.target===this) closeProjModal()">
+    <div class="modal-card">
+      <div id="pmImg" style="height:240px;background:linear-gradient(135deg,#0B1933,#1E3A6E);display:flex;align-items:center;justify-content:center;color:#fff;position:relative;overflow:hidden;"></div>
+      <div class="modal-body">
+        <div id="pmMeta" style="font-size:0.78rem;font-weight:800;color:var(--gold);text-transform:uppercase;letter-spacing:0.05em;"></div>
+        <h3 id="pmTitle" style="font-size:1.35rem;font-weight:800;color:var(--navy);margin:4px 0 8px;"></h3>
+        <p id="pmDesc" style="font-size:0.9rem;color:var(--muted);margin-bottom:14px;"></p>
+        <div id="pmScope" style="padding:12px;border-radius:12px;background:var(--navy-soft);font-size:0.84rem;font-weight:600;color:var(--navy);margin-bottom:16px;"></div>
+        <div style="display:flex;justify-content:flex-end;gap:10px;">
+          <button type="button" class="btn btn-ghost" onclick="closeProjModal()">Close</button>
+          <a href="#contact" class="btn btn-gold" onclick="closeProjModal()">Request Similar Work</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const PORTFOLIO_CONFIG = {
+      businessName: 'Vish Contractors',
+      ownerName: 'Sanjay Vishwakarma',
+      phoneDisplay: '',
+      whatsappNumber: '',
+      city: 'Mumbai & MMR',
+      sheetsCmsUrl: ''
+    };
+
+    const DEFAULT_PROJECTS = [
+      {
+        id: 'p1',
+        title: 'Multi-Tower Residential Door & Frame Execution',
+        category: 'Doors & Frames',
+        location: 'Andheri, Mumbai',
+        scope: '652+ Doors • Main, Bedroom & Bathroom Doors + Frames + Hardware',
+        status: 'Ongoing',
+        year: '2026',
+        imageUrl: '',
+        summary: 'High-precision floor-by-floor door frame installation, door hanging, lock mortising, and multi-stage quality verification across an entire residential development.'
+      },
+      {
+        id: 'p2',
+        title: 'Luxury Apartment Complete Carpentry & Wardrobes',
+        category: 'Turnkey Interiors',
+        location: 'Western Suburbs, Mumbai',
+        scope: 'Full Residence Woodwork • Wardrobes, Beds, Paneling & Lofts',
+        status: 'Completed',
+        year: '2026',
+        imageUrl: '',
+        summary: 'Bespoke floor-to-ceiling wardrobes, fluted wood accent paneling, concealed storage beds, and clean laminate edge-banding executed to architectural drawings.'
+      },
+      {
+        id: 'p3',
+        title: 'Modern Marine-Ply Modular Kitchen & Pantry',
+        category: 'Custom Furniture',
+        location: 'Mumbai Metropolitan Region',
+        scope: 'Kitchen Carcass, Tall Units, Soft-Close Channels & Finishing',
+        status: 'Completed',
+        year: '2025',
+        imageUrl: '',
+        summary: 'Moisture-resistant marine ply & HDHMR cabinetry fitted with precision alignment, under-counter drawers, and durable hardware.'
+      }
+    ];
+
+    let state = {
+      filter: 'ALL',
+      projects: [...DEFAULT_PROJECTS],
+      testimonials: [],
+      config: { ...PORTFOLIO_CONFIG }
+    };
+
+    function escapeHTML(s) {
+      return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+
+    function catIcon(cat) {
+      if (cat === 'Doors & Frames') return '🚪';
+      if (cat === 'Turnkey Interiors') return '🛋️';
+      return '🪵';
+    }
+
+    function setProjFilter(cat, btn) {
+      state.filter = cat;
+      document.querySelectorAll('#projFilters .pill').forEach(p => p.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      renderProjects();
+    }
+
+    function renderProjects() {
+      const grid = document.getElementById('projectsGrid');
+      if (!grid) return;
+      const list = state.filter === 'ALL'
+        ? state.projects
+        : state.projects.filter(p => p.category === state.filter);
+      grid.innerHTML = list.map(p => `
+        <article class="proj-card" onclick="openProjModal('${escapeHTML(p.id)}')">
+          <div class="proj-thumb">
+            ${p.imageUrl ? `<img src="${escapeHTML(p.imageUrl)}" alt="${escapeHTML(p.title)}" loading="lazy" />` : `<div style="text-align:center;padding:18px;"><div style="font-size:2.4rem;margin-bottom:6px;">${catIcon(p.category)}</div><div style="font-size:0.78rem;letter-spacing:0.06em;text-transform:uppercase;color:var(--gold-light);font-weight:700;">${escapeHTML(p.category)}</div></div>`}
+            <span class="proj-badge">${escapeHTML(p.category)}</span>
+            ${p.status ? `<span class="proj-status">${escapeHTML(p.status)}</span>` : ''}
+          </div>
+          <div class="proj-body">
+            <div class="proj-meta">${escapeHTML(p.location)}${p.year ? ' • ' + escapeHTML(p.year) : ''}</div>
+            <h3 class="proj-title">${escapeHTML(p.title)}</h3>
+            <p class="proj-desc">${escapeHTML(p.summary)}</p>
+            <div class="proj-foot">
+              <span>${escapeHTML(p.scope.split('•')[0].trim())}</span>
+              <span>View Details →</span>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function renderTestimonials() {
+      const sec = document.getElementById('testimonials');
+      const grid = document.getElementById('testimonialsGrid');
+      if (!sec || !grid) return;
+      if (!state.testimonials.length) {
+        sec.style.display = 'none';
+        return;
+      }
+      sec.style.display = 'block';
+      grid.innerHTML = state.testimonials.map(t => `
+        <div class="cap-card">
+          <div style="font-size:1.5rem;color:var(--gold);line-height:1;margin-bottom:8px;">“</div>
+          <p style="font-size:0.88rem;color:var(--ink);margin-bottom:14px;">${escapeHTML(t.quote)}</p>
+          <div style="font-weight:800;font-size:0.86rem;color:var(--navy);">${escapeHTML(t.clientName)}</div>
+          <div style="font-size:0.75rem;color:var(--muted);">${escapeHTML(t.role)}${t.project ? ' • ' + escapeHTML(t.project) : ''}</div>
+        </div>
+      `).join('');
+    }
+
+    function renderContactButtons() {
+      const wrap = document.getElementById('directContactBtns');
+      const cityEl = document.getElementById('cityLabel');
+      if (cityEl) cityEl.textContent = state.config.city || 'Mumbai & MMR';
+      if (!wrap) return;
+      const btns = [];
+      if (state.config.phoneDisplay) {
+        const tel = state.config.phoneDisplay.replace(/[^+\d]/g, '');
+        btns.push(`<a href="tel:${escapeHTML(tel)}" class="btn btn-gold">📞 Call ${escapeHTML(state.config.phoneDisplay)}</a>`);
+      }
+      if (state.config.whatsappNumber) {
+        const wa = state.config.whatsappNumber.replace(/\D/g, '');
+        btns.push(`<a href="https://wa.me/${escapeHTML(wa)}" target="_blank" rel="noopener" class="btn btn-outline-light">💬 WhatsApp Now</a>`);
+      }
+      wrap.innerHTML = btns.join('');
+    }
+
+    function openProjModal(id) {
+      const p = state.projects.find(x => x.id === id);
+      if (!p) return;
+      const imgBox = document.getElementById('pmImg');
+      imgBox.innerHTML = p.imageUrl
+        ? `<img src="${escapeHTML(p.imageUrl)}" alt="${escapeHTML(p.title)}" style="width:100%;height:100%;object-fit:cover;" />`
+        : `<div style="text-align:center;"><div style="font-size:3rem;">${catIcon(p.category)}</div><div style="font-size:0.82rem;color:var(--gold-light);font-weight:700;margin-top:6px;">${escapeHTML(p.category)}</div></div>`;
+      document.getElementById('pmMeta').textContent = `${p.location}${p.year ? ' • ' + p.year : ''}${p.status ? ' • ' + p.status : ''}`;
+      document.getElementById('pmTitle').textContent = p.title;
+      document.getElementById('pmDesc').textContent = p.summary;
+      document.getElementById('pmScope').textContent = p.scope;
+      document.getElementById('projModal').classList.add('open');
+    }
+
+    function closeProjModal() {
+      document.getElementById('projModal').classList.remove('open');
+    }
+
+    async function submitInquiry(e) {
+      e.preventDefault();
+      const name = document.getElementById('qName').value.trim();
+      const phone = document.getElementById('qPhone').value.trim();
+      const projectType = document.getElementById('qType').value;
+      const location = document.getElementById('qLocation').value.trim();
+      const message = document.getElementById('qMsg').value.trim();
+      const statusEl = document.getElementById('qStatus');
+      const btn = document.getElementById('qSubmitBtn');
+
+      if (state.config.sheetsCmsUrl) {
+        btn.disabled = true;
+        btn.textContent = 'Sending...';
+        try {
+          await fetch(state.config.sheetsCmsUrl, {
+            method: 'POST',
+            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+            body: JSON.stringify({ action: 'submitLead', name, phone, projectType, location, message })
+          });
+        } catch (_) {}
+        btn.disabled = false;
+        btn.textContent = 'Send Inquiry →';
+      }
+
+      if (state.config.whatsappNumber) {
+        const wa = state.config.whatsappNumber.replace(/\D/g, '');
+        const txt = `Hello Sanjay ji, I would like a quote from Vish Contractors.\nName: ${name}\nPhone: ${phone}\nWork: ${projectType}\nLocation: ${location}\nScope: ${message || 'Site visit needed'}`;
+        window.open(`https://wa.me/${wa}?text=${encodeURIComponent(txt)}`, '_blank', 'noopener');
+      }
+
+      statusEl.style.display = 'block';
+      statusEl.textContent = state.config.whatsappNumber || state.config.sheetsCmsUrl
+        ? 'Thank you! Your inquiry has been recorded.'
+        : 'Thank you! Inquiry prepared (connect WhatsApp/Sheet URL in PORTFOLIO_CONFIG to send directly).';
+      e.target.reset();
+    }
+
+    async function loadCmsData() {
+      if (!state.config.sheetsCmsUrl) return;
+      try {
+        const sep = state.config.sheetsCmsUrl.includes('?') ? '&' : '?';
+        const res = await fetch(`${state.config.sheetsCmsUrl}${sep}_t=${Date.now()}`, { cache: 'no-store' });
+        const j = await res.json();
+        if (j && j.status === 'ok') {
+          if (Array.isArray(j.projects) && j.projects.length > 0) state.projects = j.projects;
+          if (Array.isArray(j.testimonials) && j.testimonials.length > 0) state.testimonials = j.testimonials;
+          if (j.config && typeof j.config === 'object') {
+            state.config = { ...state.config, ...j.config };
+          }
+          renderProjects();
+          renderTestimonials();
+          renderContactButtons();
+        }
+      } catch (_) {}
+    }
+
+    document.getElementById('yr').textContent = new Date().getFullYear();
+    renderProjects();
+    renderTestimonials();
+    renderContactButtons();
+    loadCmsData();
+  </script>
+</body>
+</html>
