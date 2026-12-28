@@ -14,7 +14,7 @@
   <link rel="apple-touch-icon" href="./icons/logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
       --bg: #05070B;
@@ -26,6 +26,7 @@
       --gold: linear-gradient(135deg, #FAEBBE 0%, #D8AF5A 52%, #9C7228 100%);
       --line: rgba(216, 175, 90, 0.22);
       --disp: 'Cinzel', Georgia, serif;
+      --script: 'Great Vibes', cursive;
       --sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
     }
 
@@ -138,6 +139,11 @@
       font-weight: 800; line-height: 1.06; letter-spacing: 0.04em;
       background: var(--gold); -webkit-background-clip: text; -webkit-text-fill-color: transparent;
       margin-bottom: 8px;
+    }
+    .script-acc {
+      font-family: var(--script); font-weight: 400; font-size: 1.24em;
+      letter-spacing: 0.01em; text-transform: none; display: inline-block;
+      padding: 0 3px;
     }
     .ch-meta {
       font-size: 0.84rem; color: rgba(248, 250, 252, 0.72); letter-spacing: 0.04em;
@@ -265,8 +271,8 @@
     <section id="ch1" class="chapter active" data-chap="I / IV">
       <div class="ch-card">
         <div class="ch-idx">01 · Origin</div>
-        <h1 class="ch-title">25 Years in Wood &amp; Measure.</h1>
-        <div class="ch-meta">Sanjay Vishwakarma &bull; Mumbai</div>
+        <h1 class="ch-title">25 Years <span class="script-acc">of</span><br/>Wood &amp; Measure.</h1>
+        <div class="ch-meta"><span class="script-acc" style="font-size:1.35rem;color:var(--g1);">Sanjay Vishwakarma</span> &bull; Mumbai</div>
       </div>
     </section>
 
@@ -274,16 +280,16 @@
     <section id="ch2" class="chapter" data-chap="II / IV">
       <div class="ch-card ch-right">
         <div class="ch-idx">02 · Precision</div>
-        <h2 class="ch-title">Every Joint. Every Frame.</h2>
+        <h2 class="ch-title">Every <span class="script-acc">Joint.</span><br/>Every <span class="script-acc">Frame.</span></h2>
         <div class="ch-meta">650+ Doors &amp; Frames &bull; High-Rise Execution</div>
       </div>
     </section>
 
     <!-- Chapter III -->
     <section id="ch3" class="chapter" data-chap="III / IV">
-      <div class="ch-card" style="max-width:760px;width:100%;">
+      <div class="ch-card" style="max-width:920px;width:100%;">
         <div class="ch-idx">03 · Artifacts</div>
-        <h2 class="ch-title">Built Spaces.</h2>
+        <h2 class="ch-title">Built <span class="script-acc">Spaces.</span></h2>
         <div class="work-rail" id="workRail"></div>
       </div>
     </section>
@@ -292,8 +298,8 @@
     <section id="ch4" class="chapter" data-chap="IV / IV">
       <div class="ch-card ch-right">
         <div class="ch-idx">04 · Signature</div>
-        <h2 class="ch-title">Vish Contractors.</h2>
-        <div class="ch-meta">Sanjay Vishwakarma &bull; Mumbai &amp; MMR</div>
+        <h2 class="ch-title">Vish <span class="script-acc">Contractors.</span></h2>
+        <div class="ch-meta"><span class="script-acc" style="font-size:1.35rem;color:var(--g1);">Sanjay Vishwakarma</span> &bull; Mumbai &amp; MMR</div>
         <div class="sig-row">
           <a href="tel:+919224263821" class="sig-link primary">+91 92242 63821</a>
           <a href="https://wa.me/919224263821" target="_blank" rel="noopener" class="sig-link">WhatsApp</a>
@@ -318,9 +324,12 @@
   <script>
     const PORTFOLIO_CONFIG = { sheetsCmsUrl: '' };
     const DEFAULT_WORKS = [
-      { id: 'w1', title: 'Andheri Tower', location: 'Andheri · 652+ Doors', category: 'Doors & Frames', imageUrl: '' },
-      { id: 'w2', title: 'Turnkey Residence', location: 'Mumbai · Interiors', category: 'Turnkey Interiors', imageUrl: '' },
-      { id: 'w3', title: 'Modular Kitchens', location: 'MMR · Marine Ply', category: 'Custom Furniture', imageUrl: '' }
+      { id: 'w1', title: 'Andheri West Tower', location: 'Andheri · 652+ Doors', category: 'Doors & Frames', imageUrl: './gallery/andheri-doors.jpg' },
+      { id: 'w2', title: 'Bandra Residence', location: 'Bandra West · Turnkey', category: 'Turnkey Interiors', imageUrl: './gallery/bandra-wardrobe.jpg' },
+      { id: 'w3', title: 'Borivali Penthouse', location: 'Borivali · Marine Ply', category: 'Custom Furniture', imageUrl: './gallery/borivali-kitchen.jpg' },
+      { id: 'w4', title: 'Lower Parel Suite', location: 'Lower Parel · Office', category: 'Commercial', imageUrl: './gallery/parel-office.jpg' },
+      { id: 'w5', title: 'Thane Twin Towers', location: 'Thane West · 420+ Doors', category: 'Doors & Frames', imageUrl: './gallery/andheri-doors.jpg' },
+      { id: 'w6', title: 'Malad Atelier', location: 'Malad West · Bespoke', category: 'Turnkey Interiors', imageUrl: './gallery/bandra-wardrobe.jpg' }
     ];
     let works = [...DEFAULT_WORKS];
 
