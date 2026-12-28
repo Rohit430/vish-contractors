@@ -4,10 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Vish Contractors — Sanjay Vishwakarma</title>
-  <meta name="description" content="Vish Contractors • Sanjay Vishwakarma • 25 Years • Mumbai" />
+  <meta name="description" content="Vish Contractors • Sanjay Vishwakarma • Since 2001 • Mumbai" />
   <meta property="og:title" content="Vish Contractors" />
   <meta property="og:image" content="./icons/logo.png" />
-  <meta name="theme-color" content="#0A0B0E" />
+  <meta name="theme-color" content="#08090B" />
   <link rel="icon" href="./icons/logo.png" type="image/png" />
   <link rel="apple-touch-icon" href="./icons/logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -19,39 +19,46 @@
   <div class="scroll-bar" id="scrollBar"></div>
 
   <header class="top-nav">
-    <a href="./index.html" class="brand">
-      <img src="./icons/logo.png" alt="Vish Contractors" />
-      <span>VISH CONTRACTORS</span>
-    </a>
-    <nav class="nav-links">
-      <a href="./index.html" class="active">Home</a>
-      <a href="./work.html">Work</a>
-      <a href="./craft.html">Craft</a>
-      <a href="./contact.html">Contact</a>
-    </nav>
-    <a href="tel:+919224263821" class="nav-cta">Call</a>
+    <div class="top-nav-inner">
+      <a href="./index.html" class="brand">
+        <img src="./icons/logo.png" alt="Vish Contractors" />
+        <span class="brand-txt">
+          <span class="brand-title">VISH CONTRACTORS</span>
+          <span class="brand-sub">Sanjay Vishwakarma</span>
+        </span>
+      </a>
+      <nav class="nav-links">
+        <a href="./index.html" class="active">Home</a>
+        <a href="./work.html">Work</a>
+        <a href="./craft.html">Journey</a>
+        <a href="./contact.html">Contact</a>
+      </nav>
+      <a href="tel:+919224263821" class="nav-cta">Call</a>
+    </div>
   </header>
 
   <main class="flow">
-    <section style="min-height:88vh;display:flex;flex-direction:column;justify-content:center;position:relative;padding:104px 0 40px;">
+    <section style="min-height:88vh;display:flex;flex-direction:column;justify-content:center;position:relative;padding:108px 0 40px;">
       <div class="hero-25" id="hero25" style="right:-2vw;top:16vh;">25</div>
-      <div class="fly-left in">
-        <div class="kicker">Mumbai &amp; MMR</div>
-        <h1 class="mega">25 Years <span class="script-acc">of</span><br/>Woodwork <span class="script-acc">&amp;</span> Doors.</h1>
-        <div style="margin-top:14px;font-family:var(--script);font-size:1.7rem;color:var(--g1);">Sanjay Vishwakarma</div>
+      <div class="fly-left in" style="max-width:560px;">
+        <div class="kicker">Since 2001 &bull; Mumbai</div>
+        <h1 class="mega">Started <span class="script-acc">by</span> Hand.<br/>Built <span class="script-acc">for</span> Towers.</h1>
+        <div style="margin-top:16px;font-family:var(--script);font-size:1.85rem;color:var(--g1);">Sanjay Vishwakarma</div>
+        <div style="margin-top:4px;font-size:0.78rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);">Still inspects every door on site.</div>
         <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;">
-          <a href="./work.html" class="btn gold">Explore Sites →</a>
-          <a href="./craft.html" class="btn">The Craft</a>
+          <a href="./work.html" class="btn gold">Selected Sites →</a>
+          <a href="./craft.html" class="btn">His Journey</a>
         </div>
       </div>
     </section>
 
-    <!-- Featured Two Sites -->
+    <!-- Scale Transition: Private Homes -> High-Rise Towers -->
     <section class="sites-wrap" id="homeSites"></section>
 
-    <section class="reveal-stage" style="padding:20px 0 80px;display:flex;justify-content:flex-end;">
-      <div class="fly-right" style="text-align:right;">
-        <a href="./work.html" class="btn gold">All 4 Sites →</a>
+    <section class="reveal-stage" style="padding:10px 0 80px;display:flex;justify-content:flex-end;">
+      <div class="fly-right" style="text-align:right;display:flex;gap:10px;flex-wrap:wrap;">
+        <a href="./craft.html" class="btn">25-Year Journey</a>
+        <a href="./work.html" class="btn gold">All Sites →</a>
       </div>
     </section>
   </main>
@@ -59,13 +66,13 @@
   <nav class="mob-dock" aria-label="Mobile navigation">
     <a href="./index.html" class="active">Home</a>
     <a href="./work.html">Work</a>
-    <a href="./craft.html">Craft</a>
+    <a href="./craft.html">Journey</a>
     <a href="./contact.html">Contact</a>
   </nav>
 
   <script src="./assets/studio.js"></script>
   <script>
-    renderSiteStages('homeSites', VISH_SITES.slice(0, 2));
+    renderSiteStages('homeSites', [VISH_SITES[1], VISH_SITES[0]]);
   </script>
 </body>
 </html>

@@ -37,41 +37,35 @@ function escapeHTML(s) {
   return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 }
 
-function injectCarpentryStage() {
-  if (document.getElementById('carpentryStage')) return;
+function injectTimberStage() {
+  if (document.getElementById('timberStage')) return;
+  const slats = Array.from({ length: 12 }, () => '<div class="slat"></div>').join('');
   const stage = document.createElement('div');
-  stage.id = 'carpentryStage';
-  stage.className = 'carpentry-stage';
+  stage.id = 'timberStage';
+  stage.className = 'timber-stage';
   stage.setAttribute('aria-hidden', 'true');
   stage.innerHTML = `
-    <div class="c-asset a-plank-1" data-3d="plank1">
-      <div class="c-plank"></div>
-    </div>
-    <div class="c-asset a-square" data-3d="square">
-      <svg class="c-svg" viewBox="0 0 100 100">
-        <path d="M 18 16 L 82 16 L 82 28 L 30 28 L 30 84 L 18 84 Z" />
-        <line x1="38" y1="16" x2="38" y2="23" />
-        <line x1="50" y1="16" x2="50" y2="23" />
-        <line x1="62" y1="16" x2="62" y2="23" />
-        <line x1="74" y1="16" x2="74" y2="23" />
-      </svg>
-    </div>
-    <div class="c-asset a-saw" data-3d="saw">
-      <svg class="c-svg" viewBox="0 0 120 120">
-        <path d="M 18 82 L 88 22 L 102 36 L 34 94 Z" />
-        <path d="M 18 82 L 10 92 L 24 106 L 34 94" />
-        <circle cx="22" cy="94" r="4" />
-      </svg>
-    </div>
-    <div class="c-asset a-door" data-3d="door">
-      <svg class="c-svg" viewBox="0 0 100 120">
-        <rect x="22" y="10" width="56" height="98" rx="2" />
-        <rect x="30" y="18" width="40" height="82" />
-        <circle cx="64" cy="60" r="3" />
-      </svg>
-    </div>
+    <div class="flute-wall flute-left" id="fluteLeft">${slats}</div>
+    <div class="flute-wall flute-right" id="fluteRight">${slats}</div>
   `;
   document.body.prepend(stage);
+
+  const lLine = document.createElement('div');
+  lLine.className = 'brass-inlay inlay-l';
+  const rLine = document.createElement('div');
+  rLine.className = 'brass-inlay inlay-r';
+  document.body.prepend(rLine);
+  document.body.prepend(lLine);
+
+  const rail = document.createElement('div');
+  rail.id = 'measureRail';
+  rail.className = 'measure-rail';
+  rail.setAttribute('aria-hidden', 'true');
+  rail.innerHTML = `
+    ${Array.from({ length: 9 }, (_, i) => `<div class="m-tick ${i % 4 === 0 ? 'major' : ''}"></div>`).join('')}
+    <div class="m-year" id="mYear">2001</div>
+  `;
+  document.body.appendChild(rail);
 }
 
 let _lbSite = null, _lbIdx = 0, _lbX = null;
@@ -175,28 +169,34 @@ function observeReveals() {
 }
 
 function initStudioMotion() {
-  injectCarpentryStage();
+  injectTimberStage();
   observeReveals();
 
   const bar = document.getElementById('scrollBar');
   const hero25 = document.getElementById('hero25');
-  const assets = Array.from(document.querySelectorAll('.c-asset'));
-  let t = 0;
+  const fLeft = document.getElementById('fluteLeft');
+  const fRight = document.getElementById('fluteRight');
+  const ticks = Array.from(document.querySelectorAll('.m-tick'));
+  const mYear = document.getElementById('mYear');
 
   function frame() {
-    t += 0.012;
     const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
     const p = Math.max(0, Math.min(1, window.scrollY / maxScroll));
     if (bar) bar.style.width = (p * 100).toFixed(1) + '%';
-    if (hero25) hero25.style.transform = `translate3d(0, ${(window.scrollY * 0.16).toFixed(1)}px, 0)`;
+    if (hero25) hero25.style.transform = `translate3d(0, ${(window.scrollY * 0.15).toFixed(1)}px, 0)`;
 
-    assets.forEach((a, i) => {
-      const rx = Math.sin(t + i) * 14 + p * (i % 2 === 0 ? 40 : -35);
-      const ry = Math.cos(t * 0.8 + i) * 18 + p * (i % 2 === 0 ? -55 : 48);
-      const rz = (i * 18 - 22) + p * (i % 2 === 0 ? 25 : -25);
-      const ty = Math.sin(t * 0.9 + i * 1.4) * 12 + (p - 0.5) * (i % 2 === 0 ? -70 : 70);
-      a.style.transform = `translate3d(0, ${ty.toFixed(1)}px, 0) rotateX(${rx.toFixed(1)}deg) rotateY(${ry.toFixed(1)}deg) rotateZ(${rz.toFixed(1)}deg)`;
-    });
+    if (fRight) {
+      fRight.style.transform = `rotateY(${(-22 + p * 18).toFixed(1)}deg) translate3d(${(p * 28).toFixed(1)}px, ${(p * -45).toFixed(1)}px, -60px)`;
+    }
+    if (fLeft) {
+      fLeft.style.transform = `rotateY(${(24 - p * 18).toFixed(1)}deg) translate3d(${(-p * 24).toFixed(1)}px, ${(p * 38).toFixed(1)}px, -90px)`;
+    }
+
+    if (ticks.length) {
+      const litIdx = Math.min(ticks.length - 1, Math.floor(p * ticks.length));
+      ticks.forEach((tk, i) => tk.classList.toggle('lit', i === litIdx));
+      if (mYear) mYear.textContent = String(Math.round(2001 + p * 25));
+    }
 
     document.querySelectorAll('.site-stage.in-view .shot').forEach(el => {
       const d = parseFloat(el.dataset.depth) || 0;
