@@ -17,7 +17,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; overflow-x: clip; }
 body {
   font-family: var(--sans);
   background:
@@ -117,6 +117,7 @@ body {
   width: 100%; max-width: 1160px; margin: 0 auto;
   padding: 102px 18px 40px;
   perspective: 1400px;
+  overflow-x: clip;
 }
 @media (min-width: 768px) { .page-shell { padding: 116px 26px 64px; } }
 
