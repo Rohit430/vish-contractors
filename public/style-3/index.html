@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Vish Contractors — Monograph Split | Home</title>
+  <meta name="description" content="Vish Contractors since 2001 — crafted doors, fluted walnut wardrobes, kitchens &amp; office fit-outs across Mumbai." />
+  <meta name="theme-color" content="#FAF9F6" />
+  <link rel="icon" href="/icons/logo.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style-3/style.css" />
+</head>
+<body>
+  <div class="split-layout">
+    <aside class="left-pane">
+      <div>
+        <div class="mono-top">
+          <a href="/style-3" class="mono-brand"><img src="/icons/logo.png" alt="VC" /><span>Vish Contractors</span></a>
+          <nav class="mono-nav" aria-label="Primary navigation">
+            <a href="/style-3" class="active">Home</a>
+            <a href="/style-3/portfolio">Portfolio</a>
+            <a href="/style-3/contact">Contact</a>
+          </nav>
+        </div>
+
+        <div class="tag" style="margin-top:22px;">Sanjay Vishwakarma &bull; Est. 2001</div>
+        <h1 class="title">Crafted by hand <em>&amp; tower scale.</em></h1>
+        <p class="sub">Twenty-five years turning raw timber into high-rise door packages, fluted walnut residences, marine-ply kitchens, and quiet commercial spaces across Mumbai.</p>
+
+        <div class="chapters">
+          <a href="#plates" class="chap"><span>01 / 04</span><strong>Selected Work Plates</strong></a>
+          <a href="#disciplines" class="chap"><span>02 / 04</span><strong>Four Woodwork Disciplines</strong></a>
+          <a href="#journey" class="chap"><span>03 / 04</span><strong>25-Year Site Journey</strong></a>
+          <a href="#assurance" class="chap"><span>04 / 04</span><strong>Handover Assurance</strong></a>
+        </div>
+      </div>
+
+      <div class="contact-bar">
+        <a href="tel:+919224263821" class="btn olive">Call +91 92242 63821</a>
+        <a href="/style-3/portfolio" class="btn">Full Portfolio &rarr;</a>
+      </div>
+    </aside>
+
+    <main class="right-pane">
+      <div id="plates" style="display:flex;flex-direction:column;gap:40px;"></div>
+
+      <section class="sec-block plate" id="disciplines">
+        <div class="tag">Capabilities</div>
+        <h2 class="sec-h">Built across 4 disciplines.</h2>
+        <div class="two-col" id="capWrap"></div>
+      </section>
+
+      <section class="sec-block plate" id="journey">
+        <div class="tag">Est. 2001 &mdash; Present</div>
+        <h2 class="sec-h">25 Years of Site Craft.</h2>
+        <div style="display:flex;flex-direction:column;gap:12px;" id="jWrap"></div>
+      </section>
+
+      <section class="sec-block plate" id="assurance">
+        <div class="tag">Site Protocol</div>
+        <h2 class="sec-h">Why builders trust our handover.</h2>
+        <div style="display:flex;flex-direction:column;gap:12px;" id="pWrap"></div>
+        <div class="contact-bar" style="margin-top:20px;">
+          <a href="/style-3/contact" class="btn olive">Request Site Consultation</a>
+          <a href="/style-3/portfolio" class="btn">Browse All Case Studies</a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <nav class="style-dock" aria-label="Switch Website Style">
+    <a href="/">Main</a>
+    <a href="/style-1">01 Linen</a>
+    <a href="/style-2">02 Bento</a>
+    <a href="/style-3" class="active">03 Split</a>
+  </nav>
+
+  <script src="/assets/sites-data.js"></script>
+  <script>
+    const D = window.VISH_DATA;
+
+    document.getElementById('plates').innerHTML = D.sites.map(s => `
+      <article class="plate">
+        <div class="plate-img" onclick="window.VishUI.openLightbox('${s.id}', 0)">
+          <img src="${s.photos[0].src}" alt="${s.photos[0].caption}" />
+        </div>
+        <div class="plate-foot">
+          <strong>${s.title}</strong>
+          <span>${s.location}</span>
+        </div>
+      </article>
+    `).join('');
+
+    document.getElementById('capWrap').innerHTML = D.capabilities.map(c => `
+      <div class="mini-card">
+        <div class="tag">${c.num} &bull; ${c.tag}</div>
+        <strong>${c.title}</strong>
+        <p>${c.short}</p>
+      </div>
+    `).join('');
+
+    document.getElementById('jWrap').innerHTML = D.journey.map(j => `
+      <div class="mini-card">
+        <div class="tag">${j.year}</div>
+        <strong>${j.title}</strong>
+        <p>${j.body}</p>
+      </div>
+    `).join('');
+
+    document.getElementById('pWrap').innerHTML = D.process.map(p => `
+      <div class="mini-card">
+        <div class="tag">Step ${p.step}</div>
+        <strong>${p.title}</strong>
+        <p>${p.body}</p>
+      </div>
+    `).join('');
+
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); }), { threshold: 0.08 });
+    document.querySelectorAll('.plate').forEach(el => io.observe(el));
+  </script>
+</body>
+</html>

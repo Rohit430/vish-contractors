@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Vish Contractors — Studio Bento | Home</title>
+  <meta name="description" content="Vish Contractors architectural woodwork, high-rise doors &amp; turnkey interiors across Mumbai &amp; MMR since 2001." />
+  <meta name="theme-color" content="#0F1614" />
+  <link rel="icon" href="/icons/logo.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style-2/style.css" />
+</head>
+<body>
+  <main class="bento-wrap">
+    <header class="bento-nav">
+      <a href="/style-2" class="brand-id">
+        <img src="/icons/logo.png" alt="Vish Contractors" />
+        <strong>Vish Contractors</strong>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="/style-2" class="active">HOME</a>
+        <a href="/style-2/portfolio">PORTFOLIO</a>
+        <a href="/style-2/contact">CONTACT</a>
+      </nav>
+    </header>
+
+    <div class="bento-grid">
+      <section class="tile span-7">
+        <div class="mono">SANJAY VISHWAKARMA &bull; EST. 2001 &bull; MUMBAI &amp; MMR</div>
+        <h1 class="hero-h">Precision Woodwork &amp; Tower Execution.</h1>
+        <p class="hero-p">High-rise door &amp; frame installations, fluted walnut apartments, marine-ply modular kitchens, and executive commercial offices built cleanly on schedule.</p>
+        <div class="cta-row">
+          <a href="tel:+919224263821" class="btn-cop">Call +91 92242 63821</a>
+          <a href="/style-2/portfolio" class="btn-ghost">Explore 4 Sites &rarr;</a>
+        </div>
+      </section>
+
+      <div class="tile photo-tile span-5" onclick="window.VishUI.openLightbox('bandra', 0)">
+        <img src="/gallery/bandra-wardrobe.jpg" alt="Bandra Residence Walnut Wardrobe" />
+        <div class="photo-lbl"><strong>Bandra West</strong><span>WALNUT JOINERY</span></div>
+      </div>
+
+      <div class="tile span-3">
+        <div class="mono">EXPERIENCE</div>
+        <div class="big-num">25+ Y</div>
+        <p class="hero-p" style="margin-top:8px;">Continuous Mumbai site execution since 2001.</p>
+      </div>
+      <div class="tile span-3">
+        <div class="mono">TOWER DOORS</div>
+        <div class="big-num">650+</div>
+        <p class="hero-p" style="margin-top:8px;">Teak frames, shutters, hinges &amp; mortise locks.</p>
+      </div>
+
+      <div class="tile span-6">
+        <div class="mono">CAPABILITY INSPECTOR</div>
+        <div class="scope-pills" id="capPills"></div>
+        <p id="specDesc" class="hero-p" style="margin-top:12px;"></p>
+        <ul class="deliv-list" id="specList"></ul>
+      </div>
+
+      <div class="tile photo-tile span-4" id="specTile" onclick="window.VishUI.openLightbox(activeCapSiteId, 0)">
+        <img id="specPreview" src="/gallery/andheri-hallway.jpg" alt="Capability preview" />
+        <div class="photo-lbl"><strong id="specCapLabel">Doors &amp; Frames</strong><span>TAP TO ENLARGE</span></div>
+      </div>
+      <div class="tile photo-tile span-4" onclick="window.VishUI.openLightbox('borivali', 0)">
+        <img src="/gallery/borivali-kitchen.jpg" alt="Borivali Kitchen" />
+        <div class="photo-lbl"><strong>Borivali Penthouse</strong><span>MARINE-PLY KITCHEN</span></div>
+      </div>
+      <div class="tile photo-tile span-4" onclick="window.VishUI.openLightbox('parel', 0)">
+        <img src="/gallery/parel-reception.jpg" alt="Lower Parel Commercial" />
+        <div class="photo-lbl"><strong>Lower Parel</strong><span>COMMERCIAL FIT-OUT</span></div>
+      </div>
+
+      <!-- 25-Year Journey Bento Row -->
+      <div class="tile span-12">
+        <div class="mono">25-YEAR TRACK RECORD &bull; HOW WE DELIVER</div>
+        <h2 class="sec-h">Bench Craft to High-Rise Teams.</h2>
+      </div>
+      <div class="tile span-4" id="j0"></div>
+      <div class="tile span-4" id="j1"></div>
+      <div class="tile span-4" id="j2"></div>
+
+      <!-- Bottom Action Tile -->
+      <div class="tile span-8">
+        <div class="mono">DIRECT SITE CONSULTATION</div>
+        <h2 class="sec-h">Ready to scope a building or home?</h2>
+        <p class="hero-p" style="margin-top:8px;">Get itemized room-by-room or per-door rates directly from Sanjay Vishwakarma.</p>
+      </div>
+      <div class="tile span-4" style="display:flex;flex-direction:column;justify-content:center;gap:10px;">
+        <a href="/style-2/contact" class="btn-cop" style="width:100%;">Book Consultation &rarr;</a>
+        <a href="/style-2/portfolio" class="btn-ghost" style="width:100%;">View Client Portfolio</a>
+      </div>
+    </div>
+  </main>
+
+  <nav class="style-dock" aria-label="Switch Website Style">
+    <a href="/">Main</a>
+    <a href="/style-1">01 Linen</a>
+    <a href="/style-2" class="active">02 Bento</a>
+    <a href="/style-3">03 Split</a>
+  </nav>
+
+  <script src="/assets/sites-data.js"></script>
+  <script>
+    const D = window.VISH_DATA;
+    const capToSite = ['andheri', 'bandra', 'borivali', 'parel'];
+    let activeCapSiteId = capToSite[0];
+
+    function pickSpec(idx, btn) {
+      const c = D.capabilities[idx];
+      if (!c) return;
+      activeCapSiteId = capToSite[idx] || 'andheri';
+      document.querySelectorAll('#capPills .sp').forEach((b, i) => b.classList.toggle('active', i === idx));
+      document.getElementById('specDesc').textContent = c.short;
+      document.getElementById('specList').innerHTML = c.deliverables.map(d => `<li>${d}</li>`).join('');
+      document.getElementById('specPreview').src = c.preview;
+      document.getElementById('specCapLabel').textContent = c.title;
+    }
+
+    document.getElementById('capPills').innerHTML = D.capabilities.map((c, idx) =>
+      `<button type="button" class="sp ${idx === 0 ? 'active' : ''}" onclick="pickSpec(${idx}, this)">${c.title}</button>`
+    ).join('');
+    pickSpec(0);
+
+    D.journey.forEach((j, idx) => {
+      document.getElementById('j' + idx).innerHTML = `
+        <div class="mono">${j.year}</div>
+        <h3 style="font-family:var(--syne);font-size:1.22rem;margin:8px 0;">${j.title}</h3>
+        <p class="hero-p" style="font-size:0.86rem;">${j.body}</p>
+      `;
+    });
+  </script>
+</body>
+</html>

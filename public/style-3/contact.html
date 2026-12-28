@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Contact — Vish Contractors | Monograph Split</title>
+  <meta name="description" content="Contact Sanjay Vishwakarma at Vish Contractors (+91 92242 63821) for carpentry and interior contracting in Mumbai." />
+  <meta name="theme-color" content="#FAF9F6" />
+  <link rel="icon" href="/icons/logo.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style-3/style.css" />
+</head>
+<body>
+  <div class="split-layout">
+    <aside class="left-pane">
+      <div>
+        <div class="mono-top">
+          <a href="/style-3" class="mono-brand"><img src="/icons/logo.png" alt="VC" /><span>Vish Contractors</span></a>
+          <nav class="mono-nav" aria-label="Primary navigation">
+            <a href="/style-3">Home</a>
+            <a href="/style-3/portfolio">Portfolio</a>
+            <a href="/style-3/contact" class="active">Contact</a>
+          </nav>
+        </div>
+
+        <div class="tag" style="margin-top:22px;">Direct Consultation</div>
+        <h1 class="title">Sanjay <em>Vishwakarma</em></h1>
+        <p class="sub">25+ years executing high-rise door packages, custom residences, modular kitchens &amp; commercial interiors across Mumbai &amp; MMR.</p>
+
+        <div style="margin-top:24px;">
+          <div class="tag">Service Coverage</div>
+          <div class="m-areas" id="monoAreas"></div>
+        </div>
+      </div>
+
+      <div class="contact-bar">
+        <a href="tel:+919224263821" class="btn olive">Call +91 92242 63821</a>
+        <a href="https://wa.me/919224263821" target="_blank" rel="noopener" class="btn">Direct WhatsApp</a>
+      </div>
+    </aside>
+
+    <main class="right-pane">
+      <section class="sec-block plate in">
+        <div class="tag">WhatsApp Site Brief</div>
+        <h2 class="sec-h">Request a quote or site visit.</h2>
+        <form onsubmit="return window.VishUI.openWhatsAppInquiry(this)">
+          <div class="m-field">
+            <label for="mName">Name / Organization</label>
+            <input id="mName" name="name" type="text" placeholder="Your name, builder, or architect firm" required />
+          </div>
+          <div class="m-field">
+            <label for="mArea">Site Locality</label>
+            <input id="mArea" name="area" type="text" placeholder="e.g. Andheri West, Bandra, Borivali, Thane" required />
+          </div>
+          <div class="m-field">
+            <label for="mScope">Scope of Work</label>
+            <select id="mScope" name="scope">
+              <option value="Tower Doors & Frames Package">Tower Doors &amp; Frames Package</option>
+              <option value="Full Apartment Turnkey Woodwork">Full Apartment Turnkey Woodwork</option>
+              <option value="Modular Kitchen & Wardrobes">Modular Kitchen &amp; Wardrobes</option>
+              <option value="Commercial / Office Fit-Out">Commercial / Office Fit-Out</option>
+            </select>
+          </div>
+          <div class="m-field">
+            <label for="mNotes">Project Notes (Optional)</label>
+            <textarea id="mNotes" name="details" rows="3" placeholder="Approx door count, BHK layout, or timeline"></textarea>
+          </div>
+          <button type="submit" class="btn olive" style="width:100%;">Open WhatsApp Brief &rarr;</button>
+        </form>
+      </section>
+
+      <section class="sec-block plate in">
+        <div class="tag">Workflow</div>
+        <h2 class="sec-h">What happens next.</h2>
+        <div style="display:flex;flex-direction:column;gap:10px;" id="monoProc"></div>
+      </section>
+    </main>
+  </div>
+
+  <nav class="style-dock" aria-label="Switch Website Style">
+    <a href="/contact">Main</a>
+    <a href="/style-1/contact">01 Linen</a>
+    <a href="/style-2/contact">02 Bento</a>
+    <a href="/style-3/contact" class="active">03 Split</a>
+  </nav>
+
+  <script src="/assets/sites-data.js"></script>
+  <script>
+    const D = window.VISH_DATA;
+    document.getElementById('monoAreas').innerHTML = D.areas.map(a => `<span class="m-area">${a}</span>`).join('');
+    document.getElementById('monoProc').innerHTML = D.process.map(p => `
+      <div class="mini-card">
+        <div class="tag">Step ${p.step}</div>
+        <strong>${p.title}</strong>
+        <p>${p.body}</p>
+      </div>
+    `).join('');
+  </script>
+</body>
+</html>

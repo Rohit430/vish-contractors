@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Portfolio — Vish Contractors | Studio Bento</title>
+  <meta name="description" content="Client portfolio of Vish Contractors — filter by Doors, Interiors, Kitchens &amp; Commercial sites across Mumbai." />
+  <meta name="theme-color" content="#0F1614" />
+  <link rel="icon" href="/icons/logo.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style-2/style.css" />
+</head>
+<body>
+  <main class="bento-wrap">
+    <header class="bento-nav">
+      <a href="/style-2" class="brand-id">
+        <img src="/icons/logo.png" alt="Vish Contractors" />
+        <strong>Vish Contractors</strong>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="/style-2">HOME</a>
+        <a href="/style-2/portfolio" class="active">PORTFOLIO</a>
+        <a href="/style-2/contact">CONTACT</a>
+      </nav>
+    </header>
+
+    <div class="bento-grid">
+      <section class="tile span-8">
+        <div class="mono">CLIENT PORTFOLIO &bull; MUMBAI &amp; MMR</div>
+        <h1 class="hero-h" style="font-size:clamp(2rem,5vw,3.1rem);">Executed Site Archive.</h1>
+        <div class="scope-pills" id="bentoFilters">
+          <button type="button" class="sp active" onclick="renderBento('all', this)">All Sites (4)</button>
+          <button type="button" class="sp" onclick="renderBento('doors', this)">Doors</button>
+          <button type="button" class="sp" onclick="renderBento('interiors', this)">Interiors</button>
+          <button type="button" class="sp" onclick="renderBento('kitchens', this)">Kitchens</button>
+          <button type="button" class="sp" onclick="renderBento('commercial', this)">Commercial</button>
+        </div>
+      </section>
+      <div class="tile span-4" style="display:flex;flex-direction:column;justify-content:center;gap:10px;">
+        <div class="mono">SHARE WITH CLIENT</div>
+        <button type="button" class="btn-cop" onclick="window.VishUI.sharePage(this, 'Vish Contractors Portfolio')">Copy / Share Portfolio Link</button>
+        <a href="/style-2/contact" class="btn-ghost">Request Site Quote</a>
+      </div>
+    </div>
+
+    <div class="bento-grid" id="bentoSites"></div>
+
+    <div class="bento-grid" id="procRow"></div>
+  </main>
+
+  <nav class="style-dock" aria-label="Switch Website Style">
+    <a href="/portfolio">Main</a>
+    <a href="/style-1/portfolio">01 Linen</a>
+    <a href="/style-2/portfolio" class="active">02 Bento</a>
+    <a href="/style-3/portfolio">03 Split</a>
+  </nav>
+
+  <script src="/assets/sites-data.js"></script>
+  <script>
+    const D = window.VISH_DATA;
+
+    function renderBento(cat, btn) {
+      if (btn) {
+        document.querySelectorAll('#bentoFilters .sp').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      }
+      const list = cat === 'all' ? D.sites : D.sites.filter(s => s.category === cat);
+      document.getElementById('bentoSites').innerHTML = list.map(s => `
+        <div class="tile span-4">
+          <div class="mono">${s.num} &bull; ${s.catLabel}</div>
+          <h2 class="sec-h" style="font-size:1.55rem;">${s.title}</h2>
+          <div class="mono" style="margin-top:8px;color:var(--ivory);">${s.location}</div>
+          <p class="hero-p" style="margin-top:10px;font-size:0.86rem;">${s.scope}</p>
+          <div style="margin-top:16px;"><span class="area-tag">${s.metrics}</span></div>
+        </div>
+        ${s.photos.map((p, idx) => `
+          <div class="tile photo-tile span-4" onclick="window.VishUI.openLightbox('${s.id}', ${idx})">
+            <img src="${p.src}" alt="${p.caption}" loading="lazy" />
+            <div class="photo-lbl"><strong>${p.caption}</strong><span>VIEW</span></div>
+          </div>
+        `).join('')}
+      `).join('');
+    }
+
+    document.getElementById('procRow').innerHTML = D.process.map(p => `
+      <div class="tile span-4">
+        <div class="mono">STEP ${p.step}</div>
+        <h3 style="font-family:var(--syne);font-size:1.2rem;margin:8px 0;">${p.title}</h3>
+        <p class="hero-p" style="font-size:0.85rem;">${p.body}</p>
+      </div>
+    `).join('');
+
+    renderBento('all');
+  </script>
+</body>
+</html>
