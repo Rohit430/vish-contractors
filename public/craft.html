@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Craft &amp; Method — Vish Contractors</title>
+  <meta name="theme-color" content="#0A0B0E" />
+  <link rel="icon" href="./icons/logo.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+  <style>
+    .craft-stack {
+      display: flex; flex-direction: column; gap: 38px; margin-top: 38px;
+    }
+    .craft-step {
+      max-width: 580px;
+    }
+    .craft-step.right { align-self: flex-end; text-align: right; }
+    .step-title { font-family: var(--disp); font-size: 1.25rem; font-weight: 700; color: #fff; margin: 6px 0 8px; }
+    .step-text { font-size: 0.9rem; color: var(--muted); line-height: 1.65; }
+    .tools-row {
+      display: grid; grid-template-columns: 1fr; gap: 16px; margin-top: 48px;
+    }
+    @media (min-width: 768px) { .tools-row { grid-template-columns: repeat(2, 1fr); gap: 22px; } }
+  </style>
+</head>
+<body>
+  <main class="page-shell">
+    <section class="reveal-stage in-view">
+      <div class="fly-left">
+        <div class="kicker">25 Years of Site Discipline</div>
+        <h1 class="mega">Measured <span class="script-acc">by</span> Hand.<br/>Built <span class="script-acc">to</span> Stay.</h1>
+        <p class="lead">Every detail in carpentry — from spirit-level frame plumb to soft-close hinge tuning — determines how a building feels years later.</p>
+      </div>
+    </section>
+
+    <section class="craft-stack">
+      <article class="glass-plate craft-step reveal-stage fly-left">
+        <div class="kicker">Stage 01 · Frame &amp; Plumb</div>
+        <h2 class="step-title">Timber Selection <span class="script-acc">&amp;</span> True Lines</h2>
+        <p class="step-text">We check masonry openings floor by floor, verify diagonals with framing squares, and set teak &amp; flush frames in plumb before plastering locks them in.</p>
+      </article>
+
+      <article class="glass-plate craft-step right reveal-stage fly-right">
+        <div class="kicker">Stage 02 · Execution</div>
+        <h2 class="step-title">Karigar Teams <span class="script-acc">at</span> Work</h2>
+        <p class="step-text">Dedicated specialists handle main doors, bathroom shutters, mortise locks, edge-banded laminates, wardrobes, and marine-ply kitchens without rushing corners.</p>
+      </article>
+
+      <article class="glass-plate craft-step reveal-stage fly-left">
+        <div class="kicker">Stage 03 · Sign-Off</div>
+        <h2 class="step-title">Sanjay’s Final <span class="script-acc">Check</span></h2>
+        <p class="step-text">Before any floor or apartment is marked complete, Sanjay Vishwakarma personally inspects latch tension, reveal gaps, polish edges, and clean closure.</p>
+      </article>
+    </section>
+
+    <section class="tools-row reveal-stage">
+      <div class="glass-plate fly-left">
+        <div class="kicker">Mass Execution</div>
+        <h3 class="step-title">High-Rise Doors &amp; Frames</h3>
+        <p class="step-text">650+ door tracking across residential towers — frames, main entrance doors, bedrooms, bathrooms, locks, handles, and magnets.</p>
+      </div>
+      <div class="glass-plate fly-right">
+        <div class="kicker">Custom Residence</div>
+        <h3 class="step-title">Wardrobes, Kitchens &amp; Cabins</h3>
+        <p class="step-text">Fluted veneer paneling, floor-to-ceiling storage, marine-ply modular kitchens, and commercial acoustic slat walls.</p>
+      </div>
+    </section>
+
+    <div style="margin-top:42px;text-align:center;">
+      <a href="/contact" class="btn gold">Invite Sanjay to Walk Your Site →</a>
+    </div>
+  </main>
+
+  <script src="./shared.js"></script>
+  <script>
+    mountChrome('craft');
+    initScrollMotion();
+  </script>
+</body>
+</html>

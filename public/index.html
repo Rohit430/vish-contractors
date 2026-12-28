@@ -3,547 +3,122 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Vish Contractors — Sanjay Vishwakarma</title>
-  <meta name="description" content="Vish Contractors • Sanjay Vishwakarma • 25 Years • Architectural Woodwork, Doors & Turnkey Interiors in Mumbai" />
-  <meta property="og:title" content="Vish Contractors — Portfolio" />
+  <title>Vish Contractors — Sanjay Vishwakarma · 25 Years</title>
+  <meta name="description" content="25 years of honest carpentry, high-rise doors & frames, and bespoke home woodwork across Mumbai — led personally by Sanjay Vishwakarma." />
+  <meta property="og:title" content="Vish Contractors — Sanjay Vishwakarma" />
   <meta property="og:image" content="./icons/logo.png" />
   <meta name="theme-color" content="#0A0B0E" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
   <link rel="icon" href="./icons/logo.png" type="image/png" />
   <link rel="apple-touch-icon" href="./icons/logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
   <style>
-    :root {
-      --bg: #0A0B0E;
-      --ink: #F5F3EE;
-      --muted: #8E939E;
-      --gold-1: #F5E1A4;
-      --gold-2: #D5B063;
-      --gold-grad: linear-gradient(135deg, #F6E3AB 0%, #D5B063 54%, #9A722A 100%);
-      --glass: rgba(18, 21, 30, 0.56);
-      --glass-strong: rgba(14, 17, 24, 0.78);
-      --glass-border: rgba(213, 176, 99, 0.24);
-      --gold-line: rgba(213, 176, 99, 0.28);
-      --shadow-glass: 0 20px 50px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.08);
-      --shadow-photo: 0 32px 80px rgba(0, 0, 0, 0.85);
-      --disp: 'Cinzel', Georgia, serif;
-      --script: 'Great Vibes', cursive;
-      --sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    .hero-home {
+      min-height: 76vh; display: flex; flex-direction: column; justify-content: center;
+      position: relative; padding: 24px 0 40px;
     }
-
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: var(--sans);
-      background:
-        radial-gradient(circle at 86% 6%, rgba(213, 176, 99, 0.11) 0%, transparent 40%),
-        radial-gradient(circle at 10% 42%, rgba(213, 176, 99, 0.07) 0%, transparent 44%),
-        var(--bg);
-      color: var(--ink);
-      overflow-x: clip;
-      -webkit-font-smoothing: antialiased;
-      font-variant-numeric: tabular-nums;
-      padding-bottom: calc(74px + env(safe-area-inset-bottom));
-    }
-    @media (min-width: 768px) { body { padding-bottom: 24px; } }
-
-    .scroll-bar {
-      position: fixed; top: 0; left: 0; height: 2.5px; width: 0%; z-index: 120;
-      background: var(--gold-grad);
-    }
-
-    /* Frosted Glass Top Navigation */
-    .top-nav {
-      position: fixed; top: calc(10px + env(safe-area-inset-top)); left: 14px; right: 14px;
-      z-index: 100; max-width: 1152px; margin: 0 auto;
-      padding: 8px 14px; border-radius: 999px;
-      background: var(--glass-strong);
-      backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
-      border: 1px solid var(--glass-border);
-      box-shadow: var(--shadow-glass);
-      display: flex; align-items: center; justify-content: space-between; gap: 12px;
-    }
-    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); }
-    .brand img {
-      width: 34px; height: 34px; border-radius: 50%; object-fit: cover;
-      border: 1.5px solid var(--gold-1);
-    }
-    .brand span {
-      font-family: var(--disp); font-size: 0.78rem; font-weight: 800; letter-spacing: 0.14em; color: var(--ink);
-    }
-    .nav-links { display: none; align-items: center; gap: 6px; }
-    .nav-links a {
-      text-decoration: none; color: var(--muted); font-size: 0.76rem; font-weight: 700;
-      padding: 6px 12px; border-radius: 999px; transition: all 0.18s;
-    }
-    .nav-links a:hover { background: rgba(255, 255, 255, 0.08); color: var(--gold-1); }
-    @media (min-width: 768px) { .nav-links { display: flex; } }
-
-    .nav-cta {
-      padding: 7px 14px; border-radius: 999px; font-size: 0.72rem; font-weight: 800;
-      letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none;
-      background: var(--gold-grad); color: #0A0B0E; transition: transform 0.16s;
-    }
-    .nav-cta:active { transform: scale(0.95); }
-
-    /* Out-of-Frame 3D Entrances (kept & refined) */
-    .fly-left {
-      opacity: 0;
-      transform: translate3d(-44vw, 36px, -120px) rotateY(20deg) rotateZ(-4deg);
-      transition: opacity 0.95s cubic-bezier(0.16, 1, 0.3, 1), transform 1.05s cubic-bezier(0.16, 1, 0.3, 1);
-      will-change: transform, opacity;
-    }
-    .fly-right {
-      opacity: 0;
-      transform: translate3d(44vw, 36px, -120px) rotateY(-20deg) rotateZ(4deg);
-      transition: opacity 0.95s cubic-bezier(0.16, 1, 0.3, 1), transform 1.05s cubic-bezier(0.16, 1, 0.3, 1);
-      will-change: transform, opacity;
-    }
-    .in-view .fly-left,
-    .in-view .fly-right {
-      opacity: 1;
-      transform: translate3d(0, 0, 0) rotateY(0deg) rotateZ(0deg);
-    }
-
-    .flow {
-      width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 18px;
-      perspective: 1400px;
-    }
-
-    /* Hero with Visual Hierarchy + Glassmorphism */
-    .hero {
-      min-height: 88vh;
-      display: flex; flex-direction: column; justify-content: center;
-      position: relative; padding: 104px 0 44px;
-    }
-    .hero-25 {
-      position: absolute; right: -1vw; top: 14vh;
+    .ghost-25 {
+      position: absolute; right: 0; top: 4vh;
       font-family: var(--disp); font-weight: 800; line-height: 0.85;
-      font-size: clamp(8rem, 30vw, 17rem);
-      background: linear-gradient(180deg, rgba(158, 115, 34, 0.14), transparent 85%);
+      font-size: clamp(7rem, 28vw, 16rem);
+      background: linear-gradient(180deg, rgba(213, 176, 99, 0.14), transparent 85%);
       -webkit-background-clip: text; -webkit-text-fill-color: transparent;
       pointer-events: none; user-select: none;
     }
-    .kicker {
-      font-size: 0.68rem; font-weight: 800; letter-spacing: 0.24em; text-transform: uppercase;
-      color: var(--gold-2); margin-bottom: 10px;
+    .story-grid {
+      display: grid; grid-template-columns: 1fr; gap: 28px; margin-top: 28px;
     }
-    .mega {
-      font-family: var(--disp);
-      font-size: clamp(2.15rem, 8.2vw, 4.4rem);
-      font-weight: 800; line-height: 1.0; letter-spacing: 0.02em;
-      color: var(--ink);
+    @media (min-width: 820px) {
+      .story-grid { grid-template-columns: 1.05fr 0.95fr; align-items: center; gap: 44px; }
     }
-    .script-acc {
-      font-family: var(--script); font-weight: 400; font-size: 1.28em;
-      letter-spacing: 0.01em; text-transform: none; display: inline-block; padding: 0 4px;
-      background: var(--gold-grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    .quote-note {
+      font-size: 0.98rem; color: rgba(245, 243, 238, 0.86); line-height: 1.7;
     }
-    .hero-lead {
-      margin-top: 12px; font-size: 0.94rem; color: var(--muted); max-width: 44ch; font-weight: 500;
+    .portal-links {
+      display: grid; grid-template-columns: 1fr; gap: 16px; margin-top: 68px;
     }
-
-    /* Frosted Glass Stat & Quick-Jump Strip */
-    .glass-bar {
-      margin-top: 24px;
-      display: inline-flex; flex-wrap: wrap; gap: 10px;
-      padding: 10px; border-radius: 20px;
-      background: var(--glass);
-      backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
-      border: 1px solid var(--glass-border);
-      box-shadow: var(--shadow-glass);
-      max-width: 100%;
+    @media (min-width: 768px) { .portal-links { grid-template-columns: repeat(3, 1fr); gap: 20px; } }
+    .portal-card {
+      text-decoration: none; color: var(--ink);
+      display: flex; flex-direction: column; justify-content: space-between; min-height: 165px;
+      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s;
     }
-    .g-stat {
-      padding: 8px 14px; border-radius: 13px;
-      background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(213, 176, 99, 0.18);
-    }
-    .g-stat strong { display: block; font-family: var(--disp); font-size: 1.05rem; color: var(--ink); line-height: 1.1; }
-    .g-stat span { font-size: 0.68rem; font-weight: 700; color: var(--gold-1); letter-spacing: 0.06em; text-transform: uppercase; }
-
-    /* Sticky Frosted Site Jump Bar */
-    .site-jump-wrap {
-      position: sticky; top: calc(68px + env(safe-area-inset-top)); z-index: 80;
-      display: flex; justify-content: flex-start; margin-bottom: 26px;
-    }
-    .site-jump {
-      display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none;
-      padding: 6px; border-radius: 999px;
-      background: var(--glass-strong);
-      backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
-      border: 1px solid var(--glass-border);
-      box-shadow: var(--shadow-glass);
-    }
-    .site-jump::-webkit-scrollbar { display: none; }
-    .jump-pill {
-      padding: 7px 14px; border-radius: 999px; font-size: 0.72rem; font-weight: 700;
-      white-space: nowrap; text-decoration: none; color: var(--muted);
-      transition: all 0.18s;
-    }
-    .jump-pill.active, .jump-pill:hover {
-      background: var(--gold-grad); color: #0A0B0E;
-    }
-
-    /* Multi-Photo Asymmetric Site Showcases */
-    .sites-wrap {
-      display: flex; flex-direction: column; gap: 96px;
-      padding: 16px 0 70px;
-    }
-    @media (min-width: 768px) { .sites-wrap { gap: 130px; } }
-
-    .site-stage {
-      position: relative;
-      display: flex; flex-direction: column; gap: 16px;
-      perspective: 1400px;
-      scroll-margin-top: 130px;
-    }
-    .site-stage.align-right .site-head { align-self: flex-end; text-align: right; }
-
-    /* Frosted Glass Label Plate (Abstract Placement) */
-    .site-head {
-      align-self: flex-start;
-      padding: 14px 18px; border-radius: 20px 6px 20px 6px;
-      background: var(--glass);
-      backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
-      border: 1px solid var(--glass-border);
-      box-shadow: var(--shadow-glass);
-      z-index: 4;
-    }
-    .site-loc {
-      font-size: 0.64rem; font-weight: 800; letter-spacing: 0.22em; text-transform: uppercase;
-      color: var(--gold-2);
-    }
-    .site-name {
-      font-family: var(--disp); font-size: clamp(1.35rem, 4.6vw, 2.1rem);
-      font-weight: 700; color: var(--ink); margin-top: 3px; line-height: 1.08;
-    }
-
-    /* Scattered Dual-Photo 3D Layering */
-    .photo-duo {
-      position: relative;
-      min-height: 300px;
-      display: flex; align-items: center;
-      perspective: 1200px;
-    }
-    @media (min-width: 768px) { .photo-duo { min-height: 400px; } }
-
-    .shot {
-      position: relative; cursor: pointer;
-      transform-style: preserve-3d;
-      will-change: transform, opacity;
-    }
-    .shot img {
-      width: 100%; height: 100%; object-fit: cover; display: block;
-      border-radius: 4px;
-      box-shadow: var(--shadow-photo), 0 0 0 1px rgba(213, 176, 99, 0.28);
-      transition: transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .shot:hover img { transform: scale(1.03); }
-
-    .shot-a { width: 74vw; max-width: 460px; height: 235px; z-index: 2; }
-    .shot-b { width: 56vw; max-width: 340px; height: 190px; z-index: 3; margin-left: -26vw; margin-top: 105px; }
-    .site-stage.align-right .photo-duo { justify-content: flex-end; }
-    .site-stage.align-right .shot-a { order: 2; margin-left: -24vw; }
-    .site-stage.align-right .shot-b { order: 1; margin-left: 0; margin-top: 105px; }
-
-    @media (min-width: 768px) {
-      .shot-a { width: 42vw; max-width: 540px; height: 340px; }
-      .shot-b { width: 30vw; max-width: 390px; height: 255px; margin-left: -10vw; margin-top: 125px; }
-      .site-stage.align-right .shot-a { margin-left: -10vw; }
-      .site-stage.align-right .shot-b { margin-top: 125px; }
-    }
-
-    /* Frosted Glass Contact Signature */
-    .finale {
-      padding: 20px 0 60px;
-      display: flex; justify-content: flex-end;
-    }
-    .finale-glass {
-      width: 100%; max-width: 540px;
-      padding: 26px 24px; border-radius: 26px 8px 26px 8px;
-      background: var(--glass-strong);
-      backdrop-filter: blur(22px); -webkit-backdrop-filter: blur(22px);
-      border: 1px solid var(--glass-border);
-      box-shadow: var(--shadow-glass);
-      text-align: right;
-    }
-    .sig-row {
-      display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; justify-content: flex-end;
-    }
-    .sig-btn {
-      padding: 11px 22px; border-radius: 999px; font-size: 0.74rem; font-weight: 800;
-      letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none;
-      border: 1px solid var(--gold-line); color: var(--gold-1); background: rgba(255,255,255,0.04);
-      transition: transform 0.2s;
-    }
-    .sig-btn.dark { background: var(--gold-grad); color: #0A0B0E; border-color: transparent; }
-    .sig-btn:hover { transform: translateY(-2px); }
-
-    /* Mobile Glass Bottom Dock */
-    .mob-dock {
-      position: fixed; bottom: calc(10px + env(safe-area-inset-bottom)); left: 16px; right: 16px; z-index: 95;
-      padding: 6px; border-radius: 999px;
-      background: var(--glass-strong);
-      backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
-      border: 1px solid var(--glass-border);
-      box-shadow: var(--shadow-glass);
-      display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px;
-    }
-    .mob-dock a {
-      text-align: center; text-decoration: none; padding: 8px 4px; border-radius: 999px;
-      font-size: 0.7rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase;
-      color: var(--muted);
-    }
-    .mob-dock a.active { background: var(--gold-grad); color: #0A0B0E; }
-    @media (min-width: 768px) { .mob-dock { display: none; } }
-
-    /* Lightbox */
-    .modal-backdrop {
-      position: fixed; inset: 0; z-index: 500;
-      background: rgba(5, 6, 9, 0.9); backdrop-filter: blur(18px);
-      display: none; align-items: center; justify-content: center; padding: 16px;
-      perspective: 1400px;
-    }
-    .modal-backdrop.open { display: flex; }
-    .modal-view {
-      max-width: 780px; width: 100%;
-      animation: modal3dIn 0.45s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    @keyframes modal3dIn {
-      from { opacity: 0; transform: rotateX(14deg) scale(0.92) translateY(24px); }
-      to   { opacity: 1; transform: rotateX(0) scale(1) translateY(0); }
-    }
-    .modal-frame {
-      position: relative; overflow: hidden; border-radius: 6px;
-      box-shadow: 0 34px 80px rgba(0, 0, 0, 0.9), 0 0 0 1px var(--glass-border);
-    }
-    .modal-frame img { width: 100%; max-height: 70vh; object-fit: cover; display: block; }
-    .lb-nav {
-      position: absolute; top: 50%; transform: translateY(-50%);
-      width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--glass-border);
-      background: var(--glass-strong); color: var(--gold-1); font-size: 1.15rem;
-      cursor: pointer; display: flex; align-items: center; justify-content: center;
-      backdrop-filter: blur(10px);
-    }
-    .lb-prev { left: 10px; }
-    .lb-next { right: 10px; }
-    .lb-dots { display: flex; gap: 6px; align-items: center; }
-    .lb-dot { width: 7px; height: 7px; border-radius: 50%; background: rgba(213, 176, 99, 0.28); cursor: pointer; transition: all 0.2s; }
-    .lb-dot.active { width: 20px; border-radius: 999px; background: var(--gold-1); }
+    .portal-card:hover { transform: translateY(-5px); border-color: var(--gold-1); }
+    .portal-title { font-family: var(--disp); font-size: 1.15rem; font-weight: 700; color: #fff; margin: 6px 0; }
+    .portal-arrow { font-size: 0.74rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold-1); margin-top: 14px; }
   </style>
 </head>
 <body>
-  <div class="scroll-bar" id="scrollBar"></div>
-
-  <header class="top-nav">
-    <a href="#top" class="brand">
-      <img src="./icons/logo.png" alt="Vish Contractors" />
-      <span>VISH CONTRACTORS</span>
-    </a>
-    <nav class="nav-links">
-      <a href="#top">Overview</a>
-      <a href="#sites">Work</a>
-      <a href="#finale">Contact</a>
-    </nav>
-    <a href="tel:+919224263821" class="nav-cta">Call</a>
-  </header>
-
-  <main id="top" class="flow">
-    <!-- Hero -->
-    <section class="hero in-view">
-      <div class="hero-25" id="hero25">25</div>
-      <div class="fly-left">
-        <div class="kicker">Mumbai &amp; MMR &bull; Sanjay Vishwakarma</div>
-        <h1 class="mega">25 Years <span class="script-acc">of</span><br/>Woodwork <span class="script-acc">&amp;</span> Doors.</h1>
-        <p class="hero-lead">High-rise door &amp; frame execution, custom wardrobes, kitchens, and commercial carpentry.</p>
-        <div class="glass-bar">
-          <div class="g-stat"><strong>25+ Yrs</strong><span>Experience</span></div>
-          <div class="g-stat"><strong>650+</strong><span>Doors &amp; Frames</span></div>
-          <div class="g-stat"><strong>4 Sites</strong><span>Showcase</span></div>
+  <main class="page-shell">
+    <section class="hero-home reveal-stage in-view">
+      <div class="ghost-25">25</div>
+      <div class="fly-left" style="max-width:680px;">
+        <div class="kicker">Mumbai &amp; MMR &bull; Est. 25 Years</div>
+        <h1 class="mega">Hands <span class="script-acc">on</span> Timber.<br/>Word <span class="script-acc">on</span> Site.</h1>
+        <p class="lead">Built by <strong>Sanjay Vishwakarma</strong> and our dedicated karigar teams — 25 years of honest woodwork, tower doors, and homes finished with personal care.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:24px;">
+          <a href="/projects" class="btn gold">Explore Built Sites →</a>
+          <a href="/craft" class="btn">How We Work</a>
         </div>
       </div>
     </section>
 
-    <!-- Sticky Site Quick-Jump Bar -->
-    <div class="site-jump-wrap" id="sites">
-      <nav class="site-jump" aria-label="Jump to site">
-        <a href="#site-andheri" class="jump-pill active">Andheri West</a>
-        <a href="#site-bandra" class="jump-pill">Bandra West</a>
-        <a href="#site-borivali" class="jump-pill">Borivali</a>
-        <a href="#site-parel" class="jump-pill">Lower Parel</a>
-      </nav>
-    </div>
+    <section class="story-grid reveal-stage">
+      <div class="glass-plate fly-left">
+        <div class="kicker">From Sanjay’s Notebook</div>
+        <p class="quote-note">
+          “A door only shuts properly when the frame is set true on day one. Whether it is 650 apartment doors in a rising tower or a family’s first bedroom wardrobe, I still check every hinge, lock, and edge myself before handover.”
+        </p>
+        <div style="margin-top:16px;font-family:var(--script);font-size:1.85rem;color:var(--gold-1);">Sanjay Vishwakarma</div>
+        <div style="font-size:0.74rem;color:var(--muted);letter-spacing:0.12em;text-transform:uppercase;">Founder &amp; Principal Contractor</div>
+      </div>
 
-    <!-- Multi-Photo Sites -->
-    <section class="sites-wrap" id="sitesWrap"></section>
-
-    <!-- Glassmorphic Contact Signature -->
-    <section class="finale" id="finale">
-      <div class="finale-glass fly-right">
-        <div class="kicker">Vish Contractors</div>
-        <h2 class="mega" style="font-size:clamp(1.85rem,6.4vw,3rem);">Sanjay <span class="script-acc">Vishwakarma</span></h2>
-        <div style="margin-top:8px;font-size:0.86rem;color:var(--muted);">Mumbai &amp; MMR &bull; Doors, Carpentry &amp; Turnkey Interiors</div>
-        <div class="sig-row">
-          <a href="tel:+919224263821" class="sig-btn dark">+91 92242 63821</a>
-          <a href="https://wa.me/919224263821" target="_blank" rel="noopener" class="sig-btn">WhatsApp</a>
+      <div class="photo-duo fly-right" style="min-height:280px;">
+        <div class="shot shot-a" data-depth="0.05" onclick="openLightbox('andheri', 0)">
+          <img src="./gallery/andheri-doors.jpg" alt="Tower entrance door craft" />
+        </div>
+        <div class="shot shot-b" data-depth="-0.07" onclick="openLightbox('bandra', 0)">
+          <img src="./gallery/bandra-wardrobe.jpg" alt="Fluted walnut wardrobe" />
         </div>
       </div>
+    </section>
+
+    <section class="portal-links reveal-stage">
+      <a href="/projects" class="glass-plate portal-card fly-left">
+        <div>
+          <div class="kicker">01 · Sites</div>
+          <div class="portal-title">Built <span class="script-acc">Spaces</span></div>
+          <p style="font-size:0.84rem;color:var(--muted);">Andheri West, Bandra, Borivali &amp; Lower Parel — view multi-photo site work.</p>
+        </div>
+        <div class="portal-arrow">Open Gallery →</div>
+      </a>
+
+      <a href="/craft" class="glass-plate portal-card fly-up">
+        <div>
+          <div class="kicker">02 · Method</div>
+          <div class="portal-title">Tools <span class="script-acc">&amp;</span> Process</div>
+          <p style="font-size:0.84rem;color:var(--muted);">How our karigars measure, frame, fit hardware, and inspect every room.</p>
+        </div>
+        <div class="portal-arrow">See Our Craft →</div>
+      </a>
+
+      <a href="/contact" class="glass-plate portal-card fly-right">
+        <div>
+          <div class="kicker">03 · Direct</div>
+          <div class="portal-title">Walk <span class="script-acc">Your</span> Site</div>
+          <p style="font-size:0.84rem;color:var(--muted);">Speak directly with Sanjay Vishwakarma on call or WhatsApp.</p>
+        </div>
+        <div class="portal-arrow">Get in Touch →</div>
+      </a>
     </section>
   </main>
 
-  <nav class="mob-dock" aria-label="Mobile navigation">
-    <a href="#top" class="active">Overview</a>
-    <a href="#sites">Work</a>
-    <a href="#finale">Contact</a>
-  </nav>
-
-  <div id="projModal" class="modal-backdrop" onclick="if(event.target===this) closeProjModal()">
-    <div class="modal-view" ontouchstart="_lbX=event.touches[0].clientX" ontouchend="if(_lbX!==null){const dx=event.changedTouches[0].clientX-_lbX;if(Math.abs(dx)>40)stepLightbox(dx<0?1:-1);}_lbX=null;">
-      <div class="modal-frame">
-        <img id="pmImg" src="" alt="" />
-        <button type="button" class="lb-nav lb-prev" aria-label="Previous photo" onclick="stepLightbox(-1)">‹</button>
-        <button type="button" class="lb-nav lb-next" aria-label="Next photo" onclick="stepLightbox(1)">›</button>
-      </div>
-      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:14px;padding:12px 16px;border-radius:16px;background:var(--glass-strong);backdrop-filter:blur(16px);border:1px solid var(--glass-border);">
-        <div>
-          <div id="pmLoc" style="font-size:0.64rem;font-weight:800;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold-2);"></div>
-          <div id="pmTitle" style="font-family:var(--disp);font-size:1.1rem;font-weight:700;color:var(--ink);margin-top:2px;"></div>
-        </div>
-        <div class="lb-dots" id="lbDots"></div>
-        <button type="button" class="sig-btn dark" style="padding:8px 16px;" onclick="closeProjModal()">Close</button>
-      </div>
-    </div>
-  </div>
-
+  <script src="./shared.js"></script>
   <script>
-    const SITES = [
-      {
-        id: 'andheri',
-        location: 'Andheri West · 652+ Doors',
-        title: 'Tower Doors',
-        scriptWord: '& Frames',
-        photos: ['./gallery/andheri-doors.jpg', './gallery/andheri-hallway.jpg']
-      },
-      {
-        id: 'bandra',
-        location: 'Bandra West · Residence',
-        title: 'Walnut',
-        scriptWord: 'Interiors',
-        photos: ['./gallery/bandra-wardrobe.jpg', './gallery/bandra-living.jpg']
-      },
-      {
-        id: 'borivali',
-        location: 'Borivali · Penthouse',
-        title: 'Kitchen',
-        scriptWord: '& Joinery',
-        photos: ['./gallery/borivali-kitchen.jpg', './gallery/borivali-pantry.jpg']
-      },
-      {
-        id: 'parel',
-        location: 'Lower Parel · Commercial',
-        title: 'Executive',
-        scriptWord: 'Spaces',
-        photos: ['./gallery/parel-office.jpg', './gallery/parel-reception.jpg']
-      }
-    ];
-
-    function escapeHTML(s) {
-      return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-    }
-
-    function renderSites() {
-      const wrap = document.getElementById('sitesWrap');
-      if (!wrap) return;
-      wrap.innerHTML = SITES.map((s, idx) => {
-        const right = idx % 2 === 1;
-        const headFly = right ? 'fly-right' : 'fly-left';
-        const shotAFly = right ? 'fly-right' : 'fly-left';
-        const shotBFly = right ? 'fly-left' : 'fly-right';
-        return `
-          <article id="site-${escapeHTML(s.id)}" class="site-stage ${right ? 'align-right' : ''}" data-site="${escapeHTML(s.id)}">
-            <div class="site-head ${headFly}">
-              <div class="site-loc">${escapeHTML(s.location)}</div>
-              <h2 class="site-name">${escapeHTML(s.title)} <span class="script-acc">${escapeHTML(s.scriptWord)}</span></h2>
-            </div>
-            <div class="photo-duo">
-              <div class="shot shot-a ${shotAFly}" data-depth="0.06" onclick="openLightbox('${escapeHTML(s.id)}', 0)">
-                <img src="${escapeHTML(s.photos[0])}" alt="${escapeHTML(s.title)} 1" loading="lazy" />
-              </div>
-              <div class="shot shot-b ${shotBFly}" data-depth="-0.08" onclick="openLightbox('${escapeHTML(s.id)}', 1)">
-                <img src="${escapeHTML(s.photos[1])}" alt="${escapeHTML(s.title)} 2" loading="lazy" />
-              </div>
-            </div>
-          </article>
-        `;
-      }).join('');
-    }
-
-    let _lbSite = null, _lbIdx = 0, _lbX = null;
-    function openLightbox(siteId, idx = 0) {
-      const s = SITES.find(x => x.id === siteId);
-      if (!s) return;
-      _lbSite = s;
-      _lbIdx = Math.max(0, Math.min(s.photos.length - 1, idx));
-      updateLightbox();
-      document.getElementById('projModal').classList.add('open');
-    }
-    function stepLightbox(delta) {
-      if (!_lbSite) return;
-      _lbIdx = (_lbIdx + delta + _lbSite.photos.length) % _lbSite.photos.length;
-      updateLightbox();
-    }
-    function updateLightbox() {
-      if (!_lbSite) return;
-      document.getElementById('pmImg').src = _lbSite.photos[_lbIdx];
-      document.getElementById('pmImg').alt = _lbSite.title;
-      document.getElementById('pmLoc').textContent = `${_lbSite.location} · ${_lbIdx + 1} / ${_lbSite.photos.length}`;
-      document.getElementById('pmTitle').textContent = `${_lbSite.title} ${_lbSite.scriptWord}`;
-      document.getElementById('lbDots').innerHTML = _lbSite.photos.map((_, i) =>
-        `<span class="lb-dot ${i === _lbIdx ? 'active' : ''}" onclick="_lbIdx=${i};updateLightbox();"></span>`
-      ).join('');
-    }
-    function closeProjModal() { document.getElementById('projModal').classList.remove('open'); }
-
-    renderSites();
-
-    /* Out-of-frame scroll triggers + active site pill highlight */
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach(en => {
-        if (en.isIntersecting) {
-          en.target.classList.add('in-view');
-          const sid = en.target.dataset.site;
-          if (sid) {
-            document.querySelectorAll('.jump-pill').forEach(p => {
-              p.classList.toggle('active', p.getAttribute('href') === '#site-' + sid);
-            });
-          }
-        }
-      });
-    }, { threshold: 0.16 });
-    document.querySelectorAll('.site-stage, #finale').forEach(el => io.observe(el));
-
-    const bar = document.getElementById('scrollBar');
-    const hero25 = document.getElementById('hero25');
-    function onScrollFrame() {
-      const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
-      const p = Math.max(0, Math.min(1, window.scrollY / maxScroll));
-      if (bar) bar.style.width = (p * 100).toFixed(1) + '%';
-      if (hero25) hero25.style.transform = `translate3d(0, ${(window.scrollY * 0.16).toFixed(1)}px, 0)`;
-
-      document.querySelectorAll('.site-stage.in-view .shot').forEach(el => {
-        const d = parseFloat(el.dataset.depth) || 0;
-        const r = el.getBoundingClientRect();
-        const off = (r.top + r.height / 2) - (window.innerHeight / 2);
-        const ty = off * d;
-        const rx = Math.max(-7, Math.min(7, off * -0.01));
-        const ry = Math.max(-7, Math.min(7, off * (d > 0 ? 0.008 : -0.008)));
-        el.style.transform = `translate3d(0, ${ty.toFixed(1)}px, 0) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`;
-      });
-      requestAnimationFrame(onScrollFrame);
-    }
-    requestAnimationFrame(onScrollFrame);
+    mountChrome('home');
+    initScrollMotion();
   </script>
 </body>
 </html>
