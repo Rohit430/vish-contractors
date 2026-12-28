@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>VISH CONTRACTORS — 25+ Years</title>
-  <meta name="description" content="Vish Contractors • Sanjay Vishwakarma • 25+ Years • Architectural Woodwork, Doors & Turnkey Spaces" />
-  <meta property="og:title" content="VISH CONTRACTORS — Architectural Woodwork" />
+  <title>Vish Contractors — 25 Years in Motion</title>
+  <meta name="description" content="Vish Contractors • Sanjay Vishwakarma • 25 Years of Architectural Woodwork" />
+  <meta property="og:title" content="Vish Contractors — Portfolio" />
   <meta property="og:image" content="./icons/logo.png" />
   <meta name="theme-color" content="#05070B" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -14,18 +14,17 @@
   <link rel="apple-touch-icon" href="./icons/logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
       --bg: #05070B;
       --ink: #F8FAFC;
-      --muted: #8492A6;
-      --g1: #F7E3A1;
+      --muted: #7C8B9E;
+      --g1: #FAEBBE;
       --g2: #D8AF5A;
-      --g3: #9C7228;
+      --g3: #8F6822;
       --gold: linear-gradient(135deg, #FAEBBE 0%, #D8AF5A 52%, #9C7228 100%);
       --line: rgba(216, 175, 90, 0.22);
-      --glass: rgba(13, 17, 26, 0.62);
       --disp: 'Cinzel', Georgia, serif;
       --sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
     }
@@ -39,553 +38,430 @@
       overflow-x: clip;
       -webkit-font-smoothing: antialiased;
       font-variant-numeric: tabular-nums;
-      padding-bottom: calc(82px + env(safe-area-inset-bottom));
     }
-    @media (min-width: 768px) { body { padding-bottom: 24px; } }
 
-    /* Ambient Interactive Geometric Canvas */
-    #bgCanvas {
+    /* Ambient Gold Dust Canvas */
+    #dustCanvas {
       position: fixed; inset: 0; width: 100%; height: 100%;
-      z-index: 0; pointer-events: none; opacity: 0.72;
-    }
-    .page-layer { position: relative; z-index: 2; }
-    .container { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 18px; }
-
-    /* Keyframes */
-    @keyframes spinSlow { to { transform: rotate(360deg); } }
-    @keyframes spinRev { to { transform: rotate(-360deg); } }
-    @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-    @keyframes morphBlob {
-      0%, 100% { border-radius: 62% 38% 54% 46% / 44% 58% 42% 56%; transform: translate3d(0,0,0) scale(1); }
-      50% { border-radius: 42% 58% 38% 62% / 58% 42% 56% 44%; transform: translate3d(8px,-10px,0) scale(1.04); }
-    }
-    @keyframes beamSweep {
-      0% { transform: translateX(-120%) skewX(-24deg); }
-      50%, 100% { transform: translateX(220%) skewX(-24deg); }
+      z-index: 0; pointer-events: none;
     }
 
-    .reveal {
-      opacity: 0; transform: translateY(28px) scale(0.96);
+    /* Top Scroll Progress Hairline */
+    .scroll-bar {
+      position: fixed; top: 0; left: 0; height: 2px; width: 0%; z-index: 120;
+      background: var(--gold);
+      box-shadow: 0 0 14px rgba(216, 175, 90, 0.7);
+    }
+
+    /* Minimal Floating Top Mark */
+    .top-mark {
+      position: fixed; top: calc(12px + env(safe-area-inset-top)); left: 16px; right: 16px;
+      z-index: 100; display: flex; align-items: center; justify-content: space-between;
+      pointer-events: none;
+    }
+    .mark-pill {
+      pointer-events: auto;
+      display: inline-flex; align-items: center; gap: 9px;
+      padding: 6px 12px 6px 6px; border-radius: 999px;
+      background: rgba(9, 12, 19, 0.72); border: 1px solid var(--line);
+      backdrop-filter: blur(14px); text-decoration: none;
+    }
+    .mark-pill img { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; border: 1px solid var(--g2); }
+    .mark-pill span {
+      font-family: var(--disp); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.14em;
+      color: var(--g1);
+    }
+    .chap-pill {
+      pointer-events: auto;
+      padding: 7px 12px; border-radius: 999px;
+      background: rgba(9, 12, 19, 0.72); border: 1px solid var(--line);
+      backdrop-filter: blur(14px);
+      font-family: var(--disp); font-size: 0.68rem; font-weight: 700; letter-spacing: 0.14em;
+      color: var(--g2);
+    }
+
+    /* Fixed Cinematic Stick-Craftsman Stage (reacts to scroll!) */
+    .cinema-stage {
+      position: fixed; inset: 0; z-index: 1;
+      display: flex; align-items: center; justify-content: center;
+      pointer-events: none;
+      opacity: 0.92;
+    }
+    .cinema-svg {
+      width: min(94vw, 520px);
+      height: auto;
+      overflow: visible;
+      filter: drop-shadow(0 0 24px rgba(216, 175, 90, 0.14));
+    }
+    .s-line {
+      fill: none; stroke: var(--g2); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
+    }
+    .s-bright {
+      fill: none; stroke: var(--g1); stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round;
+    }
+    .s-dim {
+      fill: none; stroke: rgba(216, 175, 90, 0.25); stroke-width: 1.2; stroke-linecap: round;
+    }
+
+    /* Scroll Story Chapters */
+    .story { position: relative; z-index: 5; }
+    .chapter {
+      min-height: 92vh;
+      display: flex; flex-direction: column; justify-content: flex-end;
+      padding: 88px 18px 84px;
+      max-width: 1080px; margin: 0 auto;
+    }
+    @media (min-width: 768px) {
+      .chapter { justify-content: center; padding: 96px 28px; }
+    }
+
+    .ch-card {
+      max-width: 440px;
+      padding: 22px 20px;
+      border-radius: 26px 8px 26px 8px;
+      background: rgba(8, 11, 18, 0.72);
+      border: 1px solid var(--line);
+      backdrop-filter: blur(16px);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+      opacity: 0; transform: translateY(34px) scale(0.97);
       transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
     }
-    .reveal.in { opacity: 1; transform: translateY(0) scale(1); }
+    .chapter.active .ch-card { opacity: 1; transform: translateY(0) scale(1); }
+    .ch-right { margin-left: auto; }
 
-    /* Floating Minimal Top Rail */
-    .topbar {
-      position: sticky; top: 0; z-index: 90;
-      padding: calc(10px + env(safe-area-inset-top)) 16px 10px;
-      display: flex; align-items: center; justify-content: space-between;
-      backdrop-filter: blur(18px);
-      background: linear-gradient(to bottom, rgba(5,7,11,0.88), rgba(5,7,11,0.45));
-      border-bottom: 1px solid rgba(216, 175, 90, 0.14);
+    .ch-idx {
+      font-size: 0.66rem; font-weight: 700; letter-spacing: 0.26em; text-transform: uppercase;
+      color: var(--g2); margin-bottom: 8px;
     }
-    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
-    .brand-ring {
-      width: 34px; height: 34px; border-radius: 50%; padding: 2px;
-      background: var(--gold); display: flex; align-items: center; justify-content: center;
-    }
-    .brand-ring img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; background: #05070B; }
-    .brand-txt {
-      font-family: var(--disp); font-size: 0.86rem; font-weight: 700; letter-spacing: 0.12em;
+    .ch-title {
+      font-family: var(--disp); font-size: clamp(1.65rem, 6.2vw, 2.55rem);
+      font-weight: 800; line-height: 1.06; letter-spacing: 0.04em;
       background: var(--gold); -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      margin-bottom: 8px;
     }
-    .top-cta {
-      padding: 7px 14px; border-radius: 999px; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.06em;
-      text-transform: uppercase; text-decoration: none;
-      background: var(--gold); color: #05070B;
-      box-shadow: 0 4px 18px rgba(216, 175, 90, 0.25);
+    .ch-meta {
+      font-size: 0.84rem; color: rgba(248, 250, 252, 0.72); letter-spacing: 0.04em;
     }
 
-    /* Sculptural Abstract Hero */
-    .hero {
-      min-height: 76vh;
-      display: flex; flex-direction: column; justify-content: center;
-      padding: 26px 0 18px; position: relative;
+    /* Chapter III Work Monoliths */
+    .work-rail {
+      display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory;
+      margin-top: 14px; padding-bottom: 6px; scrollbar-width: none;
     }
-    .hero-grid {
-      display: grid; grid-template-columns: 1fr; gap: 26px; align-items: center;
+    .work-rail::-webkit-scrollbar { display: none; }
+    .work-tile {
+      flex: 0 0 76%; scroll-snap-align: start;
+      height: 190px; border-radius: 20px 6px 20px 6px;
+      border: 1px solid var(--line); overflow: hidden; position: relative;
+      background: linear-gradient(145deg, rgba(22, 29, 46, 0.88), rgba(7, 10, 16, 0.95));
+      cursor: pointer; transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
     }
-    @media (min-width: 860px) { .hero-grid { grid-template-columns: 1.1fr 0.9fr; gap: 40px; } }
-
-    .hero-monolith {
-      position: relative; padding: 28px 22px;
-      border-radius: 28px 8px 28px 8px;
-      background: linear-gradient(155deg, rgba(18, 24, 38, 0.82), rgba(7, 10, 16, 0.92));
-      border: 1px solid var(--line);
-      backdrop-filter: blur(20px);
-      overflow: hidden;
-      box-shadow: 0 32px 70px rgba(0, 0, 0, 0.75);
-      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .hero-monolith::before {
-      content: "25"; position: absolute; right: -10px; bottom: -26px;
-      font-family: var(--disp); font-size: clamp(7rem, 24vw, 11rem); font-weight: 800; line-height: 1;
-      background: linear-gradient(180deg, rgba(216,175,90,0.16), transparent 85%);
-      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-      pointer-events: none; user-select: none;
-    }
-    .hero-monolith::after {
-      content: ""; position: absolute; inset: 0; width: 35%;
-      background: linear-gradient(90deg, transparent, rgba(250, 235, 190, 0.12), transparent);
-      animation: beamSweep 7s ease-in-out infinite; pointer-events: none;
-    }
-
-    .tag-line {
-      font-size: 0.68rem; font-weight: 800; letter-spacing: 0.22em; text-transform: uppercase;
-      color: var(--g1); margin-bottom: 10px;
-    }
-    .hero-title {
-      font-family: var(--disp); font-size: clamp(2rem, 7.5vw, 3.35rem);
-      font-weight: 800; line-height: 1.02; letter-spacing: 0.04em; margin-bottom: 10px;
-      background: var(--gold); -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-    }
-    .hero-sub {
-      font-size: 0.88rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
-      color: rgba(248, 250, 252, 0.78); margin-bottom: 22px;
-    }
-
-    .btn-row { display: flex; flex-wrap: wrap; gap: 10px; position: relative; z-index: 2; }
-    .btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      padding: 12px 20px; border-radius: 999px; font-size: 0.8rem; font-weight: 800;
-      letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none;
-      border: 0; cursor: pointer; transition: transform 0.18s;
-    }
-    .btn:active { transform: scale(0.95); }
-    .btn-gold { background: var(--gold); color: #05070B; box-shadow: 0 10px 28px rgba(216,175,90,0.3); }
-    .btn-ghost { background: rgba(255,255,255,0.04); color: var(--g1); border: 1px solid var(--line); }
-
-    /* Orbital Kinetic Sculpture */
-    .orbit-stage {
-      display: flex; align-items: center; justify-content: center;
-      position: relative; height: 240px;
-    }
-    .orbit-ring-1 {
-      position: absolute; width: 220px; height: 220px; border-radius: 50%;
-      border: 1px dashed rgba(216, 175, 90, 0.35);
-      animation: spinSlow 24s linear infinite;
-    }
-    .orbit-ring-2 {
-      position: absolute; width: 172px; height: 172px;
-      border: 1px solid rgba(250, 235, 190, 0.22);
-      animation: morphBlob 9s ease-in-out infinite;
-    }
-    .orbit-core {
-      position: relative; z-index: 2; width: 126px; height: 126px; border-radius: 50%;
-      background: radial-gradient(circle at 30% 30%, rgba(216,175,90,0.22), rgba(10,14,22,0.95));
-      border: 1.5px solid var(--g2);
-      display: flex; flex-direction: column; align-items: center; justify-content: center;
-      box-shadow: 0 0 40px rgba(216, 175, 90, 0.22);
-    }
-    .orbit-core img { width: 58px; height: 58px; border-radius: 50%; object-fit: cover; margin-bottom: 4px; }
-    .orbit-core span {
-      font-family: var(--disp); font-size: 0.72rem; font-weight: 800; letter-spacing: 0.14em; color: var(--g1);
-    }
-    .orbit-sat {
-      position: absolute; padding: 6px 12px; border-radius: 999px;
-      background: rgba(13, 17, 26, 0.88); border: 1px solid var(--line);
-      backdrop-filter: blur(10px); font-size: 0.7rem; font-weight: 800; letter-spacing: 0.06em;
-      color: var(--g1); box-shadow: 0 8px 20px rgba(0,0,0,0.5);
-    }
-    .sat-1 { top: 12px; left: 8%; }
-    .sat-2 { bottom: 16px; left: 4%; }
-    .sat-3 { top: 44%; right: 2%; }
-
-    /* Kinetic Marquee Ribbon */
-    .marquee-wrap {
-      overflow: hidden; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
-      background: rgba(216, 175, 90, 0.04); padding: 11px 0; margin: 14px 0 28px;
-    }
-    .marquee-track {
-      display: flex; width: max-content; gap: 28px;
-      animation: marquee 22s linear infinite;
-    }
-    .marquee-item {
-      font-family: var(--disp); font-size: 0.74rem; font-weight: 700;
-      letter-spacing: 0.22em; color: var(--g1); white-space: nowrap;
-    }
-
-    /* Abstract Spatial Pillars */
-    .sec { padding: 22px 0; }
-    .sec-label {
-      font-size: 0.68rem; font-weight: 800; letter-spacing: 0.22em; text-transform: uppercase;
-      color: var(--g2); margin-bottom: 14px;
-    }
-    .abstract-grid {
-      display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory;
-      padding-bottom: 8px; scrollbar-width: none;
-    }
-    .abstract-grid::-webkit-scrollbar { display: none; }
-    .abstract-grid > * { flex: 0 0 72%; scroll-snap-align: start; }
-    @media (min-width: 768px) {
-      .abstract-grid { display: grid; grid-template-columns: repeat(4, 1fr); overflow: visible; }
-      .abstract-grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
-      .abstract-grid > * { flex: unset; }
-    }
-
-    .shard {
-      position: relative; overflow: hidden;
-      padding: 22px 18px;
-      border-radius: 24px 6px 24px 6px;
-      background: linear-gradient(155deg, rgba(22, 29, 46, 0.75), rgba(8, 11, 18, 0.9));
-      border: 1px solid var(--line);
-      backdrop-filter: blur(14px);
-      display: flex; flex-direction: column; justify-content: space-between; min-height: 158px;
-      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s;
-    }
-    .shard:hover { transform: translateY(-6px); border-color: var(--g1); }
-    .shard svg { width: 42px; height: 42px; stroke: var(--g1); fill: none; stroke-width: 1.5; }
-    .shard-num {
-      position: absolute; top: 14px; right: 16px;
-      font-family: var(--disp); font-size: 0.78rem; color: rgba(216,175,90,0.45); font-weight: 700;
-    }
-    .shard-title { font-family: var(--disp); font-size: 0.95rem; font-weight: 700; color: #fff; letter-spacing: 0.04em; margin-top: 18px; }
-
-    /* Visual Gallery Monoliths */
-    .filter-row { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 10px; scrollbar-width: none; }
-    .filter-row::-webkit-scrollbar { display: none; }
-    .f-pill {
-      padding: 7px 14px; border-radius: 999px; font-size: 0.7rem; font-weight: 800; letter-spacing: 0.1em;
-      text-transform: uppercase; white-space: nowrap; cursor: pointer;
-      background: rgba(255,255,255,0.03); color: var(--muted); border: 1px solid rgba(255,255,255,0.1);
-      transition: all 0.2s;
-    }
-    .f-pill.active { background: var(--gold); color: #05070B; border-color: transparent; }
-
-    .work-monolith {
-      position: relative; height: 270px; overflow: hidden; cursor: pointer;
-      border-radius: 26px 8px 26px 8px; border: 1px solid var(--line);
-      background: radial-gradient(circle at 50% 35%, rgba(216,175,90,0.16), transparent 65%), #0C101B;
-    }
-    .work-monolith img {
-      width: 100%; height: 100%; object-fit: cover; display: block;
-      transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .work-monolith:hover img { transform: scale(1.08); }
-    .work-geo {
-      width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;
-      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .work-monolith:hover .work-geo { transform: scale(1.08) rotate(3deg); }
-    .work-cap {
-      position: absolute; inset: 0; padding: 18px;
-      background: linear-gradient(to top, rgba(5,7,11,0.95) 8%, rgba(5,7,11,0.2) 55%, transparent 100%);
+    @media (min-width: 768px) { .work-tile { flex: 1; height: 210px; } }
+    .work-tile:hover { transform: translateY(-4px); border-color: var(--g1); }
+    .work-tile img { width: 100%; height: 100%; object-fit: cover; display: block; opacity: 0.85; }
+    .work-tile-cap {
+      position: absolute; inset: 0; padding: 14px;
+      background: linear-gradient(to top, rgba(5,7,11,0.95) 8%, transparent 70%);
       display: flex; flex-direction: column; justify-content: flex-end;
     }
-    .work-cap span { font-size: 0.66rem; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: var(--g1); }
-    .work-cap strong { font-family: var(--disp); font-size: 1.02rem; color: #fff; margin-top: 3px; }
+    .work-tile-cap span { font-size: 0.62rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--g1); }
+    .work-tile-cap strong { font-family: var(--disp); font-size: 0.92rem; color: #fff; margin-top: 2px; }
 
-    /* Minimal Direct Dock */
-    .quote-shard {
-      border-radius: 28px 8px 28px 8px; padding: 22px 18px;
-      background: linear-gradient(155deg, rgba(20, 27, 45, 0.86), rgba(7, 10, 16, 0.96));
-      border: 1px solid var(--line); backdrop-filter: blur(18px);
-      display: flex; flex-direction: column; gap: 12px;
+    /* Signature Final Plate */
+    .sig-row {
+      display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px;
     }
-    .q-row { display: grid; grid-template-columns: 1fr; gap: 9px; }
-    @media (min-width: 640px) { .q-row { grid-template-columns: 1fr 1fr auto; } }
-    .q-inp {
-      width: 100%; padding: 12px 14px; border-radius: 14px;
-      border: 1px solid rgba(216,175,90,0.22); background: rgba(255,255,255,0.04);
-      color: #fff; font-size: 16px; outline: none;
+    .sig-link {
+      padding: 10px 18px; border-radius: 999px; font-size: 0.74rem; font-weight: 700;
+      letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none;
+      border: 1px solid var(--line); color: var(--g1); background: rgba(255,255,255,0.03);
+      transition: all 0.2s;
     }
-    .q-inp:focus { border-color: var(--g1); }
+    .sig-link.primary { background: var(--gold); color: #05070B; border-color: transparent; }
 
-    /* Mobile Floating Glass Pill Dock */
-    .dock {
-      position: fixed; bottom: calc(10px + env(safe-area-inset-bottom)); left: 14px; right: 14px; z-index: 95;
-      background: rgba(11, 15, 24, 0.86); backdrop-filter: blur(20px);
-      border: 1px solid var(--line); border-radius: 999px;
-      padding: 6px 8px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px;
-      box-shadow: 0 14px 36px rgba(0,0,0,0.65);
+    /* Scroll Hint */
+    .scroll-cue {
+      position: fixed; bottom: calc(16px + env(safe-area-inset-bottom)); left: 50%; transform: translateX(-50%);
+      z-index: 90; font-size: 0.64rem; font-weight: 700; letter-spacing: 0.24em; text-transform: uppercase;
+      color: var(--g2); opacity: 0.8; transition: opacity 0.3s; pointer-events: none;
     }
-    .dock a {
-      text-align: center; text-decoration: none; padding: 9px 4px; border-radius: 999px;
-      font-size: 0.68rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted);
-    }
-    .dock a.active { background: var(--gold); color: #05070B; }
-    @media (min-width: 768px) { .dock { display: none; } }
 
-    /* Modal */
+    /* Lightbox */
     .modal-backdrop {
       position: fixed; inset: 0; z-index: 500;
-      background: rgba(3, 5, 9, 0.86); backdrop-filter: blur(12px);
-      display: none; align-items: flex-end; justify-content: center;
+      background: rgba(3, 5, 9, 0.88); backdrop-filter: blur(12px);
+      display: none; align-items: center; justify-content: center; padding: 16px;
     }
-    @media (min-width: 640px) { .modal-backdrop { align-items: center; padding: 16px; } }
     .modal-backdrop.open { display: flex; }
     .modal-card {
-      background: #0D121E; border: 1px solid var(--line); width: 100%; max-width: 540px;
-      border-radius: 26px 26px 0 0; overflow: hidden;
+      background: #0C101B; border: 1px solid var(--line); width: 100%; max-width: 520px;
+      border-radius: 24px 8px 24px 8px; overflow: hidden;
     }
-    @media (min-width: 640px) { .modal-card { border-radius: 24px; } }
   </style>
 </head>
 <body>
-  <canvas id="bgCanvas" aria-hidden="true"></canvas>
+  <div class="scroll-bar" id="scrollBar"></div>
+  <canvas id="dustCanvas" aria-hidden="true"></canvas>
 
-  <div class="page-layer">
-    <header class="topbar">
-      <a href="#top" class="brand">
-        <span class="brand-ring"><img src="./icons/logo.png" alt="VC" /></span>
-        <span class="brand-txt">VISH CONTRACTORS</span>
-      </a>
-      <a href="tel:+919224263821" class="top-cta">Call</a>
-    </header>
+  <header class="top-mark">
+    <a href="#ch1" class="mark-pill">
+      <img src="./icons/logo.png" alt="Vish Contractors" />
+      <span>VISH CONTRACTORS</span>
+    </a>
+    <div class="chap-pill" id="chapIndicator">I / IV</div>
+  </header>
 
-    <main id="top" class="container">
-      <!-- Abstract Hero -->
-      <section class="hero">
-        <div class="hero-grid">
-          <div class="hero-monolith" id="heroVCard">
-            <div class="tag-line">Est. 25+ Years • Mumbai</div>
-            <h1 class="hero-title">VISH<br/>CONTRACTORS</h1>
-            <div class="hero-sub">Sanjay Vishwakarma</div>
-            <div class="btn-row">
-              <a href="tel:+919224263821" class="btn btn-gold">+91 92242 63821</a>
-              <a href="https://wa.me/919224263821" target="_blank" rel="noopener" class="btn btn-ghost">WhatsApp</a>
-            </div>
-          </div>
+  <!-- Fixed Scroll-Animated Stick-Craftsman Stage -->
+  <div class="cinema-stage" aria-hidden="true">
+    <svg class="cinema-svg" viewBox="0 0 400 320">
+      <!-- Blueprint Horizon & Grid -->
+      <line x1="20" y1="264" x2="380" y2="264" class="s-dim" />
+      <line x1="200" y1="28" x2="200" y2="264" class="s-dim" stroke-dasharray="4 6" />
 
-          <div class="orbit-stage">
-            <div class="orbit-ring-1"></div>
-            <div class="orbit-ring-2"></div>
-            <div class="orbit-core">
-              <img src="./icons/logo.png" alt="Vish Contractors" />
-              <span class="cnt" data-count="25" data-suffix="+ YRS">25+ YRS</span>
-            </div>
-            <div class="orbit-sat sat-1 cnt" data-count="650" data-suffix="+ DOORS">650+ DOORS</div>
-            <div class="orbit-sat sat-2 cnt" data-count="100" data-suffix="% QA">100% QA</div>
-            <div class="orbit-sat sat-3">MMR</div>
-          </div>
-        </div>
-      </section>
-    </main>
+      <!-- Rising Architectural Portal / Door Frame (grows with scroll) -->
+      <g id="portalGroup">
+        <path id="portalFrame" d="M 225 264 L 225 84 L 335 84 L 335 264" class="s-bright" stroke-dasharray="500" stroke-dashoffset="500" />
+        <path id="portalInner" d="M 240 264 L 240 99 L 320 99 L 320 264" class="s-line" stroke-dasharray="450" stroke-dashoffset="450" />
+        <circle id="portalKnob" cx="308" cy="184" r="3.5" fill="#FAEBBE" opacity="0" />
+      </g>
 
-    <!-- Kinetic Marquee -->
-    <div class="marquee-wrap" aria-hidden="true">
-      <div class="marquee-track">
-        <span class="marquee-item">25+ YEARS</span>
-        <span class="marquee-item">•</span>
-        <span class="marquee-item">HIGH-RISE DOORS</span>
-        <span class="marquee-item">•</span>
-        <span class="marquee-item">ARCHITECTURAL WOODWORK</span>
-        <span class="marquee-item">•</span>
-        <span class="marquee-item">TURNKEY INTERIORS</span>
-        <span class="marquee-item">•</span>
-        <span class="marquee-item">25+ YEARS</span>
-        <span class="marquee-item">•</span>
-        <span class="marquee-item">HIGH-RISE DOORS</span>
-        <span class="marquee-item">•</span>
-        <span class="marquee-item">ARCHITECTURAL WOODWORK</span>
-        <span class="marquee-item">•</span>
-        <span class="marquee-item">TURNKEY INTERIORS</span>
-      </div>
-    </div>
+      <!-- Architectural Measure Arc -->
+      <circle id="haloRing" cx="200" cy="150" r="115" class="s-dim" stroke-dasharray="6 8" />
 
-    <div class="container">
-      <!-- Abstract Geometric Craft Shards -->
-      <section id="craft" class="sec reveal">
-        <div class="sec-label">Disciplines</div>
-        <div class="abstract-grid">
-          <div class="shard">
-            <span class="shard-num">01</span>
-            <svg viewBox="0 0 48 48"><rect x="10" y="6" width="28" height="36" rx="2"/><line x1="16" y1="6" x2="16" y2="42"/><circle cx="31" cy="25" r="2"/></svg>
-            <div class="shard-title">Doors &amp; Frames</div>
-          </div>
-          <div class="shard">
-            <span class="shard-num">02</span>
-            <svg viewBox="0 0 48 48"><polygon points="24,6 42,18 42,40 6,40 6,18"/><line x1="24" y1="6" x2="24" y2="40"/><line x1="6" y1="26" x2="42" y2="26"/></svg>
-            <div class="shard-title">Turnkey Interiors</div>
-          </div>
-          <div class="shard">
-            <span class="shard-num">03</span>
-            <svg viewBox="0 0 48 48"><rect x="6" y="10" width="36" height="28" rx="2"/><line x1="6" y1="22" x2="42" y2="22"/><line x1="18" y1="10" x2="18" y2="38"/><line x1="30" y1="22" x2="30" y2="38"/></svg>
-            <div class="shard-title">Modular Kitchens</div>
-          </div>
-          <div class="shard">
-            <span class="shard-num">04</span>
-            <svg viewBox="0 0 48 48"><rect x="8" y="8" width="14" height="32"/><rect x="26" y="16" width="14" height="24"/><line x1="4" y1="40" x2="44" y2="40"/></svg>
-            <div class="shard-title">Commercial Space</div>
-          </div>
-        </div>
-      </section>
+      <!-- Stick-Figure Craftsman (moves & animates along scroll!) -->
+      <g id="craftsman" transform="translate(88, 0)">
+        <!-- Head -->
+        <circle cx="0" cy="148" r="13" class="s-bright" />
+        <!-- Hard-hat / Cap visor -->
+        <path d="M -14 143 Q 0 130 14 143 L 18 145 L -14 145 Z" class="s-line" />
+        <!-- Spine / Torso -->
+        <line id="cTorso" x1="0" y1="161" x2="0" y2="214" class="s-bright" />
+        <!-- Legs (animated walk cycle) -->
+        <path id="legL" d="M 0 214 L -14 264" class="s-bright" />
+        <path id="legR" d="M 0 214 L 14 264" class="s-bright" />
+        <!-- Left Arm (holds drafting scale / plumb) -->
+        <path id="armL" d="M 0 174 L -20 198 L -10 212" class="s-line" />
+        <!-- Right Arm + Tool (Hammer / Saw swings on scroll!) -->
+        <g id="armRGroup" transform="translate(0, 174)">
+          <path id="armR" d="M 0 0 L 24 14 L 38 4" class="s-bright" />
+          <!-- Mini Hammer Silhouette -->
+          <line x1="34" y1="12" x2="46" y2="-10" class="s-bright" />
+          <path d="M 38 -12 L 54 -4" stroke="#FAEBBE" stroke-width="3.5" stroke-linecap="round" />
+        </g>
+      </g>
 
-      <!-- Work Showcase -->
-      <section id="projects" class="sec reveal">
-        <div class="sec-label">Selected Work</div>
-        <div class="filter-row" id="projFilters">
-          <button type="button" class="f-pill active" onclick="setProjFilter('ALL', this)">All</button>
-          <button type="button" class="f-pill" onclick="setProjFilter('Doors & Frames', this)">Doors</button>
-          <button type="button" class="f-pill" onclick="setProjFilter('Turnkey Interiors', this)">Interiors</button>
-          <button type="button" class="f-pill" onclick="setProjFilter('Custom Furniture', this)">Kitchens</button>
-        </div>
-        <div class="abstract-grid cols-3" id="projectsGrid"></div>
-      </section>
-
-      <!-- Minimal Direct Quote -->
-      <section id="contact" class="sec reveal">
-        <form class="quote-shard" onsubmit="submitInquiry(event)">
-          <div class="sec-label" style="margin-bottom:0;">Direct Inquiry</div>
-          <div class="q-row">
-            <input id="qName" class="q-inp" type="text" placeholder="Name *" required />
-            <input id="qLocation" class="q-inp" type="text" placeholder="Site Location *" required />
-            <button type="submit" class="btn btn-gold">WhatsApp →</button>
-          </div>
-        </form>
-      </section>
-    </div>
+      <!-- Completion Seal (appears at Chapter IV) -->
+      <g id="qaSeal" opacity="0" transform="translate(280, 180)">
+        <circle cx="0" cy="0" r="24" class="s-bright" />
+        <path d="M -9 0 L -2 7 L 10 -7" class="s-bright" />
+      </g>
+    </svg>
   </div>
 
-  <!-- Floating Glass Mobile Dock -->
-  <nav class="dock" aria-label="Mobile navigation">
-    <a href="#top" class="active">Card</a>
-    <a href="#craft">Craft</a>
-    <a href="#projects">Work</a>
-    <a href="#contact">Quote</a>
-  </nav>
+  <div class="scroll-cue" id="scrollCue">Scroll Journey ↓</div>
+
+  <main class="story">
+    <!-- Chapter I -->
+    <section id="ch1" class="chapter active" data-chap="I / IV">
+      <div class="ch-card">
+        <div class="ch-idx">01 · Origin</div>
+        <h1 class="ch-title">25 Years in Wood &amp; Measure.</h1>
+        <div class="ch-meta">Sanjay Vishwakarma &bull; Mumbai</div>
+      </div>
+    </section>
+
+    <!-- Chapter II -->
+    <section id="ch2" class="chapter" data-chap="II / IV">
+      <div class="ch-card ch-right">
+        <div class="ch-idx">02 · Precision</div>
+        <h2 class="ch-title">Every Joint. Every Frame.</h2>
+        <div class="ch-meta">650+ Doors &amp; Frames &bull; High-Rise Execution</div>
+      </div>
+    </section>
+
+    <!-- Chapter III -->
+    <section id="ch3" class="chapter" data-chap="III / IV">
+      <div class="ch-card" style="max-width:760px;width:100%;">
+        <div class="ch-idx">03 · Artifacts</div>
+        <h2 class="ch-title">Built Spaces.</h2>
+        <div class="work-rail" id="workRail"></div>
+      </div>
+    </section>
+
+    <!-- Chapter IV -->
+    <section id="ch4" class="chapter" data-chap="IV / IV">
+      <div class="ch-card ch-right">
+        <div class="ch-idx">04 · Signature</div>
+        <h2 class="ch-title">Vish Contractors.</h2>
+        <div class="ch-meta">Sanjay Vishwakarma &bull; Mumbai &amp; MMR</div>
+        <div class="sig-row">
+          <a href="tel:+919224263821" class="sig-link primary">+91 92242 63821</a>
+          <a href="https://wa.me/919224263821" target="_blank" rel="noopener" class="sig-link">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
 
   <div id="projModal" class="modal-backdrop" onclick="if(event.target===this) closeProjModal()">
     <div class="modal-card">
-      <div id="pmImg" style="height:250px;background:#080B12;display:flex;align-items:center;justify-content:center;overflow:hidden;"></div>
+      <div id="pmImg" style="height:240px;background:#05070B;display:flex;align-items:center;justify-content:center;overflow:hidden;"></div>
       <div style="padding:18px 20px;">
-        <div id="pmMeta" style="font-size:0.68rem;font-weight:800;color:var(--g1);letter-spacing:0.14em;text-transform:uppercase;"></div>
-        <h3 id="pmTitle" style="font-family:var(--disp);font-size:1.18rem;color:#fff;margin:5px 0 12px;"></h3>
-        <div style="display:flex;justify-content:flex-end;gap:8px;">
-          <button type="button" class="f-pill" onclick="closeProjModal()">Close</button>
-          <a href="#contact" class="btn btn-gold" style="padding:8px 16px;font-size:0.74rem;" onclick="closeProjModal()">Inquire</a>
+        <div id="pmMeta" style="font-size:0.66rem;font-weight:700;color:var(--g1);letter-spacing:0.16em;text-transform:uppercase;"></div>
+        <h3 id="pmTitle" style="font-family:var(--disp);font-size:1.15rem;color:#fff;margin:5px 0 12px;"></h3>
+        <div style="display:flex;justify-content:flex-end;">
+          <button type="button" class="sig-link" onclick="closeProjModal()">Close</button>
         </div>
       </div>
     </div>
   </div>
 
   <script>
-    const PORTFOLIO_CONFIG = { whatsappNumber: '919224263821', sheetsCmsUrl: '' };
-    const DEFAULT_PROJECTS = [
-      { id: 'p1', title: 'Andheri Tower', category: 'Doors & Frames', location: 'Andheri • 652+ Doors', imageUrl: '' },
-      { id: 'p2', title: 'Residence Woodwork', category: 'Turnkey Interiors', location: 'Mumbai • Turnkey', imageUrl: '' },
-      { id: 'p3', title: 'Modular Kitchens', category: 'Custom Furniture', location: 'MMR • Marine Ply', imageUrl: '' }
+    const PORTFOLIO_CONFIG = { sheetsCmsUrl: '' };
+    const DEFAULT_WORKS = [
+      { id: 'w1', title: 'Andheri Tower', location: 'Andheri · 652+ Doors', category: 'Doors & Frames', imageUrl: '' },
+      { id: 'w2', title: 'Turnkey Residence', location: 'Mumbai · Interiors', category: 'Turnkey Interiors', imageUrl: '' },
+      { id: 'w3', title: 'Modular Kitchens', location: 'MMR · Marine Ply', category: 'Custom Furniture', imageUrl: '' }
     ];
-    let state = { filter: 'ALL', projects: [...DEFAULT_PROJECTS] };
+    let works = [...DEFAULT_WORKS];
 
     function escapeHTML(s) {
       return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
     }
-    function geoSvg(cat) {
-      if (cat === 'Doors & Frames') return '<svg width="76" height="76" viewBox="0 0 48 48" stroke="#F7E3A1" fill="none" stroke-width="1.2"><rect x="11" y="5" width="26" height="38" rx="1"/><line x1="17" y1="5" x2="17" y2="43"/><circle cx="31" cy="24" r="2"/></svg>';
-      if (cat === 'Turnkey Interiors') return '<svg width="76" height="76" viewBox="0 0 48 48" stroke="#F7E3A1" fill="none" stroke-width="1.2"><polygon points="24,6 42,18 42,40 6,40 6,18"/><line x1="24" y1="6" x2="24" y2="40"/></svg>';
-      return '<svg width="76" height="76" viewBox="0 0 48 48" stroke="#F7E3A1" fill="none" stroke-width="1.2"><rect x="7" y="10" width="34" height="28" rx="1"/><line x1="7" y1="22" x2="41" y2="22"/><line x1="24" y1="10" x2="24" y2="38"/></svg>';
+
+    function workSvg(cat) {
+      if (cat === 'Doors & Frames') return '<svg width="64" height="64" viewBox="0 0 48 48" stroke="#FAEBBE" fill="none" stroke-width="1.3"><rect x="12" y="5" width="24" height="38" rx="1"/><line x1="18" y1="5" x2="18" y2="43"/><circle cx="30" cy="24" r="2"/></svg>';
+      if (cat === 'Turnkey Interiors') return '<svg width="64" height="64" viewBox="0 0 48 48" stroke="#FAEBBE" fill="none" stroke-width="1.3"><polygon points="24,6 42,18 42,40 6,40 6,18"/><line x1="24" y1="6" x2="24" y2="40"/></svg>';
+      return '<svg width="64" height="64" viewBox="0 0 48 48" stroke="#FAEBBE" fill="none" stroke-width="1.3"><rect x="7" y="10" width="34" height="28" rx="1"/><line x1="7" y1="22" x2="41" y2="22"/><line x1="24" y1="10" x2="24" y2="38"/></svg>';
     }
 
-    function setProjFilter(cat, btn) {
-      state.filter = cat;
-      document.querySelectorAll('#projFilters .f-pill').forEach(p => p.classList.remove('active'));
-      if (btn) btn.classList.add('active');
-      renderProjects();
-    }
-
-    function renderProjects() {
-      const grid = document.getElementById('projectsGrid');
-      if (!grid) return;
-      const list = state.filter === 'ALL' ? state.projects : state.projects.filter(p => p.category === state.filter);
-      grid.innerHTML = list.map(p => `
-        <article class="work-monolith" onclick="openProjModal('${escapeHTML(p.id)}')">
-          ${p.imageUrl ? `<img src="${escapeHTML(p.imageUrl)}" alt="${escapeHTML(p.title)}" loading="lazy" />` : `<div class="work-geo">${geoSvg(p.category)}</div>`}
-          <div class="work-cap">
-            <span>${escapeHTML(p.location)}</span>
-            <strong>${escapeHTML(p.title)}</strong>
+    function renderWorks() {
+      const rail = document.getElementById('workRail');
+      if (!rail) return;
+      rail.innerHTML = works.map(w => `
+        <article class="work-tile" onclick="openProjModal('${escapeHTML(w.id)}')">
+          ${w.imageUrl ? `<img src="${escapeHTML(w.imageUrl)}" alt="${escapeHTML(w.title)}" loading="lazy" />` : `<div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;">${workSvg(w.category)}</div>`}
+          <div class="work-tile-cap">
+            <span>${escapeHTML(w.location)}</span>
+            <strong>${escapeHTML(w.title)}</strong>
           </div>
         </article>
       `).join('');
     }
 
     function openProjModal(id) {
-      const p = state.projects.find(x => x.id === id);
-      if (!p) return;
-      document.getElementById('pmImg').innerHTML = p.imageUrl
-        ? `<img src="${escapeHTML(p.imageUrl)}" alt="${escapeHTML(p.title)}" style="width:100%;height:100%;object-fit:cover;" />`
-        : geoSvg(p.category);
-      document.getElementById('pmMeta').textContent = `${p.category} • ${p.location}`;
-      document.getElementById('pmTitle').textContent = p.title;
+      const w = works.find(x => x.id === id);
+      if (!w) return;
+      document.getElementById('pmImg').innerHTML = w.imageUrl
+        ? `<img src="${escapeHTML(w.imageUrl)}" alt="${escapeHTML(w.title)}" style="width:100%;height:100%;object-fit:cover;" />`
+        : workSvg(w.category);
+      document.getElementById('pmMeta').textContent = w.location;
+      document.getElementById('pmTitle').textContent = w.title;
       document.getElementById('projModal').classList.add('open');
     }
     function closeProjModal() { document.getElementById('projModal').classList.remove('open'); }
 
-    function submitInquiry(e) {
-      e.preventDefault();
-      const name = document.getElementById('qName').value.trim();
-      const loc = document.getElementById('qLocation').value.trim();
-      window.open(`https://wa.me/${PORTFOLIO_CONFIG.whatsappNumber}?text=${encodeURIComponent(`Hello Sanjay ji,\nName: ${name}\nSite: ${loc}`)}`, '_blank', 'noopener');
-      e.target.reset();
+    /* Scroll-Driven Stick-Craftsman & Portal Choreography */
+    const bar = document.getElementById('scrollBar');
+    const cue = document.getElementById('scrollCue');
+    const craftsman = document.getElementById('craftsman');
+    const legL = document.getElementById('legL');
+    const legR = document.getElementById('legR');
+    const armRGroup = document.getElementById('armRGroup');
+    const portalFrame = document.getElementById('portalFrame');
+    const portalInner = document.getElementById('portalInner');
+    const portalKnob = document.getElementById('portalKnob');
+    const haloRing = document.getElementById('haloRing');
+    const qaSeal = document.getElementById('qaSeal');
+    const chapInd = document.getElementById('chapIndicator');
+
+    function updateCinema() {
+      const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      const p = Math.max(0, Math.min(1, window.scrollY / maxScroll));
+
+      if (bar) bar.style.width = (p * 100).toFixed(1) + '%';
+      if (cue) cue.style.opacity = p > 0.08 ? '0' : '0.8';
+
+      // Stick-figure walk across stage from x=88 -> x=182
+      const walkX = 88 + p * 94;
+      const stride = Math.sin(p * Math.PI * 10) * 14;
+      const swing = Math.sin(p * Math.PI * 8) * 26 - 12;
+      if (craftsman) craftsman.setAttribute('transform', `translate(${walkX.toFixed(1)}, 0)`);
+      if (legL) legL.setAttribute('d', `M 0 214 L ${(-12 + stride).toFixed(1)} 264`);
+      if (legR) legR.setAttribute('d', `M 0 214 L ${(12 - stride).toFixed(1)} 264`);
+      if (armRGroup) armRGroup.setAttribute('transform', `translate(0, 174) rotate(${swing.toFixed(1)})`);
+
+      // Portal draws itself between p=0.15 and p=0.65
+      const pPortal = Math.max(0, Math.min(1, (p - 0.12) / 0.5));
+      if (portalFrame) portalFrame.style.strokeDashoffset = (500 * (1 - pPortal)).toFixed(1);
+      if (portalInner) portalInner.style.strokeDashoffset = (450 * (1 - Math.max(0, (p - 0.24) / 0.5))).toFixed(1);
+      if (portalKnob) portalKnob.setAttribute('opacity', p > 0.62 ? '1' : '0');
+
+      // Rotating halo + final QA seal
+      if (haloRing) haloRing.setAttribute('transform', `rotate(${(p * 140).toFixed(1)} 200 150)`);
+      if (qaSeal) qaSeal.setAttribute('opacity', Math.max(0, Math.min(1, (p - 0.72) / 0.18)).toFixed(2));
     }
 
-    /* Ambient Interactive Architectural Mesh Canvas */
-    (function initMesh() {
-      const c = document.getElementById('bgCanvas');
+    window.addEventListener('scroll', () => requestAnimationFrame(updateCinema), { passive: true });
+    updateCinema();
+
+    /* Chapter Visibility Observer */
+    const chaps = Array.from(document.querySelectorAll('.chapter'));
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(en => {
+        if (en.isIntersecting) {
+          en.target.classList.add('active');
+          if (chapInd && en.target.dataset.chap) chapInd.textContent = en.target.dataset.chap;
+        }
+      });
+    }, { threshold: 0.32 });
+    chaps.forEach(c => io.observe(c));
+
+    /* Ambient Gold Dust Canvas */
+    (function initDust() {
+      const c = document.getElementById('dustCanvas');
       if (!c) return;
       const ctx = c.getContext('2d');
       let w = 0, h = 0, pts = [];
       const resize = () => {
         w = c.width = window.innerWidth;
         h = c.height = window.innerHeight;
-        const count = Math.min(28, Math.max(14, Math.floor((w * h) / 42000)));
-        pts = Array.from({ length: count }, () => ({
+        pts = Array.from({ length: 24 }, () => ({
           x: Math.random() * w, y: Math.random() * h,
-          vx: (Math.random() - 0.5) * 0.35, vy: (Math.random() - 0.5) * 0.35
+          r: 0.7 + Math.random() * 1.4,
+          vy: -0.15 - Math.random() * 0.25, vx: (Math.random() - 0.5) * 0.18
         }));
       };
       resize();
       window.addEventListener('resize', resize);
       const tick = () => {
         ctx.clearRect(0, 0, w, h);
-        for (let i = 0; i < pts.length; i++) {
-          const a = pts[i];
-          a.x += a.vx; a.y += a.vy;
-          if (a.x < 0 || a.x > w) a.vx *= -1;
-          if (a.y < 0 || a.y > h) a.vy *= -1;
-          ctx.fillStyle = 'rgba(216,175,90,0.42)';
-          ctx.beginPath(); ctx.arc(a.x, a.y, 1.4, 0, Math.PI * 2); ctx.fill();
-          for (let j = i + 1; j < pts.length; j++) {
-            const b = pts[j];
-            const dx = a.x - b.x, dy = a.y - b.y;
-            const d = Math.hypot(dx, dy);
-            if (d < 150) {
-              ctx.strokeStyle = `rgba(216,175,90,${0.14 * (1 - d / 150)})`;
-              ctx.lineWidth = 0.8;
-              ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
-            }
-          }
+        for (const p of pts) {
+          p.x += p.vx; p.y += p.vy;
+          if (p.y < -4) p.y = h + 4;
+          if (p.x < 0 || p.x > w) p.vx *= -1;
+          ctx.fillStyle = 'rgba(216,175,90,0.35)';
+          ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2); ctx.fill();
         }
         requestAnimationFrame(tick);
       };
       requestAnimationFrame(tick);
     })();
 
-    /* Count-up + Scroll Reveal + Hero Tilt */
-    document.querySelectorAll('.cnt[data-count]').forEach(el => {
-      const target = Number(el.dataset.count) || 0, suffix = el.dataset.suffix || '', start = performance.now();
-      const step = (now) => {
-        const t = Math.min(1, (now - start) / 1000);
-        el.textContent = Math.round(target * (1 - Math.pow(1 - t, 3))) + suffix;
-        if (t < 1) requestAnimationFrame(step);
-      };
-      requestAnimationFrame(step);
-    });
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
-    }, { threshold: 0.1 });
-    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-
-    const vcard = document.getElementById('heroVCard');
-    if (vcard && window.matchMedia('(hover: hover)').matches) {
-      vcard.addEventListener('mousemove', (e) => {
-        const r = vcard.getBoundingClientRect();
-        vcard.style.transform = `perspective(1200px) rotateX(${(((e.clientY - r.top) / r.height) - 0.5) * -7}deg) rotateY(${(((e.clientX - r.left) / r.width) - 0.5) * 9}deg)`;
-      });
-      vcard.addEventListener('mouseleave', () => { vcard.style.transform = ''; });
+    async function loadCmsData() {
+      if (!PORTFOLIO_CONFIG.sheetsCmsUrl) return;
+      try {
+        const sep = PORTFOLIO_CONFIG.sheetsCmsUrl.includes('?') ? '&' : '?';
+        const res = await fetch(`${PORTFOLIO_CONFIG.sheetsCmsUrl}${sep}_t=${Date.now()}`, { cache: 'no-store' });
+        const j = await res.json();
+        if (j && j.status === 'ok' && Array.isArray(j.projects) && j.projects.length > 0) {
+          works = j.projects;
+          renderWorks();
+        }
+      } catch (_) {}
     }
 
-    renderProjects();
+    renderWorks();
+    loadCmsData();
   </script>
 </body>
 </html>
