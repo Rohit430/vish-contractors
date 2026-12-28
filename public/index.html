@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/vish.css" />
+  <link rel="stylesheet" href="/assets/vish.css?v=2" />
 </head>
 <body>
   <div class="wrap">
@@ -178,10 +178,10 @@
     <a href="/contact"><span data-ico="phone"></span><span>Contact</span></a>
   </nav>
 
-  <script src="/assets/sites-data.js"></script>
+  <script src="/assets/sites-data.js?v=2"></script>
   <script>
     const D = window.VISH_DATA;
-    const I = window.VISH_ICONS;
+    const I = window.VISH_ICONS || {};
 
     document.querySelectorAll('[data-ico]').forEach(el => {
       const k = el.getAttribute('data-ico');
@@ -194,24 +194,24 @@
       { ico: 'paint', txt: 'Painting' },
       { ico: 'electric', txt: 'Electric' },
       { ico: 'door', txt: '650+ Doors' }
-    ].map(t => `<span class="trade-chip">${I[t.ico]}<span>${t.txt}</span></span>`).join('');
+    ].map(t => `<span class="trade-chip">${I[t.ico] || ''}<span>${t.txt}</span></span>`).join('');
 
     document.getElementById('statGrid').innerHTML = D.stats.map(s => `
       <div class="cream-card stat-card">
-        <div class="ico-badge">${I[s.icon]}</div>
+        <div class="ico-badge">${I[s.icon] || ''}</div>
         <div class="stat-val">${s.value}</div>
         <div class="stat-lbl">${s.label}</div>
       </div>
     `).join('');
 
     document.getElementById('cityStrip').innerHTML = D.cities.map(c =>
-      `<span class="c-tag">${I.pin}<span>${c}</span></span>`
+      `<span class="c-tag">${I.pin || ''}<span>${c}</span></span>`
     ).join('');
 
     document.getElementById('srvGrid').innerHTML = D.services.map(s => `
       <article class="cream-card">
         <div class="srv-top">
-          <div class="ico-badge">${I[s.icon]}</div>
+          <div class="ico-badge">${I[s.icon] || ''}</div>
           <div>
             <div class="kicker">${s.num} &bull; ${s.tag}</div>
             <h3>${s.title}</h3>
@@ -223,7 +223,7 @@
 
     document.getElementById('journeyGrid').innerHTML = D.journey.map(j => `
       <article class="cream-card">
-        <div class="art-box">${I[j.art]}</div>
+        <div class="art-box">${I[j.art] || ''}</div>
         <div class="kicker">${j.year}</div>
         <h3>${j.title}</h3>
         <p>${j.body}</p>
@@ -232,7 +232,7 @@
 
     document.getElementById('procGrid').innerHTML = D.process.map(p => `
       <article class="cream-card">
-        <div class="ico-badge soft">${I[p.icon]}</div>
+        <div class="ico-badge soft">${I[p.icon] || ''}</div>
         <div class="kicker">Step ${p.step}</div>
         <h3>${p.title}</h3>
         <p>${p.body}</p>

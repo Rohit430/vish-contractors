@@ -150,9 +150,10 @@ body {
 @media (min-width: 768px) { .poster-twin { gap: 18px; } }
 .poster-twin .photo-card { aspect-ratio: 4 / 3.1; }
 
-.poster-bottom { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 12px; margin-top: 12px; }
+.poster-bottom { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 12px; margin-top: 12px; align-items: stretch; }
 @media (min-width: 768px) { .poster-bottom { gap: 18px; margin-top: 18px; } }
-.bottom-feature { aspect-ratio: 16 / 10; }
+.bottom-feature { min-height: 150px; height: 100%; }
+@media (min-width: 768px) { .bottom-feature { min-height: 240px; } }
 
 /* Sections & Visual Icon Badges */
 .sec { padding: 44px 0; border-top: 1px solid var(--line); }
@@ -220,7 +221,7 @@ body {
 .case-title { font-family: var(--disp); font-size: clamp(1.55rem, 3.8vw, 2.2rem); font-weight: 800; line-height: 1.05; margin: 6px 0 10px; color: var(--navy); }
 .case-pair { display: grid; grid-template-columns: 1fr; gap: 12px; }
 @media (min-width: 560px) { .case-pair { grid-template-columns: 1fr 1fr; } }
-.case-pair .photo-card { aspect-ratio: 4 / 3; }
+.case-pair .photo-card { aspect-ratio: 4 / 3; min-height: 180px; }
 
 /* Contact Layout + Visual Action Tiles */
 .contact-layout { display: grid; grid-template-columns: 1fr; gap: 24px; padding: 32px 0 48px; }

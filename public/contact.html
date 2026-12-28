@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/vish.css" />
+  <link rel="stylesheet" href="/assets/vish.css?v=2" />
 </head>
 <body>
   <div class="wrap">
@@ -111,15 +111,15 @@
     <a href="/contact" class="active"><span data-ico="phone"></span><span>Contact</span></a>
   </nav>
 
-  <script src="/assets/sites-data.js"></script>
+  <script src="/assets/sites-data.js?v=2"></script>
   <script>
-    const I = window.VISH_ICONS;
+    const I = window.VISH_ICONS || {};
     document.querySelectorAll('[data-ico]').forEach(el => {
       const k = el.getAttribute('data-ico');
       if (I[k]) el.innerHTML = I[k];
     });
     document.getElementById('contactCities').innerHTML = window.VISH_DATA.cities.map(c =>
-      `<span class="c-tag" style="background:var(--cream);">${I.pin}<span>${c}</span></span>`
+      `<span class="c-tag" style="background:var(--cream);">${I.pin || ''}<span>${c}</span></span>`
     ).join('');
   </script>
 </body>
