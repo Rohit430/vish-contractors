@@ -3,388 +3,342 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Vish Contractors — Woodwork, Doors &amp; Turnkey Interiors</title>
-  <meta name="description" content="Vish Contractors by Sanjay Vishwakarma — 25+ years of trusted carpentry, high-rise door & frame execution, custom furniture, and turnkey interiors across Mumbai & MMR." />
-  <meta property="og:title" content="Vish Contractors — 25+ Years of Woodwork &amp; Turnkey Execution" />
-  <meta property="og:description" content="High-rise doors & frames, custom wardrobes, modular kitchens & complete interior contracting in Mumbai & MMR." />
+  <title>Vish Contractors — Sanjay Vishwakarma</title>
+  <meta name="description" content="Vish Contractors • 25+ Years • Woodwork, High-Rise Doors & Turnkey Interiors • Mumbai & MMR" />
+  <meta property="og:title" content="Vish Contractors — 25+ Years of Master Woodwork" />
+  <meta property="og:description" content="Sanjay Vishwakarma • Doors & Frames • Turnkey Interiors • Mumbai & MMR" />
   <meta property="og:image" content="./icons/logo.png" />
-  <meta name="theme-color" content="#0F2F24" />
+  <meta name="theme-color" content="#0A0E17" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <link rel="icon" href="./icons/logo.png" type="image/png" />
   <link rel="apple-touch-icon" href="./icons/logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg-canvas: #F3F6F3;
-      --bg-glass: rgba(255, 255, 255, 0.90);
-      --bg-subtle: #E7EFE9;
-
-      --emerald-deep: #0F2F24;
-      --emerald-mid: #174435;
-      --emerald-rich: #157347;
-      --emerald-tint: #E7F5EE;
-      --emerald-border: #B2DEC7;
-
-      --gold-brass: #C5A059;
-      --gold-bright: #D4AF37;
-      --gold-dark: #8F6D24;
-      --gold-tint: #FBF6EA;
-      --gold-border: #E5D1A0;
-
-      --text-primary: #10241D;
-      --text-secondary: #4D665C;
-      --text-muted: #768E84;
-
-      --border-sage: #D4E2D8;
-      --border-strong: #B9CEBF;
-
-      --shadow-sm: 0 4px 14px rgba(13, 59, 46, 0.06), 0 1px 3px rgba(13, 59, 46, 0.04);
-      --shadow-md: 0 14px 32px rgba(13, 59, 46, 0.11), 0 3px 8px rgba(13, 59, 46, 0.05);
-      --shadow-lg: 0 24px 48px rgba(13, 59, 46, 0.22);
-
-      --radius-sm: 10px;
-      --radius-md: 14px;
-      --radius-lg: 20px;
-
-      --font-display: 'Fraunces', Georgia, serif;
+      --bg: #080B12;
+      --surface: #101624;
+      --surface-2: #151D2F;
+      --glass: rgba(20, 27, 45, 0.72);
+      --gold-1: #F3D98B;
+      --gold-2: #D8B05C;
+      --gold-3: #A97D32;
+      --gold-grad: linear-gradient(135deg, #F6DF98 0%, #D4AA52 48%, #B08232 100%);
+      --gold-border: rgba(230, 197, 120, 0.28);
+      --text: #F8FAFC;
+      --muted: #94A3B8;
+      --font-disp: 'Cinzel', Georgia, serif;
       --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      --noise-svg: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.045'/%3E%3C/svg%3E");
     }
 
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
       font-family: var(--font-sans);
-      color: var(--text-primary);
-      line-height: 1.55;
+      background:
+        radial-gradient(circle at 80% 0%, rgba(216, 176, 92, 0.14) 0%, transparent 42%),
+        radial-gradient(circle at 12% 35%, rgba(216, 176, 92, 0.08) 0%, transparent 38%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+      overflow-x: clip;
       -webkit-font-smoothing: antialiased;
       font-variant-numeric: tabular-nums;
-      overflow-x: clip;
-      background-color: var(--bg-canvas);
-      background-image:
-        var(--noise-svg),
-        radial-gradient(circle at 8% 0%, rgba(197, 160, 89, 0.14) 0%, transparent 42%),
-        radial-gradient(circle at 92% 14%, rgba(21, 115, 71, 0.11) 0%, transparent 45%),
-        radial-gradient(circle at 50% 100%, rgba(15, 47, 36, 0.06) 0%, transparent 50%);
-      background-attachment: fixed;
-      padding-bottom: calc(74px + env(safe-area-inset-bottom));
+      padding-bottom: calc(76px + env(safe-area-inset-bottom));
     }
     @media (min-width: 768px) { body { padding-bottom: 0; } }
 
-    button, input, select, textarea { font-family: inherit; font-variant-numeric: tabular-nums; }
-    .container { width: 100%; max-width: 1140px; margin: 0 auto; padding: 0 16px; }
+    .container { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 16px; }
     @media (min-width: 768px) { .container { padding: 0 24px; } }
 
-    /* Sticky Top App Header */
+    /* Reveal Animations */
+    .reveal {
+      opacity: 0; transform: translateY(22px) scale(0.98);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.in { opacity: 1; transform: translateY(0) scale(1); }
+
+    @keyframes foilSweep {
+      0% { transform: translateX(-140%) skewX(-22deg); }
+      45%, 100% { transform: translateX(240%) skewX(-22deg); }
+    }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    @keyframes pulseRing {
+      0% { box-shadow: 0 0 0 0 rgba(216, 176, 92, 0.45); }
+      70% { box-shadow: 0 0 0 12px rgba(216, 176, 92, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(216, 176, 92, 0); }
+    }
+
+    /* Minimal Glass Header */
     .topbar {
       position: sticky; top: 0; z-index: 90;
-      background: linear-gradient(135deg, var(--emerald-deep) 0%, var(--emerald-mid) 100%);
-      color: #fff;
+      background: rgba(8, 11, 18, 0.82);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--gold-border);
       padding-top: env(safe-area-inset-top);
-      border-bottom: 1px solid rgba(212, 175, 55, 0.28);
-      box-shadow: 0 6px 20px rgba(15, 47, 36, 0.18);
     }
     .topbar-inner {
-      display: flex; align-items: center; justify-content: space-between; gap: 10px;
-      min-height: 62px;
+      display: flex; align-items: center; justify-content: space-between;
+      min-height: 60px; gap: 10px;
     }
-    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: #fff; min-width: 0; }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); }
     .brand-logo {
-      width: 38px; height: 38px; border-radius: 11px; object-fit: cover; flex-shrink: 0;
-      border: 1.5px solid rgba(212, 175, 55, 0.6); background: #fff;
+      width: 36px; height: 36px; border-radius: 50%; object-fit: cover;
+      border: 1.5px solid var(--gold-2);
     }
-    .brand-name { font-weight: 800; font-size: 1rem; letter-spacing: -0.01em; line-height: 1.15; color: #FFFDF7; }
-    .brand-sub { font-size: 0.68rem; color: #D4AF37; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; }
-
-    .nav-desktop { display: none; align-items: center; gap: 6px; }
-    .nav-desktop a {
-      padding: 7px 12px; border-radius: 10px; font-size: 0.84rem; font-weight: 600;
-      color: rgba(255, 255, 255, 0.82); text-decoration: none; transition: all 0.15s;
+    .brand-name {
+      font-family: var(--font-disp); font-weight: 700; font-size: 0.96rem; letter-spacing: 0.04em;
+      background: var(--gold-grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent;
     }
-    .nav-desktop a:hover { background: rgba(255, 255, 255, 0.1); color: #fff; }
-    .hdr-actions { display: flex; align-items: center; gap: 7px; flex-shrink: 0; }
-    .hdr-pill {
+    .hdr-actions { display: flex; gap: 7px; }
+    .pill-cta {
       display: inline-flex; align-items: center; gap: 5px;
-      padding: 7px 12px; border-radius: 999px; font-size: 0.76rem; font-weight: 800;
-      text-decoration: none; transition: transform 0.15s;
+      padding: 7px 13px; border-radius: 999px; font-size: 0.74rem; font-weight: 800;
+      text-decoration: none; transition: transform 0.16s;
     }
-    .hdr-pill:active { transform: scale(0.96); }
-    .hdr-call { background: rgba(255, 255, 255, 0.12); color: #fff; border: 1px solid rgba(255, 255, 255, 0.22); }
-    .hdr-wa { background: linear-gradient(135deg, #D4AF37, #B0852B); color: #0F2F24; box-shadow: 0 4px 12px rgba(212, 175, 55, 0.35); }
-    @media (min-width: 768px) { .nav-desktop { display: flex; } }
+    .pill-cta:active { transform: scale(0.95); }
+    .pill-dark { background: rgba(255,255,255,0.07); color: #fff; border: 1px solid rgba(255,255,255,0.16); }
+    .pill-gold { background: var(--gold-grad); color: #0A0E17; }
 
-    /* Mobile-First Hero Card */
-    .hero-wrap { padding: 18px 0 12px; }
-    @media (min-width: 768px) { .hero-wrap { padding: 30px 0 22px; } }
-    .hero-panel {
-      background:
-        radial-gradient(circle at 88% 12%, rgba(212, 175, 55, 0.22), transparent 46%),
-        linear-gradient(145deg, #0D291F 0%, #153D2F 58%, #0F2F24 100%);
-      color: #fff;
-      border-radius: 24px;
-      padding: 24px 20px;
-      border: 1px solid rgba(212, 175, 55, 0.26);
-      box-shadow: var(--shadow-lg);
-      display: grid; grid-template-columns: 1fr; gap: 20px;
+    /* Hero: Interactive 3D Visiting Card */
+    .hero { padding: 18px 0 12px; }
+    @media (min-width: 768px) { .hero { padding: 34px 0 22px; } }
+    .vcard-stage { perspective: 1400px; }
+    .vcard {
       position: relative; overflow: hidden;
+      border-radius: 24px;
+      background:
+        radial-gradient(circle at 85% 18%, rgba(230, 197, 120, 0.2), transparent 45%),
+        linear-gradient(145deg, #12192A 0%, #0A0E17 65%, #161F33 100%);
+      border: 1px solid var(--gold-border);
+      padding: 26px 20px;
+      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      transform-style: preserve-3d;
     }
-    @media (min-width: 860px) {
-      .hero-panel { grid-template-columns: 1.2fr 0.85fr; padding: 38px 36px; gap: 32px; align-items: center; }
+    @media (min-width: 768px) { .vcard { padding: 40px 42px; } }
+    .vcard::after {
+      content: ""; position: absolute; top: 0; bottom: 0; width: 40%; left: 0;
+      background: linear-gradient(90deg, transparent, rgba(246, 223, 152, 0.12), transparent);
+      animation: foilSweep 6.5s ease-in-out infinite;
+      pointer-events: none;
+    }
+    .vcard-grid {
+      display: grid; grid-template-columns: 1fr; gap: 20px; align-items: center;
+      position: relative; z-index: 2;
+    }
+    @media (min-width: 820px) { .vcard-grid { grid-template-columns: 1.25fr 0.75fr; gap: 28px; } }
+
+    .vcard-top {
+      display: flex; align-items: center; gap: 14px; margin-bottom: 16px;
+    }
+    .vcard-emblem {
+      width: 64px; height: 64px; border-radius: 50%; object-fit: cover;
+      border: 2px solid var(--gold-1);
+      box-shadow: 0 8px 24px rgba(216, 176, 92, 0.28);
+      animation: floatSlow 4.5s ease-in-out infinite;
+    }
+    .vcard-kicker {
+      font-size: 0.68rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase;
+      color: var(--gold-1);
+    }
+    .vcard-brand {
+      font-family: var(--font-disp); font-size: clamp(1.55rem, 5.5vw, 2.55rem);
+      font-weight: 800; letter-spacing: 0.03em; line-height: 1.08;
+      background: var(--gold-grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .vcard-owner {
+      font-size: 0.92rem; font-weight: 700; color: rgba(248, 250, 252, 0.88);
+      margin-bottom: 18px; letter-spacing: 0.02em;
     }
 
-    .eyebrow {
-      display: inline-flex; align-items: center; gap: 6px;
-      padding: 4px 11px; border-radius: 999px;
-      background: rgba(212, 175, 55, 0.16); border: 1px solid rgba(212, 175, 55, 0.42);
-      color: #F5DDA0; font-size: 0.7rem; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase;
-      margin-bottom: 12px;
-    }
-    .hero-title {
-      font-family: var(--font-display);
-      font-size: clamp(1.9rem, 5.8vw, 3.15rem);
-      font-weight: 700; line-height: 1.08; letter-spacing: -0.02em; margin-bottom: 12px;
-    }
-    .hero-title span { color: #F2D078; }
-    .hero-sub {
-      font-size: 0.92rem; color: rgba(255, 255, 255, 0.84);
-      max-width: 54ch; margin-bottom: 18px;
-    }
-
-    .cta-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 18px; }
+    .cta-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
     @media (min-width: 520px) { .cta-row { display: flex; flex-wrap: wrap; } }
     .btn {
       display: inline-flex; align-items: center; justify-content: center; gap: 7px;
-      padding: 12px 18px; border-radius: 13px; font-weight: 800; font-size: 0.86rem;
-      text-decoration: none; border: 0; cursor: pointer; transition: transform 0.15s;
+      padding: 12px 18px; border-radius: 13px; font-weight: 800; font-size: 0.85rem;
+      text-decoration: none; border: 0; cursor: pointer; transition: transform 0.16s, box-shadow 0.2s;
     }
-    .btn:active { transform: scale(0.97); }
-    .btn-gold {
-      background: linear-gradient(135deg, #DDB84B, #BA8B2B); color: #0E291F;
-      box-shadow: 0 8px 20px rgba(212, 175, 55, 0.32);
-    }
-    .btn-glass {
-      background: rgba(255, 255, 255, 0.11); color: #fff;
-      border: 1px solid rgba(255, 255, 255, 0.24);
-    }
-    .btn-emerald {
-      background: linear-gradient(135deg, var(--emerald-deep), var(--emerald-mid)); color: #fff;
-      box-shadow: 0 8px 18px rgba(15, 47, 36, 0.22);
-    }
+    .btn:active { transform: scale(0.96); }
+    .btn-gold { background: var(--gold-grad); color: #090D16; box-shadow: 0 10px 26px rgba(216, 176, 92, 0.28); }
+    .btn-outline { background: rgba(255,255,255,0.06); color: var(--gold-1); border: 1px solid var(--gold-border); }
 
-    /* Translucent 3-Box Stat Strip */
-    .stat-boxes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
-    .stat-box {
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      border-radius: 14px; padding: 11px 10px;
+    /* Visual Metric Dials */
+    .metrics-trio {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px;
+    }
+    .metric-tile {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(230, 197, 120, 0.2);
+      border-radius: 16px; padding: 14px 10px; text-align: center;
       backdrop-filter: blur(8px);
     }
-    .stat-box strong { display: block; font-size: 1.08rem; font-weight: 800; color: #F5DDA0; line-height: 1.15; }
-    .stat-box span { display: block; font-size: 0.68rem; color: rgba(255, 255, 255, 0.78); margin-top: 2px; }
+    .metric-num {
+      font-family: var(--font-disp); font-size: clamp(1.35rem, 4.4vw, 1.9rem);
+      font-weight: 800; line-height: 1.1;
+      background: var(--gold-grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .metric-lbl { font-size: 0.67rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; margin-top: 4px; }
 
-    .director-card {
-      background: rgba(255, 255, 255, 0.07);
-      border: 1px solid rgba(212, 175, 55, 0.28);
-      border-radius: 18px; padding: 18px;
-      backdrop-filter: blur(10px);
-    }
-    .director-head {
-      display: flex; align-items: center; gap: 12px;
-      padding-bottom: 12px; margin-bottom: 12px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-    }
-    .director-head img {
-      width: 48px; height: 48px; border-radius: 13px; object-fit: cover;
-      border: 1.5px solid #F2D078; background: #fff;
-    }
-    .spec-list { display: flex; flex-direction: column; gap: 9px; }
-    .spec-row { display: flex; align-items: flex-start; gap: 9px; font-size: 0.82rem; color: rgba(255, 255, 255, 0.9); }
-    .spec-check {
-      width: 20px; height: 20px; border-radius: 7px; flex-shrink: 0;
-      background: rgba(212, 175, 55, 0.22); color: #F5DDA0;
-      display: inline-flex; align-items: center; justify-content: center; font-size: 0.72rem; font-weight: 800;
-    }
-
-    /* Section Headings */
+    /* Section */
     .sec { padding: 26px 0; }
-    @media (min-width: 768px) { .sec { padding: 42px 0; } }
-    .sec-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
-    .sec-kicker {
-      font-size: 0.69rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase;
-      color: var(--gold-dark); margin-bottom: 3px;
-    }
+    @media (min-width: 768px) { .sec { padding: 38px 0; } }
+    .sec-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
     .sec-title {
-      font-family: var(--font-display);
-      font-size: clamp(1.45rem, 4vw, 2.1rem); font-weight: 700; color: var(--emerald-deep); line-height: 1.15;
+      font-family: var(--font-disp); font-size: clamp(1.2rem, 4vw, 1.7rem);
+      font-weight: 700; letter-spacing: 0.04em; color: var(--gold-1);
     }
 
-    /* Mobile Horizontal Snap Carousel -> Grid on PC */
-    .snap-grid-4, .snap-grid-3 {
+    /* Visual Craft Strips (Show > Tell) */
+    .snap-row {
       display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory;
-      padding-bottom: 8px; -webkit-overflow-scrolling: touch; scrollbar-width: none;
+      padding-bottom: 8px; scrollbar-width: none; -webkit-overflow-scrolling: touch;
     }
-    .snap-grid-4::-webkit-scrollbar, .snap-grid-3::-webkit-scrollbar { display: none; }
-    .snap-grid-4 > *, .snap-grid-3 > * { flex: 0 0 82%; scroll-snap-align: start; }
+    .snap-row::-webkit-scrollbar { display: none; }
+    .snap-row > * { flex: 0 0 76%; scroll-snap-align: start; }
     @media (min-width: 768px) {
-      .snap-grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); overflow: visible; gap: 16px; }
-      .snap-grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); overflow: visible; gap: 18px; }
-      .snap-grid-4 > *, .snap-grid-3 > * { flex: unset; }
+      .snap-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); overflow: visible; gap: 14px; }
+      .snap-row.cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .snap-row > * { flex: unset; }
     }
 
-    .glass-card {
-      background: var(--bg-glass);
-      border: 1px solid var(--border-sage);
-      border-radius: var(--radius-lg);
-      padding: 18px;
-      box-shadow: var(--shadow-sm);
-      backdrop-filter: blur(8px);
+    .craft-card {
+      position: relative; overflow: hidden;
+      border-radius: 18px; padding: 18px 16px;
+      background: linear-gradient(155deg, var(--surface-2), var(--surface));
+      border: 1px solid var(--gold-border);
+      display: flex; flex-direction: column; gap: 10px;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s;
     }
-    .cap-ico {
-      width: 42px; height: 42px; border-radius: 12px;
-      background: var(--emerald-tint); border: 1px solid var(--emerald-border);
-      display: flex; align-items: center; justify-content: center; font-size: 1.25rem; margin-bottom: 12px;
+    .craft-card:hover { transform: translateY(-4px); border-color: var(--gold-1); }
+    .craft-svg {
+      width: 48px; height: 48px; border-radius: 14px;
+      background: rgba(216, 176, 92, 0.12); border: 1px solid var(--gold-border);
+      display: flex; align-items: center; justify-content: center; font-size: 1.45rem;
     }
-    .glass-card h3 { font-size: 0.96rem; font-weight: 800; color: var(--emerald-deep); margin-bottom: 5px; }
-    .glass-card p { font-size: 0.82rem; color: var(--text-secondary); }
+    .craft-name { font-weight: 800; font-size: 0.96rem; color: #fff; }
+    .craft-tag { font-size: 0.72rem; font-weight: 700; color: var(--gold-2); letter-spacing: 0.04em; text-transform: uppercase; }
 
-    /* Filter Pills */
-    .filter-scroll {
-      display: flex; gap: 7px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 14px; scrollbar-width: none;
-    }
+    /* Visual Work Gallery Cards */
+    .filter-scroll { display: flex; gap: 7px; overflow-x: auto; padding-bottom: 8px; margin-bottom: 12px; scrollbar-width: none; }
     .filter-scroll::-webkit-scrollbar { display: none; }
     .pill {
-      padding: 7px 14px; border-radius: 999px; font-size: 0.77rem; font-weight: 700; white-space: nowrap;
-      border: 1px solid var(--border-sage); background: #fff; color: var(--text-secondary);
-      cursor: pointer; transition: all 0.15s;
+      padding: 7px 14px; border-radius: 999px; font-size: 0.75rem; font-weight: 800; white-space: nowrap;
+      background: var(--surface); color: var(--muted); border: 1px solid rgba(255,255,255,0.12);
+      cursor: pointer; transition: all 0.18s;
     }
-    .pill.active {
-      background: var(--emerald-deep); color: #F5DDA0; border-color: var(--emerald-deep);
-      box-shadow: 0 4px 12px rgba(15, 47, 36, 0.2);
+    .pill.active { background: var(--gold-grad); color: #090D16; border-color: transparent; }
+
+    .work-card {
+      position: relative; border-radius: 20px; overflow: hidden; height: 240px;
+      border: 1px solid var(--gold-border); cursor: pointer;
+      background: linear-gradient(145deg, #161F33, #0B101B);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45);
+    }
+    .work-card img {
+      width: 100%; height: 100%; object-fit: cover; display: block;
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .work-card:hover img { transform: scale(1.07); }
+    .work-art {
+      width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;
+      background: radial-gradient(circle at 50% 35%, rgba(216,176,92,0.18), transparent 62%), #111827;
+      transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .work-card:hover .work-art { transform: scale(1.06); }
+    .work-overlay {
+      position: absolute; inset: 0; padding: 14px 16px;
+      background: linear-gradient(to top, rgba(8,11,18,0.94) 10%, rgba(8,11,18,0.25) 55%, transparent 100%);
+      display: flex; flex-direction: column; justify-content: flex-end; gap: 3px;
+    }
+    .work-loc { font-size: 0.68rem; font-weight: 800; color: var(--gold-1); text-transform: uppercase; letter-spacing: 0.08em; }
+    .work-title { font-size: 0.98rem; font-weight: 800; color: #fff; line-height: 1.2; }
+    .work-pill {
+      position: absolute; top: 12px; right: 12px;
+      padding: 4px 10px; border-radius: 999px; font-size: 0.66rem; font-weight: 800;
+      background: rgba(8, 11, 18, 0.78); color: var(--gold-1); border: 1px solid var(--gold-border);
+      backdrop-filter: blur(6px);
     }
 
-    /* Project Cards */
-    .proj-card {
-      background: var(--bg-glass); border: 1px solid var(--border-sage); border-radius: var(--radius-lg);
-      overflow: hidden; box-shadow: var(--shadow-sm); cursor: pointer;
-      display: flex; flex-direction: column; transition: transform 0.18s;
+    /* Animated 25-Year Experience Bar */
+    .exp-strip {
+      border-radius: 20px; padding: 20px 18px;
+      background: linear-gradient(135deg, rgba(216, 176, 92, 0.12), rgba(16, 22, 36, 0.92));
+      border: 1px solid var(--gold-border);
+      display: grid; grid-template-columns: 1fr; gap: 16px;
     }
-    .proj-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
-    .proj-thumb {
-      height: 168px; position: relative; overflow: hidden;
-      background: linear-gradient(135deg, #0F2F24, #1C4B3B);
-      display: flex; align-items: center; justify-content: center; color: #fff;
-    }
-    .proj-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .p-badge {
-      position: absolute; top: 10px; left: 10px;
-      padding: 3px 9px; border-radius: 999px; font-size: 0.68rem; font-weight: 800;
-      background: rgba(15, 47, 36, 0.86); color: #F5DDA0; border: 1px solid rgba(212, 175, 55, 0.35);
-    }
-    .p-status {
-      position: absolute; top: 10px; right: 10px;
-      padding: 3px 9px; border-radius: 999px; font-size: 0.68rem; font-weight: 800;
-      background: rgba(21, 115, 71, 0.92); color: #fff;
-    }
-    .proj-body { padding: 15px 16px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
-    .proj-loc { font-size: 0.72rem; font-weight: 800; color: var(--gold-dark); text-transform: uppercase; letter-spacing: 0.04em; }
-    .proj-title { font-size: 0.98rem; font-weight: 800; color: var(--emerald-deep); line-height: 1.25; }
-    .proj-desc { font-size: 0.81rem; color: var(--text-secondary); }
-    .proj-foot {
-      margin-top: auto; padding-top: 9px; border-top: 1px dashed var(--border-sage);
-      display: flex; justify-content: space-between; align-items: center;
-      font-size: 0.75rem; font-weight: 800; color: var(--emerald-rich);
-    }
-
-    /* 3-Step Quality Strip */
-    .step-row { display: grid; grid-template-columns: 1fr; gap: 10px; }
-    @media (min-width: 768px) { .step-row { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; } }
-    .step-item {
-      display: flex; gap: 14px; align-items: flex-start;
-      background: var(--bg-glass); border: 1px solid var(--border-sage);
-      border-radius: var(--radius-md); padding: 16px; box-shadow: var(--shadow-sm);
-    }
-    .step-num {
-      width: 36px; height: 36px; border-radius: 11px; flex-shrink: 0;
-      background: var(--gold-tint); border: 1px solid var(--gold-border); color: var(--gold-dark);
-      font-family: var(--font-display); font-size: 1.1rem; font-weight: 700;
+    @media (min-width: 768px) { .exp-strip { grid-template-columns: repeat(3, 1fr); padding: 24px; } }
+    .exp-node { display: flex; align-items: center; gap: 12px; }
+    .exp-ring {
+      width: 48px; height: 48px; border-radius: 50%; flex-shrink: 0;
+      background: var(--gold-grad); color: #090D16; font-weight: 800; font-size: 0.88rem;
       display: flex; align-items: center; justify-content: center;
+      animation: pulseRing 2.8s infinite;
     }
-    .step-item h3 { font-size: 0.92rem; font-weight: 800; color: var(--emerald-deep); margin-bottom: 3px; }
-    .step-item p { font-size: 0.8rem; color: var(--text-secondary); }
+    .exp-node strong { display: block; font-size: 0.92rem; color: #fff; }
+    .exp-node span { font-size: 0.74rem; color: var(--muted); }
 
-    /* Quote Card */
-    .quote-panel {
-      background: linear-gradient(145deg, #0F2F24, #174435);
-      color: #fff; border-radius: 22px; padding: 22px 18px;
-      border: 1px solid rgba(212, 175, 55, 0.28);
-      box-shadow: var(--shadow-lg);
-      display: grid; grid-template-columns: 1fr; gap: 20px;
+    /* Compact Quote Bar */
+    .quote-box {
+      border-radius: 22px; padding: 20px 18px;
+      background: linear-gradient(145deg, #131B2E, #0B101C);
+      border: 1px solid var(--gold-border);
+      display: flex; flex-direction: column; gap: 12px;
     }
-    @media (min-width: 820px) {
-      .quote-panel { grid-template-columns: 0.95fr 1.05fr; padding: 34px; gap: 28px; align-items: start; }
+    .chip-row { display: flex; flex-wrap: wrap; gap: 6px; }
+    .w-chip {
+      padding: 6px 12px; border-radius: 999px; font-size: 0.74rem; font-weight: 700;
+      background: rgba(255,255,255,0.06); color: var(--muted); border: 1px solid rgba(255,255,255,0.12);
+      cursor: pointer; transition: all 0.16s;
     }
-    .quote-form {
-      background: #fff; color: var(--text-primary); border-radius: 16px; padding: 18px;
-      display: flex; flex-direction: column; gap: 11px;
-    }
-    .chip-group { display: flex; flex-wrap: wrap; gap: 6px; }
-    .work-chip {
-      padding: 6px 11px; border-radius: 999px; font-size: 0.74rem; font-weight: 700;
-      border: 1px solid var(--border-sage); background: var(--bg-canvas); color: var(--text-secondary);
-      cursor: pointer; transition: all 0.15s;
-    }
-    .work-chip.active { background: var(--emerald-deep); color: #F5DDA0; border-color: var(--emerald-deep); }
-    .f-row { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
-    @media (max-width: 520px) { .f-row { grid-template-columns: 1fr; } }
-    .f-lbl { display: block; font-size: 0.72rem; font-weight: 800; color: var(--emerald-deep); margin-bottom: 3px; }
+    .w-chip.active { background: var(--gold-grad); color: #090D16; border-color: transparent; }
+    .q-grid { display: grid; grid-template-columns: 1fr; gap: 9px; }
+    @media (min-width: 640px) { .q-grid { grid-template-columns: 1fr 1fr 1fr auto; align-items: end; } }
     .f-inp {
-      width: 100%; padding: 10px 12px; border-radius: 10px;
-      border: 1px solid var(--border-strong); background: #fff;
-      font-size: 16px; outline: none;
+      width: 100%; padding: 11px 13px; border-radius: 12px;
+      border: 1px solid rgba(230, 197, 120, 0.25); background: rgba(255,255,255,0.06);
+      color: #fff; font-size: 16px; outline: none;
     }
-    .f-inp:focus { border-color: var(--gold-brass); box-shadow: 0 0 0 3px rgba(197, 160, 89, 0.18); }
+    .f-inp::placeholder { color: #64748B; }
+    .f-inp:focus { border-color: var(--gold-1); background: rgba(255,255,255,0.09); }
 
-    /* Mobile Bottom Sticky App Bar */
+    /* Mobile Bottom Glass Bar */
     .bottom-bar {
       position: fixed; bottom: 0; left: 0; right: 0; z-index: 95;
-      background: rgba(255, 255, 255, 0.96); backdrop-filter: blur(14px);
-      border-top: 1px solid var(--border-sage);
+      background: rgba(10, 14, 23, 0.92); backdrop-filter: blur(16px);
+      border-top: 1px solid var(--gold-border);
       padding: 6px 10px calc(6px + env(safe-area-inset-bottom));
       display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px;
-      box-shadow: 0 -6px 22px rgba(15, 47, 36, 0.08);
     }
-    .bnav-item {
-      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+    .bnav {
+      display: flex; flex-direction: column; align-items: center; gap: 2px;
       padding: 6px 4px; border-radius: 10px; text-decoration: none;
-      font-size: 0.68rem; font-weight: 800; color: var(--text-secondary);
+      font-size: 0.67rem; font-weight: 800; color: var(--muted);
     }
-    .bnav-item.active, .bnav-item:hover { background: var(--emerald-tint); color: var(--emerald-deep); }
+    .bnav.active, .bnav:hover { color: var(--gold-1); background: rgba(216, 176, 92, 0.12); }
     .bnav-ico { font-size: 1.05rem; line-height: 1; }
     @media (min-width: 768px) { .bottom-bar { display: none; } }
 
-    /* Modal */
+    /* Visual Modal */
     .modal-backdrop {
       position: fixed; inset: 0; z-index: 500;
-      background: rgba(10, 28, 21, 0.76); backdrop-filter: blur(6px);
+      background: rgba(4, 6, 11, 0.82); backdrop-filter: blur(8px);
       display: none; align-items: flex-end; justify-content: center;
     }
     @media (min-width: 640px) { .modal-backdrop { align-items: center; padding: 16px; } }
     .modal-backdrop.open { display: flex; }
     .modal-card {
-      background: #fff; width: 100%; max-width: 580px;
-      border-radius: 22px 22px 0 0; overflow: hidden; box-shadow: var(--shadow-lg);
-      max-height: 88vh; display: flex; flex-direction: column;
+      background: var(--surface); border: 1px solid var(--gold-border);
+      width: 100%; max-width: 560px; border-radius: 24px 24px 0 0; overflow: hidden;
+      animation: popIn 0.28s cubic-bezier(0.22, 1, 0.36, 1);
     }
-    @media (min-width: 640px) { .modal-card { border-radius: 20px; } }
-    .modal-body { padding: 18px 20px; overflow-y: auto; }
-
-    footer {
-      text-align: center; padding: 24px 16px; font-size: 0.78rem; color: var(--text-secondary);
-      border-top: 1px solid var(--border-sage); margin-top: 18px;
-    }
+    @media (min-width: 640px) { .modal-card { border-radius: 22px; } }
+    @keyframes popIn { from { opacity: 0; transform: translateY(20px) scale(0.96); } to { opacity: 1; transform: translateY(0) scale(1); } }
   </style>
 </head>
 <body>
@@ -392,237 +346,166 @@
     <div class="container topbar-inner">
       <a href="#top" class="brand">
         <img src="./icons/logo.png" alt="Vish Contractors" class="brand-logo" />
-        <div>
-          <div class="brand-name">Vish Contractors</div>
-          <div class="brand-sub">25+ Years • Woodwork &amp; Interiors</div>
-        </div>
+        <span class="brand-name">VISH CONTRACTORS</span>
       </a>
-      <nav class="nav-desktop">
-        <a href="#services">Services</a>
-        <a href="#projects">Work</a>
-        <a href="#standards">Quality</a>
-        <a href="#contact">Quote</a>
-      </nav>
       <div class="hdr-actions">
-        <a href="tel:+919224263821" class="hdr-pill hdr-call">📞 Call</a>
-        <a href="https://wa.me/919224263821" target="_blank" rel="noopener" class="hdr-pill hdr-wa">💬 WhatsApp</a>
+        <a href="tel:+919224263821" class="pill-cta pill-dark">📞 Call</a>
+        <a href="https://wa.me/919224263821" target="_blank" rel="noopener" class="pill-cta pill-gold">💬 WhatsApp</a>
       </div>
     </div>
   </header>
 
   <main id="top" class="container">
-    <!-- Hero -->
-    <section class="hero-wrap">
-      <div class="hero-panel">
-        <div>
-          <div class="eyebrow">Mumbai &amp; MMR • Est. 25+ Years</div>
-          <h1 class="hero-title">Master <span>Woodwork</span>, High-Rise Doors &amp; Interiors.</h1>
-          <p class="hero-sub">
-            Led by <strong>Sanjay Vishwakarma</strong> — trusted by builders, architects, and homeowners for disciplined multi-floor door execution and bespoke carpentry.
-          </p>
-          <div class="cta-row">
-            <a href="tel:+919224263821" class="btn btn-gold">📞 Call Sanjay</a>
-            <a href="#contact" class="btn btn-glass">Request Quote →</a>
-          </div>
-          <div class="stat-boxes">
-            <div class="stat-box">
-              <strong>25+ Yrs</strong>
-              <span>Experience</span>
-            </div>
-            <div class="stat-box">
-              <strong>650+</strong>
-              <span>Doors &amp; Frames</span>
-            </div>
-            <div class="stat-box">
-              <strong>3-Stage</strong>
-              <span>Verified QA</span>
-            </div>
-          </div>
-        </div>
-
-        <aside class="director-card">
-          <div class="director-head">
-            <img src="./icons/logo.png" alt="Sanjay Vishwakarma" />
+    <!-- Interactive 3D Visiting Card Hero -->
+    <section class="hero">
+      <div class="vcard-stage">
+        <div class="vcard" id="heroVCard">
+          <div class="vcard-grid">
             <div>
-              <div style="font-weight:800;font-size:1rem;">Sanjay Vishwakarma</div>
-              <div style="font-size:0.74rem;color:#F5DDA0;font-weight:700;">Principal Contractor • +91 92242 63821</div>
+              <div class="vcard-top">
+                <img src="./icons/logo.png" alt="Vish Contractors Emblem" class="vcard-emblem" />
+                <div>
+                  <div class="vcard-kicker">Mumbai &amp; MMR • Est. 25+ Years</div>
+                  <h1 class="vcard-brand">VISH CONTRACTORS</h1>
+                </div>
+              </div>
+              <div class="vcard-owner">Sanjay Vishwakarma &bull; Doors, Woodwork &amp; Interiors</div>
+              <div class="cta-row">
+                <a href="tel:+919224263821" class="btn btn-gold">📞 +91 92242 63821</a>
+                <a href="#contact" class="btn btn-outline">Get Quote →</a>
+              </div>
+            </div>
+
+            <div class="metrics-trio">
+              <div class="metric-tile">
+                <div class="metric-num" data-count="25" data-suffix="+">25+</div>
+                <div class="metric-lbl">Years</div>
+              </div>
+              <div class="metric-tile">
+                <div class="metric-num" data-count="650" data-suffix="+">650+</div>
+                <div class="metric-lbl">Doors</div>
+              </div>
+              <div class="metric-tile">
+                <div class="metric-num" data-count="100" data-suffix="%">100%</div>
+                <div class="metric-lbl">Verified</div>
+              </div>
             </div>
           </div>
-          <div class="spec-list">
-            <div class="spec-row">
-              <span class="spec-check">✓</span>
-              <span><strong>Tower Doors &amp; Frames:</strong> Floor-wise frame fixing, door hanging, locks, handles &amp; handover.</span>
-            </div>
-            <div class="spec-row">
-              <span class="spec-check">✓</span>
-              <span><strong>Turnkey Home Interiors:</strong> Wardrobes, modular kitchens, paneling, beds &amp; custom furniture.</span>
-            </div>
-            <div class="spec-row">
-              <span class="spec-check">✓</span>
-              <span><strong>Personally Verified:</strong> Every door, joint, and finish checked on site before handover.</span>
-            </div>
-          </div>
-        </aside>
+        </div>
       </div>
     </section>
 
-    <!-- Services (Swipeable on Mobile) -->
-    <section id="services" class="sec">
+    <!-- Visual Craft Specialties -->
+    <section id="craft" class="sec reveal">
       <div class="sec-head">
-        <div>
-          <div class="sec-kicker">Core Capabilities</div>
-          <h2 class="sec-title">What We Execute</h2>
-        </div>
+        <h2 class="sec-title">Craft &amp; Execution</h2>
       </div>
-      <div class="snap-grid-4">
-        <article class="glass-card">
-          <div class="cap-ico">🚪</div>
-          <h3>High-Rise Doors &amp; Frames</h3>
-          <p>Frame installation, flush/laminated/teak door hanging, mortise locks, hinges &amp; tower-wise handover.</p>
-        </article>
-        <article class="glass-card">
-          <div class="cap-ico">🛋️</div>
-          <h3>Turnkey Home Interiors</h3>
-          <p>Floor-to-ceiling wardrobes, beds, TV units, mandirs, storage lofts &amp; fine laminate/veneer finishing.</p>
-        </article>
-        <article class="glass-card">
-          <div class="cap-ico">🍳</div>
-          <h3>Modular Kitchens</h3>
-          <p>Marine-ply &amp; HDHMR carcasses, soft-close channels, tall pantry units &amp; precision site fitting.</p>
-        </article>
-        <article class="glass-card">
-          <div class="cap-ico">🏢</div>
-          <h3>Commercial Fit-Outs</h3>
-          <p>Executive cabins, reception desks, conference tables &amp; acoustic paneling delivered on schedule.</p>
-        </article>
+      <div class="snap-row">
+        <div class="craft-card">
+          <div class="craft-svg">🚪</div>
+          <div class="craft-name">Doors &amp; Frames</div>
+          <div class="craft-tag">High-Rise Towers</div>
+        </div>
+        <div class="craft-card">
+          <div class="craft-svg">🛋️</div>
+          <div class="craft-name">Full Home Interiors</div>
+          <div class="craft-tag">Turnkey Carpentry</div>
+        </div>
+        <div class="craft-card">
+          <div class="craft-svg">🍳</div>
+          <div class="craft-name">Modular Kitchens</div>
+          <div class="craft-tag">Marine Ply &amp; HDHMR</div>
+        </div>
+        <div class="craft-card">
+          <div class="craft-svg">🏢</div>
+          <div class="craft-name">Commercial Fit-Outs</div>
+          <div class="craft-tag">Offices &amp; Cabins</div>
+        </div>
       </div>
     </section>
 
-    <!-- Projects -->
-    <section id="projects" class="sec">
+    <!-- Visual Project Showcase -->
+    <section id="projects" class="sec reveal">
       <div class="sec-head">
-        <div>
-          <div class="sec-kicker">Executed Work</div>
-          <h2 class="sec-title">Site &amp; Craft Highlights</h2>
-        </div>
+        <h2 class="sec-title">Site Showcase</h2>
       </div>
       <div class="filter-scroll" id="projFilters">
-        <button type="button" class="pill active" onclick="setProjFilter('ALL', this)">All Work</button>
+        <button type="button" class="pill active" onclick="setProjFilter('ALL', this)">All</button>
         <button type="button" class="pill" onclick="setProjFilter('Doors & Frames', this)">Doors &amp; Frames</button>
-        <button type="button" class="pill" onclick="setProjFilter('Turnkey Interiors', this)">Turnkey Interiors</button>
-        <button type="button" class="pill" onclick="setProjFilter('Custom Furniture', this)">Custom Furniture</button>
+        <button type="button" class="pill" onclick="setProjFilter('Turnkey Interiors', this)">Interiors</button>
+        <button type="button" class="pill" onclick="setProjFilter('Custom Furniture', this)">Kitchens</button>
       </div>
-      <div class="snap-grid-3" id="projectsGrid"></div>
+      <div class="snap-row cols-3" id="projectsGrid"></div>
     </section>
 
-    <!-- Quality Process -->
-    <section id="standards" class="sec">
-      <div class="sec-head">
-        <div>
-          <div class="sec-kicker">Execution Discipline</div>
-          <h2 class="sec-title">3-Stage Site Standard</h2>
-        </div>
-      </div>
-      <div class="step-row">
-        <div class="step-item">
-          <div class="step-num">01</div>
+    <!-- Experience Proof Visual Strip -->
+    <section class="sec reveal">
+      <div class="exp-strip">
+        <div class="exp-node">
+          <div class="exp-ring">25Y</div>
           <div>
-            <h3>Clear Scope &amp; Rates</h3>
-            <p>Itemized room, floor, hardware &amp; finish specifications before work begins.</p>
+            <strong>Quarter Century Craft</strong>
+            <span>Builder &amp; luxury residence trust</span>
           </div>
         </div>
-        <div class="step-item">
-          <div class="step-num">02</div>
+        <div class="exp-node">
+          <div class="exp-ring">650+</div>
           <div>
-            <h3>Specialist Karigar Teams</h3>
-            <p>Dedicated teams for frames, door fitting, laminates &amp; fine polish tracked daily.</p>
+            <strong>Floor-Wise Tracking</strong>
+            <span>Door-by-door verified progress</span>
           </div>
         </div>
-        <div class="step-item">
-          <div class="step-num">03</div>
+        <div class="exp-node">
+          <div class="exp-ring">✓</div>
           <div>
-            <h3>Sanjay’s Final Check</h3>
-            <p>Personal principal-contractor inspection of alignment, hardware &amp; edges before handover.</p>
+            <strong>Sanjay Inspected</strong>
+            <span>Final sign-off before handover</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Quote / Contact -->
-    <section id="contact" class="sec">
-      <div class="quote-panel">
-        <div>
-          <div class="eyebrow" style="margin-bottom:10px;">Direct Contact</div>
-          <h2 class="sec-title" style="color:#fff;margin-bottom:10px;">Book a Site Visit or Quote</h2>
-          <p style="font-size:0.88rem;color:rgba(255,255,255,0.82);margin-bottom:16px;">
-            Tap Call or send your project details directly to Sanjay Vishwakarma on WhatsApp.
-          </p>
-          <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px;">
-            <a href="tel:+919224263821" class="btn btn-gold">📞 +91 92242 63821</a>
-            <a href="https://wa.me/919224263821" target="_blank" rel="noopener" class="btn btn-glass">💬 Chat on WhatsApp</a>
-          </div>
-          <div style="font-size:0.78rem;color:rgba(255,255,255,0.74);">
-            📍 Mumbai &amp; MMR &bull; 25+ Years Experience
-          </div>
+    <!-- Fast WhatsApp Quote -->
+    <section id="contact" class="sec reveal">
+      <form class="quote-box" onsubmit="submitInquiry(event)">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+          <h2 class="sec-title" style="font-size:1.25rem;">Quick Quote</h2>
+          <span style="font-size:0.74rem;color:var(--gold-1);font-weight:700;">Direct to WhatsApp</span>
         </div>
-
-        <form class="quote-form" onsubmit="submitInquiry(event)">
-          <div style="font-weight:800;font-size:0.98rem;color:var(--emerald-deep);">Quick Quote Request</div>
-          <div>
-            <span class="f-lbl">Select Work Type</span>
-            <div class="chip-group" id="workChips">
-              <button type="button" class="work-chip active" onclick="pickWorkChip(this, 'High-Rise Doors & Frames')">🚪 Doors &amp; Frames</button>
-              <button type="button" class="work-chip" onclick="pickWorkChip(this, 'Full Home Interior')">🛋️ Full Home</button>
-              <button type="button" class="work-chip" onclick="pickWorkChip(this, 'Modular Kitchen & Wardrobes')">🍳 Kitchen</button>
-              <button type="button" class="work-chip" onclick="pickWorkChip(this, 'Commercial Fit-Out')">🏢 Office</button>
-            </div>
-            <input type="hidden" id="qType" value="High-Rise Doors & Frames" />
-          </div>
-          <div class="f-row">
-            <div>
-              <label class="f-lbl" for="qName">Your Name *</label>
-              <input id="qName" class="f-inp" type="text" placeholder="Name / Builder" required />
-            </div>
-            <div>
-              <label class="f-lbl" for="qLocation">Site Location *</label>
-              <input id="qLocation" class="f-inp" type="text" placeholder="e.g. Andheri, Borivali" required />
-            </div>
-          </div>
-          <div>
-            <label class="f-lbl" for="qMsg">Scope / Quantity (Optional)</label>
-            <input id="qMsg" class="f-inp" type="text" placeholder="e.g. 2 BHK full woodwork or 300 doors" />
-          </div>
-          <button type="submit" class="btn btn-emerald" id="qSubmitBtn" style="width:100%;">Send on WhatsApp →</button>
-          <div id="qStatus" style="font-size:0.78rem;font-weight:700;color:var(--emerald-rich);display:none;"></div>
-        </form>
-      </div>
+        <div class="chip-row" id="workChips">
+          <button type="button" class="w-chip active" onclick="pickWorkChip(this, 'Doors & Frames')">🚪 Doors</button>
+          <button type="button" class="w-chip" onclick="pickWorkChip(this, 'Full Home Interior')">🛋️ Full Home</button>
+          <button type="button" class="w-chip" onclick="pickWorkChip(this, 'Modular Kitchen')">🍳 Kitchen</button>
+          <button type="button" class="w-chip" onclick="pickWorkChip(this, 'Office Fit-Out')">🏢 Office</button>
+        </div>
+        <input type="hidden" id="qType" value="Doors & Frames" />
+        <div class="q-grid">
+          <input id="qName" class="f-inp" type="text" placeholder="Your Name *" required />
+          <input id="qLocation" class="f-inp" type="text" placeholder="Site Location *" required />
+          <input id="qMsg" class="f-inp" type="text" placeholder="Scope (e.g. 2 BHK / 200 doors)" />
+          <button type="submit" class="btn btn-gold" style="padding:11px 18px;">Send →</button>
+        </div>
+      </form>
     </section>
   </main>
 
-  <footer>
-    © <span id="yr"></span> <strong>Vish Contractors</strong> • Sanjay Vishwakarma • Mumbai &amp; MMR
-  </footer>
-
-  <!-- Mobile Bottom Sticky Navigation -->
   <nav class="bottom-bar" aria-label="Mobile navigation">
-    <a href="#top" class="bnav-item active"><span class="bnav-ico">🏠</span><span>Home</span></a>
-    <a href="#projects" class="bnav-item"><span class="bnav-ico">🚪</span><span>Work</span></a>
-    <a href="#contact" class="bnav-item"><span class="bnav-ico">📋</span><span>Quote</span></a>
-    <a href="tel:+919224263821" class="bnav-item"><span class="bnav-ico">📞</span><span>Call</span></a>
+    <a href="#top" class="bnav active"><span class="bnav-ico">🏠</span><span>Card</span></a>
+    <a href="#projects" class="bnav"><span class="bnav-ico">🚪</span><span>Work</span></a>
+    <a href="#contact" class="bnav"><span class="bnav-ico">⚡</span><span>Quote</span></a>
+    <a href="tel:+919224263821" class="bnav"><span class="bnav-ico">📞</span><span>Call</span></a>
   </nav>
 
-  <!-- Project Detail Bottom Sheet / Modal -->
   <div id="projModal" class="modal-backdrop" onclick="if(event.target===this) closeProjModal()">
     <div class="modal-card">
-      <div id="pmImg" style="height:210px;background:linear-gradient(135deg,#0F2F24,#1C4B3B);display:flex;align-items:center;justify-content:center;color:#fff;position:relative;overflow:hidden;"></div>
-      <div class="modal-body">
-        <div id="pmMeta" style="font-size:0.74rem;font-weight:800;color:var(--gold-dark);text-transform:uppercase;letter-spacing:0.05em;"></div>
-        <h3 id="pmTitle" style="font-family:var(--font-display);font-size:1.35rem;font-weight:700;color:var(--emerald-deep);margin:4px 0 8px;"></h3>
-        <p id="pmDesc" style="font-size:0.86rem;color:var(--text-secondary);margin-bottom:12px;"></p>
-        <div id="pmScope" style="padding:11px 12px;border-radius:12px;background:var(--emerald-tint);border:1px solid var(--emerald-border);font-size:0.82rem;font-weight:700;color:var(--emerald-deep);margin-bottom:14px;"></div>
+      <div id="pmImg" style="height:240px;background:#101624;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;"></div>
+      <div style="padding:18px 20px;">
+        <div id="pmMeta" style="font-size:0.72rem;font-weight:800;color:var(--gold-1);letter-spacing:0.06em;text-transform:uppercase;"></div>
+        <h3 id="pmTitle" style="font-family:var(--font-disp);font-size:1.25rem;color:#fff;margin:4px 0 8px;"></h3>
+        <div id="pmScope" style="font-size:0.84rem;color:var(--muted);margin-bottom:14px;"></div>
         <div style="display:flex;justify-content:flex-end;gap:8px;">
           <button type="button" class="pill" onclick="closeProjModal()">Close</button>
-          <a href="#contact" class="btn btn-gold" style="padding:9px 16px;font-size:0.82rem;" onclick="closeProjModal()">Request Similar Work</a>
+          <a href="#contact" class="btn btn-gold" style="padding:8px 16px;font-size:0.8rem;" onclick="closeProjModal()">Get Quote</a>
         </div>
       </div>
     </div>
@@ -630,63 +513,23 @@
 
   <script>
     const PORTFOLIO_CONFIG = {
-      businessName: 'Vish Contractors',
-      ownerName: 'Sanjay Vishwakarma',
-      phoneDisplay: '+91 92242 63821',
       whatsappNumber: '919224263821',
-      city: 'Mumbai & MMR',
       sheetsCmsUrl: ''
     };
 
     const DEFAULT_PROJECTS = [
-      {
-        id: 'p1',
-        title: 'Multi-Tower Residential Door & Frame Execution',
-        category: 'Doors & Frames',
-        location: 'Andheri, Mumbai',
-        scope: '652+ Doors • Frames, Door Hanging, Locks & Hardware',
-        status: 'Ongoing',
-        year: '2026',
-        imageUrl: '',
-        summary: 'Floor-by-floor door frame fixing, flush & laminated door hanging, mortise hardware fitting, and multi-stage handover inspection.'
-      },
-      {
-        id: 'p2',
-        title: 'Luxury Apartment Complete Carpentry & Wardrobes',
-        category: 'Turnkey Interiors',
-        location: 'Western Suburbs, Mumbai',
-        scope: 'Full Residence • Wardrobes, Paneling & Lofts',
-        status: 'Completed',
-        year: '2026',
-        imageUrl: '',
-        summary: 'Floor-to-ceiling wardrobes, fluted wood accent paneling, concealed storage beds, and crisp laminate edge-banding.'
-      },
-      {
-        id: 'p3',
-        title: 'Marine-Ply Modular Kitchen & Pantry',
-        category: 'Custom Furniture',
-        location: 'Mumbai Metropolitan Region',
-        scope: 'Kitchen Carcass, Tall Units & Soft-Close Fitting',
-        status: 'Completed',
-        year: '2025',
-        imageUrl: '',
-        summary: 'Moisture-resistant marine ply & HDHMR cabinetry fitted with precision alignment and durable soft-close hardware.'
-      }
+      { id: 'p1', title: 'High-Rise Tower Doors', category: 'Doors & Frames', location: 'Andheri, Mumbai', scope: '652+ Doors & Frames', status: 'Live', imageUrl: '' },
+      { id: 'p2', title: 'Complete Home Woodwork', category: 'Turnkey Interiors', location: 'Western Suburbs', scope: 'Wardrobes, Beds & Paneling', status: 'Done', imageUrl: '' },
+      { id: 'p3', title: 'Marine-Ply Kitchens', category: 'Custom Furniture', location: 'Mumbai MMR', scope: 'Modular & Tall Pantry', status: 'Done', imageUrl: '' }
     ];
 
-    let state = {
-      filter: 'ALL',
-      projects: [...DEFAULT_PROJECTS]
-    };
+    let state = { filter: 'ALL', projects: [...DEFAULT_PROJECTS] };
 
     function escapeHTML(s) {
       return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
     }
-
     function catIcon(cat) {
-      if (cat === 'Doors & Frames') return '🚪';
-      if (cat === 'Turnkey Interiors') return '🛋️';
-      return '🪵';
+      return cat === 'Doors & Frames' ? '🚪' : (cat === 'Turnkey Interiors' ? '🛋️' : '🍳');
     }
 
     function setProjFilter(cat, btn) {
@@ -697,7 +540,7 @@
     }
 
     function pickWorkChip(btn, val) {
-      document.querySelectorAll('#workChips .work-chip').forEach(c => c.classList.remove('active'));
+      document.querySelectorAll('#workChips .w-chip').forEach(c => c.classList.remove('active'));
       btn.classList.add('active');
       document.getElementById('qType').value = val;
     }
@@ -705,24 +548,14 @@
     function renderProjects() {
       const grid = document.getElementById('projectsGrid');
       if (!grid) return;
-      const list = state.filter === 'ALL'
-        ? state.projects
-        : state.projects.filter(p => p.category === state.filter);
+      const list = state.filter === 'ALL' ? state.projects : state.projects.filter(p => p.category === state.filter);
       grid.innerHTML = list.map(p => `
-        <article class="proj-card" onclick="openProjModal('${escapeHTML(p.id)}')">
-          <div class="proj-thumb">
-            ${p.imageUrl ? `<img src="${escapeHTML(p.imageUrl)}" alt="${escapeHTML(p.title)}" loading="lazy" />` : `<div style="text-align:center;padding:16px;"><div style="font-size:2.3rem;margin-bottom:4px;">${catIcon(p.category)}</div><div style="font-size:0.72rem;letter-spacing:0.06em;text-transform:uppercase;color:#F5DDA0;font-weight:800;">${escapeHTML(p.category)}</div></div>`}
-            <span class="p-badge">${escapeHTML(p.category)}</span>
-            ${p.status ? `<span class="p-status">${escapeHTML(p.status)}</span>` : ''}
-          </div>
-          <div class="proj-body">
-            <div class="proj-loc">${escapeHTML(p.location)}${p.year ? ' • ' + escapeHTML(p.year) : ''}</div>
-            <h3 class="proj-title">${escapeHTML(p.title)}</h3>
-            <p class="proj-desc">${escapeHTML(p.summary)}</p>
-            <div class="proj-foot">
-              <span>${escapeHTML(p.scope.split('•')[0].trim())}</span>
-              <span>View →</span>
-            </div>
+        <article class="work-card" onclick="openProjModal('${escapeHTML(p.id)}')">
+          ${p.imageUrl ? `<img src="${escapeHTML(p.imageUrl)}" alt="${escapeHTML(p.title)}" loading="lazy" />` : `<div class="work-art"><span style="font-size:3.2rem;">${catIcon(p.category)}</span></div>`}
+          <span class="work-pill">${escapeHTML(p.status || p.category)}</span>
+          <div class="work-overlay">
+            <div class="work-loc">${escapeHTML(p.location)}</div>
+            <div class="work-title">${escapeHTML(p.title)}</div>
           </div>
         </article>
       `).join('');
@@ -731,34 +564,58 @@
     function openProjModal(id) {
       const p = state.projects.find(x => x.id === id);
       if (!p) return;
-      const imgBox = document.getElementById('pmImg');
-      imgBox.innerHTML = p.imageUrl
+      document.getElementById('pmImg').innerHTML = p.imageUrl
         ? `<img src="${escapeHTML(p.imageUrl)}" alt="${escapeHTML(p.title)}" style="width:100%;height:100%;object-fit:cover;" />`
-        : `<div style="text-align:center;"><div style="font-size:2.8rem;">${catIcon(p.category)}</div><div style="font-size:0.78rem;color:#F5DDA0;font-weight:800;margin-top:6px;">${escapeHTML(p.category)}</div></div>`;
-      document.getElementById('pmMeta').textContent = `${p.location}${p.year ? ' • ' + p.year : ''}${p.status ? ' • ' + p.status : ''}`;
+        : `<span style="font-size:4rem;">${catIcon(p.category)}</span>`;
+      document.getElementById('pmMeta').textContent = `${p.category} • ${p.location}`;
       document.getElementById('pmTitle').textContent = p.title;
-      document.getElementById('pmDesc').textContent = p.summary;
-      document.getElementById('pmScope').textContent = p.scope;
+      document.getElementById('pmScope').textContent = p.scope || '';
       document.getElementById('projModal').classList.add('open');
     }
-
-    function closeProjModal() {
-      document.getElementById('projModal').classList.remove('open');
-    }
+    function closeProjModal() { document.getElementById('projModal').classList.remove('open'); }
 
     function submitInquiry(e) {
       e.preventDefault();
       const name = document.getElementById('qName').value.trim();
-      const projectType = document.getElementById('qType').value;
-      const location = document.getElementById('qLocation').value.trim();
-      const message = document.getElementById('qMsg').value.trim();
-      const txt = `Hello Sanjay ji, I would like a quote from Vish Contractors.\nName: ${name}\nWork: ${projectType}\nLocation: ${location}\nScope: ${message || 'Site visit needed'}`;
+      const type = document.getElementById('qType').value;
+      const loc = document.getElementById('qLocation').value.trim();
+      const msg = document.getElementById('qMsg').value.trim();
+      const txt = `Hello Sanjay ji,\nName: ${name}\nWork: ${type}\nLocation: ${loc}\nScope: ${msg || 'Site visit needed'}`;
       window.open(`https://wa.me/${PORTFOLIO_CONFIG.whatsappNumber}?text=${encodeURIComponent(txt)}`, '_blank', 'noopener');
-      const statusEl = document.getElementById('qStatus');
-      statusEl.style.display = 'block';
-      statusEl.textContent = 'Opening WhatsApp with your quote details...';
       e.target.reset();
     }
+
+    /* 3D Visiting Card Tilt + Count-Up + Scroll Reveal */
+    const vcard = document.getElementById('heroVCard');
+    if (vcard && window.matchMedia('(hover: hover)').matches) {
+      vcard.addEventListener('mousemove', (e) => {
+        const r = vcard.getBoundingClientRect();
+        const rx = (((e.clientY - r.top) / r.height) - 0.5) * -7;
+        const ry = (((e.clientX - r.left) / r.width) - 0.5) * 9;
+        vcard.style.transform = `rotateX(${rx}deg) rotateY(${ry}deg)`;
+      });
+      vcard.addEventListener('mouseleave', () => { vcard.style.transform = ''; });
+    }
+
+    function animateCount(el) {
+      const target = Number(el.dataset.count) || 0;
+      const suffix = el.dataset.suffix || '';
+      const dur = 950;
+      const start = performance.now();
+      const step = (now) => {
+        const t = Math.min(1, (now - start) / dur);
+        const eased = 1 - Math.pow(1 - t, 3);
+        el.textContent = Math.round(target * eased) + suffix;
+        if (t < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    }
+    document.querySelectorAll('.metric-num[data-count]').forEach(animateCount);
+
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
     async function loadCmsData() {
       if (!PORTFOLIO_CONFIG.sheetsCmsUrl) return;
@@ -773,7 +630,6 @@
       } catch (_) {}
     }
 
-    document.getElementById('yr').textContent = new Date().getFullYear();
     renderProjects();
     loadCmsData();
   </script>
