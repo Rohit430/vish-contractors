@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Vish Contractors — Sanjay Vishwakarma</title>
-  <meta name="description" content="Vish Contractors • 25 Years of Carpentry, Doors & Turnkey Homes by Sanjay Vishwakarma in Mumbai & MMR" />
-  <meta property="og:title" content="Vish Contractors — 25 Years in Wood & Craft" />
+  <meta name="description" content="Vish Contractors • Sanjay Vishwakarma • 25 Years • Mumbai" />
+  <meta property="og:title" content="Vish Contractors" />
   <meta property="og:image" content="./icons/logo.png" />
   <meta name="theme-color" content="#0A0B0E" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -14,19 +14,16 @@
   <link rel="apple-touch-icon" href="./icons/logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
       --bg: #0A0B0E;
       --ink: #F5F3EE;
-      --muted: #9196A3;
-      --g1: #F6E3AB;
+      --muted: #8B8E95;
+      --g1: #F5E1A4;
       --g2: #D5B063;
-      --g3: #9A722A;
       --gold: linear-gradient(135deg, #F6E3AB 0%, #D5B063 54%, #9A722A 100%);
-      --glass: rgba(18, 21, 30, 0.56);
-      --glass-strong: rgba(14, 17, 25, 0.82);
-      --line: rgba(213, 176, 99, 0.24);
+      --line: rgba(213, 176, 99, 0.28);
       --disp: 'Cinzel', Georgia, serif;
       --script: 'Great Vibes', cursive;
       --sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -37,127 +34,100 @@
     body {
       font-family: var(--sans);
       background:
-        radial-gradient(circle at 84% 12%, rgba(213, 176, 99, 0.12) 0%, transparent 42%),
-        radial-gradient(circle at 12% 76%, rgba(213, 176, 99, 0.08) 0%, transparent 46%),
+        radial-gradient(circle at 82% 8%, rgba(213, 176, 99, 0.09) 0%, transparent 38%),
+        radial-gradient(circle at 14% 72%, rgba(213, 176, 99, 0.06) 0%, transparent 42%),
         var(--bg);
       color: var(--ink);
-      min-height: 100vh;
       overflow-x: clip;
       -webkit-font-smoothing: antialiased;
       font-variant-numeric: tabular-nums;
-      padding-bottom: calc(82px + env(safe-area-inset-bottom));
-    }
-    @media (min-width: 768px) { body { padding-bottom: 32px; } }
-
-    /* Background Meaningful 3D Carpenter Assets Stage */
-    .carpenter-3d-bg {
-      position: fixed; inset: 0; z-index: 0; overflow: hidden;
-      perspective: 1200px; pointer-events: none;
-    }
-    .asset-3d {
-      position: absolute; transform-style: preserve-3d;
-      opacity: 0.26; will-change: transform;
-      filter: drop-shadow(0 12px 28px rgba(0, 0, 0, 0.65));
-    }
-    @keyframes floatTrySquare {
-      0%, 100% { transform: translate3d(0, 0, 0) rotateX(18deg) rotateY(-22deg) rotateZ(-8deg); }
-      50%      { transform: translate3d(10px, -18px, 40px) rotateX(28deg) rotateY(-8deg) rotateZ(-2deg); }
-    }
-    @keyframes floatDoorLeaf {
-      0%, 100% { transform: translate3d(0, 0, 0) rotateY(-28deg) rotateX(10deg); }
-      50%      { transform: translate3d(-12px, 14px, 30px) rotateY(-12deg) rotateX(16deg); }
-    }
-    @keyframes floatHandSaw {
-      0%, 100% { transform: translate3d(0, 0, 0) rotateX(-14deg) rotateY(24deg) rotateZ(14deg); }
-      50%      { transform: translate3d(14px, 16px, 25px) rotateX(-24deg) rotateY(10deg) rotateZ(6deg); }
-    }
-    @keyframes floatChisel {
-      0%, 100% { transform: translate3d(0, 0, 0) rotateX(22deg) rotateY(18deg) rotateZ(-24deg); }
-      50%      { transform: translate3d(-10px, -14px, 35px) rotateX(12deg) rotateY(32deg) rotateZ(-14deg); }
-    }
-    .a-square { top: 14%; right: 6%; width: 170px; animation: floatTrySquare 11s ease-in-out infinite; }
-    .a-door   { bottom: 14%; left: 4%; width: 155px; animation: floatDoorLeaf 13s ease-in-out infinite; }
-    .a-saw    { top: 52%; right: 8%; width: 185px; animation: floatHandSaw 12s ease-in-out infinite; }
-    .a-chisel { top: 20%; left: 7%; width: 120px; animation: floatChisel 10s ease-in-out infinite; }
-    @media (max-width: 640px) {
-      .a-square { width: 120px; right: -14px; top: 12%; }
-      .a-door   { width: 115px; left: -10px; bottom: 16%; }
-      .a-saw    { width: 135px; right: -12px; top: 56%; }
-      .a-chisel { width: 88px; left: 4%; top: 18%; opacity: 0.18; }
     }
 
-    /* Frosted Glass Top Navigation */
-    .top-nav {
-      position: fixed; top: calc(10px + env(safe-area-inset-top)); left: 14px; right: 14px;
-      z-index: 100; max-width: 1140px; margin: 0 auto;
-      padding: 8px 14px; border-radius: 999px;
-      background: var(--glass-strong);
-      backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
-      border: 1px solid var(--line);
-      box-shadow: 0 18px 44px rgba(0, 0, 0, 0.55);
-      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    .scroll-bar {
+      position: fixed; top: 0; left: 0; height: 2px; width: 0%; z-index: 120;
+      background: var(--gold);
     }
-    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; cursor: pointer; }
-    .brand img { width: 34px; height: 34px; border-radius: 50%; object-fit: cover; border: 1.5px solid var(--g2); }
-    .brand span { font-family: var(--disp); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em; color: var(--g1); }
 
-    .nav-links { display: none; align-items: center; gap: 4px; }
-    .nav-btn {
-      background: none; border: 0; color: var(--muted); font-family: inherit;
-      font-size: 0.76rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
-      padding: 7px 14px; border-radius: 999px; cursor: pointer; transition: all 0.2s;
+    /* Unboxed Top Mark */
+    .top-mark {
+      position: fixed; top: calc(14px + env(safe-area-inset-top)); left: 18px; right: 18px;
+      z-index: 100; display: flex; align-items: center; justify-content: space-between;
+      pointer-events: none;
     }
-    .nav-btn:hover { color: var(--ink); background: rgba(255,255,255,0.06); }
-    .nav-btn.active { background: var(--gold); color: #0A0B0E; }
-    @media (min-width: 768px) { .nav-links { display: flex; } }
-
+    .mark-link {
+      pointer-events: auto; display: inline-flex; align-items: center; gap: 10px;
+      text-decoration: none;
+    }
+    .mark-link img {
+      width: 34px; height: 34px; border-radius: 50%; object-fit: cover;
+      border: 1px solid var(--g2);
+    }
+    .mark-link span {
+      font-family: var(--disp); font-size: 0.74rem; font-weight: 700; letter-spacing: 0.16em;
+      color: var(--g1);
+    }
     .top-call {
-      padding: 7px 14px; border-radius: 999px; font-size: 0.72rem; font-weight: 800;
-      letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none;
-      background: var(--gold); color: #0A0B0E;
+      pointer-events: auto; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.16em;
+      text-transform: uppercase; color: var(--g1); text-decoration: none;
+      border-bottom: 1px solid var(--line); padding-bottom: 2px;
     }
 
-    /* Page Container & Multi-Page 3D Transitions */
-    .stage-wrap {
-      position: relative; z-index: 5;
-      width: 100%; max-width: 1140px; margin: 0 auto;
-      padding: calc(86px + env(safe-area-inset-top)) 18px 40px;
-      perspective: 1400px;
-    }
-    .view-page {
-      display: none;
-      animation: pageEnter 0.7s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .view-page.active { display: block; }
-    @keyframes pageEnter {
-      from { opacity: 0; transform: translate3d(0, 36px, -70px) rotateX(8deg); }
-      to   { opacity: 1; transform: translate3d(0, 0, 0) rotateX(0deg); }
-    }
-
-    /* Out-of-frame slide animations */
+    /* Out-of-Frame 3D Entrances */
     .fly-left {
       opacity: 0;
-      transform: translate3d(-44vw, 32px, -110px) rotateY(18deg) rotateZ(-3deg);
-      transition: opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1), transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+      transform: translate3d(-44vw, 36px, -120px) rotateY(20deg) rotateZ(-4deg);
+      transition: opacity 0.95s cubic-bezier(0.16, 1, 0.3, 1), transform 1.05s cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: transform, opacity;
     }
     .fly-right {
       opacity: 0;
-      transform: translate3d(44vw, 32px, -110px) rotateY(-18deg) rotateZ(3deg);
-      transition: opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1), transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+      transform: translate3d(44vw, 36px, -120px) rotateY(-20deg) rotateZ(4deg);
+      transition: opacity 0.95s cubic-bezier(0.16, 1, 0.3, 1), transform 1.05s cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: transform, opacity;
     }
-    .in-view .fly-left, .in-view .fly-right,
-    .fly-left.in, .fly-right.in {
-      opacity: 1; transform: translate3d(0, 0, 0) rotateY(0deg) rotateZ(0deg);
+    .fly-up {
+      opacity: 0;
+      transform: translate3d(0, 110px, -90px) rotateX(16deg);
+      transition: opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1), transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: transform, opacity;
+    }
+    .in-view .fly-left,
+    .in-view .fly-right,
+    .in-view .fly-up,
+    .fly-left.in,
+    .fly-right.in,
+    .fly-up.in {
+      opacity: 1;
+      transform: translate3d(0, 0, 0) rotateY(0deg) rotateX(0deg) rotateZ(0deg);
     }
 
-    /* Shared Typography */
+    .flow {
+      width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 20px;
+      perspective: 1400px;
+    }
+
+    /* Opening Scene */
+    .hero {
+      min-height: 92vh;
+      display: flex; flex-direction: column; justify-content: center;
+      position: relative; padding: 96px 0 48px;
+      perspective: 1400px;
+    }
+    .hero-25 {
+      position: absolute; right: -2vw; top: 18vh;
+      font-family: var(--disp); font-weight: 800; line-height: 0.85;
+      font-size: clamp(8rem, 32vw, 18rem);
+      background: linear-gradient(180deg, rgba(213, 176, 99, 0.14), transparent 82%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      pointer-events: none; user-select: none;
+    }
     .kicker {
-      font-size: 0.66rem; font-weight: 700; letter-spacing: 0.26em; text-transform: uppercase;
-      color: var(--g2); margin-bottom: 10px;
+      font-size: 0.66rem; font-weight: 700; letter-spacing: 0.28em; text-transform: uppercase;
+      color: var(--g2); margin-bottom: 12px;
     }
     .mega {
       font-family: var(--disp);
-      font-size: clamp(2.1rem, 8vw, 4.3rem);
+      font-size: clamp(2.2rem, 8.8vw, 4.7rem);
       font-weight: 800; line-height: 0.98; letter-spacing: 0.03em;
       background: var(--gold); -webkit-background-clip: text; -webkit-text-fill-color: transparent;
     }
@@ -165,322 +135,180 @@
       font-family: var(--script); font-weight: 400; font-size: 1.28em;
       letter-spacing: 0.01em; text-transform: none; display: inline-block; padding: 0 4px;
     }
-
-    /* Frosted Glass Surfaces */
-    .glass-panel {
-      background: var(--glass);
-      backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
-      border: 1px solid var(--line);
-      border-radius: 26px 8px 26px 8px;
-      box-shadow: 0 28px 65px rgba(0, 0, 0, 0.6);
-      padding: 24px 20px;
+    .owner-line {
+      margin-top: 14px; font-size: 1.55rem; color: var(--g1);
+      font-family: var(--script);
     }
-    @media (min-width: 768px) { .glass-panel { padding: 34px 32px; } }
 
-    /* HOME PAGE: Personal & Connectable */
-    .home-hero {
-      min-height: 76vh;
-      display: grid; grid-template-columns: 1fr; gap: 26px; align-items: center;
+    /* Multi-Photo Asymmetric Site Showcases */
+    .sites-wrap {
+      display: flex; flex-direction: column; gap: 110px;
+      padding: 40px 0 90px;
+    }
+    @media (min-width: 768px) {
+      .sites-wrap { gap: 150px; }
+    }
+
+    .site-stage {
       position: relative;
+      display: flex; flex-direction: column; gap: 18px;
+      perspective: 1400px;
     }
-    @media (min-width: 860px) { .home-hero { grid-template-columns: 1.15fr 0.85fr; gap: 38px; } }
-    .story-copy {
-      margin-top: 16px; font-size: 0.96rem; line-height: 1.7; color: rgba(245, 243, 238, 0.82);
-      max-width: 48ch;
-    }
-    .home-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
-    .btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      padding: 12px 22px; border-radius: 999px; font-size: 0.76rem; font-weight: 800;
-      letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none;
-      border: 1px solid var(--line); color: var(--g1); background: rgba(255,255,255,0.04);
-      cursor: pointer; transition: transform 0.2s;
-    }
-    .btn.gold { background: var(--gold); color: #0A0B0E; border-color: transparent; }
-    .btn:hover { transform: translateY(-2px); }
-
-    .portrait-card {
-      display: flex; flex-direction: column; gap: 16px;
-    }
-    .portrait-top {
-      display: flex; align-items: center; gap: 14px;
-      padding-bottom: 14px; border-bottom: 1px solid var(--line);
-    }
-    .portrait-top img {
-      width: 58px; height: 58px; border-radius: 50%; object-fit: cover;
-      border: 1.5px solid var(--g1);
-    }
-    .stat-row {
-      display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px;
-    }
-    .stat-pill {
-      padding: 10px 8px; border-radius: 14px; text-align: center;
-      background: rgba(255,255,255,0.03); border: 1px solid rgba(213,176,99,0.18);
-    }
-    .stat-pill strong { display: block; font-family: var(--disp); font-size: 1.15rem; color: var(--g1); }
-    .stat-pill span { font-size: 0.64rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; }
-
-    /* SITES PAGE: Unboxed Asymmetric Multi-Photo Stacks */
-    .sites-wrap { display: flex; flex-direction: column; gap: 88px; padding: 16px 0 40px; }
-    @media (min-width: 768px) { .sites-wrap { gap: 120px; } }
-    .site-stage { position: relative; display: flex; flex-direction: column; gap: 16px; perspective: 1400px; }
     .site-stage.align-right .site-head { align-self: flex-end; text-align: right; }
+
     .site-head {
-      align-self: flex-start;
-      padding: 14px 18px; border-radius: 20px 6px 20px 6px;
-      background: var(--glass); backdrop-filter: blur(18px); border: 1px solid var(--line);
+      max-width: 480px;
       z-index: 4;
     }
-    .site-loc { font-size: 0.64rem; font-weight: 700; letter-spacing: 0.24em; text-transform: uppercase; color: var(--g2); }
-    .site-name { font-family: var(--disp); font-size: clamp(1.35rem, 4.6vw, 2.1rem); font-weight: 700; color: #fff; margin-top: 3px; }
-    .photo-duo { position: relative; min-height: 295px; display: flex; align-items: center; perspective: 1200px; }
-    @media (min-width: 768px) { .photo-duo { min-height: 390px; } }
-    .shot { position: relative; cursor: pointer; transform-style: preserve-3d; will-change: transform, opacity; }
-    .shot img {
-      width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 3px;
-      box-shadow: 0 30px 75px rgba(0,0,0,0.88), 0 0 0 1px var(--line);
-      transition: transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+    .site-loc {
+      font-size: 0.64rem; font-weight: 700; letter-spacing: 0.26em; text-transform: uppercase;
+      color: var(--g2);
     }
-    .shot:hover img { transform: scale(1.03); }
-    .shot-a { width: 74vw; max-width: 460px; height: 230px; z-index: 2; }
-    .shot-b { width: 56vw; max-width: 340px; height: 185px; z-index: 3; margin-left: -26vw; margin-top: 105px; }
+    .site-name {
+      font-family: var(--disp); font-size: clamp(1.45rem, 5vw, 2.3rem);
+      font-weight: 700; color: #fff; margin-top: 4px; line-height: 1.08;
+    }
+
+    /* Scattered Dual-Photo 3D Layering (Zero Box Containers) */
+    .photo-duo {
+      position: relative;
+      min-height: 310px;
+      display: flex; align-items: center;
+      perspective: 1200px;
+    }
+    @media (min-width: 768px) {
+      .photo-duo { min-height: 410px; }
+    }
+
+    .shot {
+      position: relative; cursor: pointer;
+      transform-style: preserve-3d;
+      will-change: transform, opacity;
+    }
+    .shot img {
+      width: 100%; height: 100%; object-fit: cover; display: block;
+      box-shadow: 0 32px 80px rgba(0, 0, 0, 0.88), 0 0 0 1px rgba(213, 176, 99, 0.25);
+      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), filter 0.4s;
+    }
+    .shot:hover img { filter: brightness(1.06); transform: scale(1.03); }
+
+    /* Lead Photo + Offset Secondary Photo */
+    .shot-a {
+      width: 74vw; max-width: 460px; height: 240px; z-index: 2;
+    }
+    .shot-b {
+      width: 56vw; max-width: 340px; height: 195px; z-index: 3;
+      margin-left: -26vw; margin-top: 110px;
+    }
     .site-stage.align-right .photo-duo { justify-content: flex-end; }
     .site-stage.align-right .shot-a { order: 2; margin-left: -24vw; }
-    .site-stage.align-right .shot-b { order: 1; margin-left: 0; margin-top: 105px; }
+    .site-stage.align-right .shot-b { order: 1; margin-left: 0; margin-top: 110px; }
+
     @media (min-width: 768px) {
-      .shot-a { width: 42vw; max-width: 540px; height: 330px; }
-      .shot-b { width: 30vw; max-width: 390px; height: 250px; margin-left: -10vw; margin-top: 125px; }
+      .shot-a { width: 42vw; max-width: 540px; height: 340px; }
+      .shot-b { width: 30vw; max-width: 390px; height: 260px; margin-left: -10vw; margin-top: 130px; }
       .site-stage.align-right .shot-a { margin-left: -10vw; }
-      .site-stage.align-right .shot-b { margin-top: 125px; }
+      .site-stage.align-right .shot-b { margin-top: 130px; }
     }
 
-    /* CRAFT PAGE */
-    .craft-grid {
-      display: grid; grid-template-columns: 1fr; gap: 18px; margin-top: 24px;
+    /* Signature Finale */
+    .finale {
+      min-height: 70vh;
+      display: flex; flex-direction: column; justify-content: center; align-items: flex-end; text-align: right;
+      padding: 60px 0 90px;
     }
-    @media (min-width: 768px) { .craft-grid { grid-template-columns: repeat(2, 1fr); gap: 22px; } }
-    .craft-item h3 { font-family: var(--disp); font-size: 1.15rem; color: var(--g1); margin-bottom: 6px; }
-    .craft-item p { font-size: 0.88rem; color: rgba(245, 243, 238, 0.78); line-height: 1.65; }
-
-    /* CONTACT PAGE */
-    .contact-grid {
-      display: grid; grid-template-columns: 1fr; gap: 22px; margin-top: 20px;
+    .sig-row {
+      display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; justify-content: flex-end;
     }
-    @media (min-width: 820px) { .contact-grid { grid-template-columns: 1fr 1fr; } }
-    .c-inp {
-      width: 100%; padding: 12px 14px; border-radius: 14px;
-      border: 1px solid var(--line); background: rgba(255,255,255,0.04);
-      color: #fff; font-size: 16px; outline: none; font-family: inherit;
+    .sig-btn {
+      padding: 12px 24px; border-radius: 999px; font-size: 0.74rem; font-weight: 800;
+      letter-spacing: 0.14em; text-transform: uppercase; text-decoration: none;
+      border: 1px solid var(--line); color: var(--g1);
+      transition: transform 0.2s;
     }
-    .c-inp:focus { border-color: var(--g1); }
-
-    /* Mobile Bottom Glass Dock */
-    .mob-dock {
-      position: fixed; bottom: calc(10px + env(safe-area-inset-bottom)); left: 14px; right: 14px; z-index: 95;
-      padding: 6px; border-radius: 999px;
-      background: var(--glass-strong); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
-      border: 1px solid var(--line); box-shadow: 0 16px 40px rgba(0,0,0,0.65);
-      display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px;
-    }
-    .mob-dock button {
-      background: none; border: 0; font-family: inherit; cursor: pointer;
-      padding: 9px 4px; border-radius: 999px; font-size: 0.68rem; font-weight: 800;
-      letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted);
-    }
-    .mob-dock button.active { background: var(--gold); color: #0A0B0E; }
-    @media (min-width: 768px) { .mob-dock { display: none; } }
+    .sig-btn.gold { background: var(--gold); color: #0A0B0E; border-color: transparent; }
+    .sig-btn:hover { transform: translateY(-2px); }
 
     /* Multi-Photo 3D Lightbox */
     .modal-backdrop {
       position: fixed; inset: 0; z-index: 500;
-      background: rgba(5, 6, 9, 0.94); backdrop-filter: blur(18px);
+      background: rgba(5, 6, 9, 0.94); backdrop-filter: blur(16px);
       display: none; align-items: center; justify-content: center; padding: 16px;
       perspective: 1400px;
     }
     .modal-backdrop.open { display: flex; }
-    .modal-view { max-width: 780px; width: 100%; animation: modal3dIn 0.45s cubic-bezier(0.16, 1, 0.3, 1); }
-    @keyframes modal3dIn { from { opacity: 0; transform: rotateX(14deg) scale(0.92); } to { opacity: 1; transform: rotateX(0) scale(1); } }
-    .modal-frame { position: relative; overflow: hidden; box-shadow: 0 36px 90px rgba(0,0,0,0.95), 0 0 0 1px var(--line); }
-    .modal-frame img { width: 100%; max-height: 70vh; object-fit: cover; display: block; }
+    .modal-view {
+      max-width: 780px; width: 100%;
+      animation: modal3dIn 0.48s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    @keyframes modal3dIn {
+      from { opacity: 0; transform: rotateX(16deg) scale(0.9) translateY(30px); }
+      to   { opacity: 1; transform: rotateX(0) scale(1) translateY(0); }
+    }
+    .modal-frame {
+      position: relative; overflow: hidden;
+      box-shadow: 0 36px 90px rgba(0, 0, 0, 0.95), 0 0 0 1px var(--line);
+    }
+    .modal-frame img {
+      width: 100%; max-height: 70vh; object-fit: cover; display: block;
+    }
     .lb-nav {
       position: absolute; top: 50%; transform: translateY(-50%);
       width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line);
-      background: rgba(10,11,14,0.75); color: var(--g1); font-size: 1.15rem; cursor: pointer;
+      background: rgba(10, 11, 14, 0.72); color: var(--g1); font-size: 1.1rem;
+      cursor: pointer; display: flex; align-items: center; justify-content: center;
+      backdrop-filter: blur(8px);
     }
-    .lb-prev { left: 10px; } .lb-next { right: 10px; }
-    .lb-dots { display: flex; gap: 6px; align-items: center; }
-    .lb-dot { width: 7px; height: 7px; border-radius: 50%; background: rgba(213,176,99,0.3); cursor: pointer; }
+    .lb-prev { left: 10px; }
+    .lb-next { right: 10px; }
+    .lb-dots {
+      display: flex; gap: 6px; align-items: center;
+    }
+    .lb-dot {
+      width: 7px; height: 7px; border-radius: 50%; background: rgba(213, 176, 99, 0.3);
+      cursor: pointer; transition: all 0.2s;
+    }
     .lb-dot.active { width: 20px; border-radius: 999px; background: var(--g1); }
   </style>
 </head>
 <body>
-  <!-- Meaningful 3D Carpenter Assets in Background -->
-  <div class="carpenter-3d-bg" aria-hidden="true">
-    <!-- 1. 3D Carpenter's Try-Square (90° Angle) -->
-    <svg class="asset-3d a-square" viewBox="0 0 160 160" fill="none" stroke="#D5B063" stroke-width="2">
-      <path d="M 22 20 L 140 20 L 140 42 L 48 42 L 48 142 L 22 142 Z" />
-      <line x1="48" y1="20" x2="48" y2="42" stroke-width="1.2" />
-      <line x1="66" y1="20" x2="66" y2="30" /><line x1="86" y1="20" x2="86" y2="30" /><line x1="106" y1="20" x2="106" y2="30" /><line x1="126" y1="20" x2="126" y2="30" />
-      <circle cx="35" cy="31" r="2.5" fill="#F6E3AB" />
-    </svg>
+  <div class="scroll-bar" id="scrollBar"></div>
 
-    <!-- 2. 3D Hinged Door Leaf & Frame -->
-    <svg class="asset-3d a-door" viewBox="0 0 140 200" fill="none" stroke="#D5B063" stroke-width="2">
-      <rect x="18" y="14" width="104" height="172" />
-      <rect x="30" y="26" width="80" height="148" stroke-width="1.3" />
-      <line x1="30" y1="100" x2="110" y2="100" stroke-width="1" stroke-dasharray="4 4" />
-      <circle cx="96" cy="102" r="4" fill="#F6E3AB" />
-      <rect x="14" y="42" width="6" height="14" fill="#D5B063" /><rect x="14" y="144" width="6" height="14" fill="#D5B063" />
-    </svg>
-
-    <!-- 3. 3D Hand Saw -->
-    <svg class="asset-3d a-saw" viewBox="0 0 200 100" fill="none" stroke="#D5B063" stroke-width="2">
-      <path d="M 16 26 L 46 22 L 54 70 L 22 72 Z" />
-      <rect x="25" y="34" width="14" height="24" rx="3" stroke-width="1.4" />
-      <path d="M 50 28 L 188 44 L 182 64 L 172 58 L 164 65 L 154 58 L 146 65 L 136 58 L 128 65 L 118 58 L 110 65 L 100 58 L 92 65 L 82 58 L 74 65 L 64 58 L 54 65 Z" />
-    </svg>
-
-    <!-- 4. 3D Wood Chisel -->
-    <svg class="asset-3d a-chisel" viewBox="0 0 120 120" fill="none" stroke="#D5B063" stroke-width="2">
-      <rect x="50" y="12" width="20" height="44" rx="7" />
-      <line x1="56" y1="56" x2="54" y2="96" /><line x1="64" y1="56" x2="66" y2="96" />
-      <polygon points="54,96 66,96 60,110" fill="rgba(213,176,99,0.25)" />
-    </svg>
-  </div>
-
-  <!-- Top Frosted Glass Nav -->
-  <header class="top-nav">
-    <a class="brand" onclick="goPage('home')">
+  <header class="top-mark">
+    <a href="#top" class="mark-link">
       <img src="./icons/logo.png" alt="Vish Contractors" />
       <span>VISH CONTRACTORS</span>
     </a>
-    <nav class="nav-links">
-      <button type="button" class="nav-btn active" data-page="home" onclick="goPage('home')">Home</button>
-      <button type="button" class="nav-btn" data-page="sites" onclick="goPage('sites')">Sites</button>
-      <button type="button" class="nav-btn" data-page="craft" onclick="goPage('craft')">Craft</button>
-      <button type="button" class="nav-btn" data-page="contact" onclick="goPage('contact')">Connect</button>
-    </nav>
-    <a href="tel:+919224263821" class="top-call">Call</a>
+    <a href="tel:+919224263821" class="top-call">+91 92242 63821</a>
   </header>
 
-  <main class="stage-wrap">
-    <!-- PAGE 1: HOME (Personal & Connectable) -->
-    <section id="page-home" class="view-page active">
-      <div class="home-hero in-view">
-        <div class="fly-left">
-          <div class="kicker">25 Years &bull; Mumbai &amp; MMR</div>
-          <h1 class="mega">Built <span class="script-acc">by</span> Hand.<br/>Trusted <span class="script-acc">by</span> Builders.</h1>
-          <p class="story-copy">
-            For over two and a half decades, <strong>Sanjay Vishwakarma</strong> has led Vish Contractors on the ground — measuring every frame, checking every joint, and standing behind every door and home we hand over.
-          </p>
-          <div class="home-actions">
-            <button type="button" class="btn gold" onclick="goPage('sites')">Explore Sites →</button>
-            <button type="button" class="btn" onclick="goPage('contact')">Talk to Sanjay</button>
-          </div>
-        </div>
-
-        <div class="glass-panel portrait-card fly-right">
-          <div class="portrait-top">
-            <img src="./icons/logo.png" alt="Sanjay Vishwakarma" />
-            <div>
-              <div style="font-family:var(--script);font-size:1.55rem;color:var(--g1);line-height:1;">Sanjay Vishwakarma</div>
-              <div style="font-size:0.74rem;color:var(--muted);margin-top:4px;">Founder &amp; Principal Contractor</div>
-            </div>
-          </div>
-          <div class="stat-row">
-            <div class="stat-pill"><strong>25+</strong><span>Years</span></div>
-            <div class="stat-pill"><strong>650+</strong><span>Doors</span></div>
-            <div class="stat-pill"><strong>4</strong><span>Active Hubs</span></div>
-          </div>
-          <div style="font-size:0.82rem;color:rgba(245,243,238,0.75);line-height:1.55;">
-            “Good carpentry isn’t hidden behind polish. It lives in how quietly a door shuts ten years later.”
-          </div>
-        </div>
+  <main id="top" class="flow">
+    <!-- Hero -->
+    <section class="hero in-view">
+      <div class="hero-25" id="hero25">25</div>
+      <div class="fly-left">
+        <div class="kicker">Mumbai &amp; MMR</div>
+        <h1 class="mega">25 Years <span class="script-acc">of</span><br/>Woodwork <span class="script-acc">&amp;</span> Doors.</h1>
+        <div class="owner-line">Sanjay Vishwakarma</div>
       </div>
     </section>
 
-    <!-- PAGE 2: SITES (8 Unique Photos Across 4 Locations) -->
-    <section id="page-sites" class="view-page">
-      <div style="margin-bottom:44px;" class="in-view">
-        <div class="fly-left">
-          <div class="kicker">Completed &amp; Ongoing</div>
-          <h2 class="mega" style="font-size:clamp(1.85rem,6.4vw,3.3rem);">Our <span class="script-acc">Sites</span> Across Mumbai.</h2>
-        </div>
-      </div>
-      <div class="sites-wrap" id="sitesWrap"></div>
-    </section>
+    <!-- Multi-Photo Sites (Photos Speak for Themselves) -->
+    <section class="sites-wrap" id="sitesWrap"></section>
 
-    <!-- PAGE 3: CRAFT (How We Work) -->
-    <section id="page-craft" class="view-page">
-      <div class="in-view">
-        <div class="fly-left">
-          <div class="kicker">The Discipline</div>
-          <h2 class="mega" style="font-size:clamp(1.85rem,6.4vw,3.3rem);">How We <span class="script-acc">Build.</span></h2>
-        </div>
-        <div class="craft-grid">
-          <div class="glass-panel craft-item">
-            <h3>🚪 Tower Doors &amp; Frames</h3>
-            <p>Floor-by-floor frame installation, flush &amp; laminated door hanging, mortise locks, handles, and builder handover verification.</p>
-          </div>
-          <div class="glass-panel craft-item">
-            <h3>🛋️ Residence Carpentry</h3>
-            <p>Floor-to-ceiling wardrobes, fluted walnut paneling, custom beds, TV consoles, and clean laminate edge finishing.</p>
-          </div>
-          <div class="glass-panel craft-item">
-            <h3>🍳 Kitchens &amp; Joinery</h3>
-            <p>Moisture-resistant marine-ply &amp; HDHMR kitchens, tall pantry cabinets, and precision soft-close hardware fitting.</p>
-          </div>
-          <div class="glass-panel craft-item">
-            <h3>✓ Sanjay’s Personal Check</h3>
-            <p>Before any site or apartment is closed, Sanjay personally inspects alignment, hardware smoothness, and finish.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- PAGE 4: CONNECT (Personal & Direct) -->
-    <section id="page-contact" class="view-page">
-      <div class="in-view">
-        <div class="fly-left">
-          <div class="kicker">Direct Line</div>
-          <h2 class="mega" style="font-size:clamp(1.85rem,6.4vw,3.3rem);">Connect <span class="script-acc">with</span> Sanjay.</h2>
-        </div>
-        <div class="contact-grid">
-          <div class="glass-panel" style="display:flex;flex-direction:column;justify-content:space-between;gap:18px;">
-            <div>
-              <div style="font-family:var(--script);font-size:1.75rem;color:var(--g1);">Sanjay Vishwakarma</div>
-              <div style="font-size:0.86rem;color:var(--muted);margin-top:4px;">Vish Contractors &bull; Mumbai &amp; MMR</div>
-              <p style="margin-top:14px;font-size:0.88rem;color:rgba(245,243,238,0.78);line-height:1.6;">
-                Planning a residential tower, apartment renovation, or commercial woodwork? Call directly or send your site location on WhatsApp.
-              </p>
-            </div>
-            <div style="display:flex;flex-wrap:wrap;gap:10px;">
-              <a href="tel:+919224263821" class="btn gold">+91 92242 63821</a>
-              <a href="https://wa.me/919224263821" target="_blank" rel="noopener" class="btn">WhatsApp</a>
-            </div>
-          </div>
-
-          <form class="glass-panel" style="display:flex;flex-direction:column;gap:12px;" onsubmit="sendWhatsApp(event)">
-            <div style="font-family:var(--disp);font-size:1rem;color:var(--g1);">Send Site Note</div>
-            <input id="qName" class="c-inp" type="text" placeholder="Your Name *" required />
-            <input id="qLoc" class="c-inp" type="text" placeholder="Site Location (e.g. Andheri, Bandra) *" required />
-            <input id="qMsg" class="c-inp" type="text" placeholder="Work (Doors / Home Interior / Kitchen)" />
-            <button type="submit" class="btn gold" style="width:100%;">Open WhatsApp →</button>
-          </form>
+    <!-- Signature -->
+    <section class="finale" id="finale">
+      <div class="fly-right">
+        <div class="kicker">Vish Contractors</div>
+        <h2 class="mega">Sanjay <span class="script-acc">Vishwakarma</span></h2>
+        <div class="sig-row">
+          <a href="tel:+919224263821" class="sig-btn gold">+91 92242 63821</a>
+          <a href="https://wa.me/919224263821" target="_blank" rel="noopener" class="sig-btn">WhatsApp</a>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Mobile Bottom Glass Dock -->
-  <nav class="mob-dock" aria-label="Mobile navigation">
-    <button type="button" class="active" data-page="home" onclick="goPage('home')">Home</button>
-    <button type="button" data-page="sites" onclick="goPage('sites')">Sites</button>
-    <button type="button" data-page="craft" onclick="goPage('craft')">Craft</button>
-    <button type="button" data-page="contact" onclick="goPage('contact')">Connect</button>
-  </nav>
-
-  <!-- Multi-Photo 3D Lightbox -->
   <div id="projModal" class="modal-backdrop" onclick="if(event.target===this) closeProjModal()">
     <div class="modal-view" ontouchstart="_lbX=event.touches[0].clientX" ontouchend="if(_lbX!==null){const dx=event.changedTouches[0].clientX-_lbX;if(Math.abs(dx)>40)stepLightbox(dx<0?1:-1);}_lbX=null;">
       <div class="modal-frame">
@@ -488,23 +316,47 @@
         <button type="button" class="lb-nav lb-prev" aria-label="Previous photo" onclick="stepLightbox(-1)">‹</button>
         <button type="button" class="lb-nav lb-next" aria-label="Next photo" onclick="stepLightbox(1)">›</button>
       </div>
-      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:14px;padding:12px 16px;border-radius:16px;background:var(--glass-strong);backdrop-filter:blur(16px);border:1px solid var(--line);">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:14px;">
         <div>
-          <div id="pmLoc" style="font-size:0.64rem;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--g2);"></div>
-          <div id="pmTitle" style="font-family:var(--disp);font-size:1.1rem;font-weight:700;color:#fff;margin-top:2px;"></div>
+          <div id="pmLoc" style="font-size:0.64rem;font-weight:700;letter-spacing:0.22em;text-transform:uppercase;color:var(--g2);"></div>
+          <div id="pmTitle" style="font-family:var(--disp);font-size:1.15rem;font-weight:700;color:#fff;margin-top:2px;"></div>
         </div>
         <div class="lb-dots" id="lbDots"></div>
-        <button type="button" class="btn" style="padding:8px 16px;" onclick="closeProjModal()">Close</button>
+        <button type="button" class="sig-btn" style="padding:8px 16px;" onclick="closeProjModal()">Close</button>
       </div>
     </div>
   </div>
 
   <script>
     const SITES = [
-      { id: 'andheri', location: 'Andheri West · 652+ Doors', title: 'Tower Doors', scriptWord: '& Frames', photos: ['./gallery/andheri-doors.jpg', './gallery/andheri-hallway.jpg'] },
-      { id: 'bandra',  location: 'Bandra West · Residence',   title: 'Walnut',      scriptWord: 'Interiors', photos: ['./gallery/bandra-wardrobe.jpg', './gallery/bandra-living.jpg'] },
-      { id: 'borivali',location: 'Borivali · Penthouse',     title: 'Kitchen',     scriptWord: '& Joinery', photos: ['./gallery/borivali-kitchen.jpg', './gallery/borivali-pantry.jpg'] },
-      { id: 'parel',   location: 'Lower Parel · Commercial', title: 'Executive',   scriptWord: 'Spaces',    photos: ['./gallery/parel-office.jpg', './gallery/parel-reception.jpg'] }
+      {
+        id: 'andheri',
+        location: 'Andheri West · 652+ Doors',
+        title: 'Tower Doors',
+        scriptWord: '& Frames',
+        photos: ['./gallery/andheri-doors.jpg', './gallery/andheri-hallway.jpg']
+      },
+      {
+        id: 'bandra',
+        location: 'Bandra West · Residence',
+        title: 'Walnut',
+        scriptWord: 'Interiors',
+        photos: ['./gallery/bandra-wardrobe.jpg', './gallery/bandra-living.jpg']
+      },
+      {
+        id: 'borivali',
+        location: 'Borivali · Penthouse',
+        title: 'Kitchen',
+        scriptWord: '& Joinery',
+        photos: ['./gallery/borivali-kitchen.jpg', './gallery/borivali-pantry.jpg']
+      },
+      {
+        id: 'parel',
+        location: 'Lower Parel · Commercial',
+        title: 'Executive',
+        scriptWord: 'Spaces',
+        photos: ['./gallery/parel-office.jpg', './gallery/parel-reception.jpg']
+      }
     ];
 
     function escapeHTML(s) {
@@ -516,33 +368,26 @@
       if (!wrap) return;
       wrap.innerHTML = SITES.map((s, idx) => {
         const right = idx % 2 === 1;
+        const headFly = right ? 'fly-right' : 'fly-left';
+        const shotAFly = right ? 'fly-right' : 'fly-left';
+        const shotBFly = right ? 'fly-left' : 'fly-right';
         return `
           <article class="site-stage ${right ? 'align-right' : ''}" data-site="${escapeHTML(s.id)}">
-            <div class="site-head ${right ? 'fly-right' : 'fly-left'}">
+            <div class="site-head ${headFly}">
               <div class="site-loc">${escapeHTML(s.location)}</div>
               <h2 class="site-name">${escapeHTML(s.title)} <span class="script-acc" style="color:var(--g1);">${escapeHTML(s.scriptWord)}</span></h2>
             </div>
             <div class="photo-duo">
-              <div class="shot shot-a ${right ? 'fly-right' : 'fly-left'}" data-depth="0.06" onclick="openLightbox('${escapeHTML(s.id)}', 0)">
+              <div class="shot shot-a ${shotAFly}" data-depth="0.06" onclick="openLightbox('${escapeHTML(s.id)}', 0)">
                 <img src="${escapeHTML(s.photos[0])}" alt="${escapeHTML(s.title)} 1" loading="lazy" />
               </div>
-              <div class="shot shot-b ${right ? 'fly-left' : 'fly-right'}" data-depth="-0.08" onclick="openLightbox('${escapeHTML(s.id)}', 1)">
+              <div class="shot shot-b ${shotBFly}" data-depth="-0.08" onclick="openLightbox('${escapeHTML(s.id)}', 1)">
                 <img src="${escapeHTML(s.photos[1])}" alt="${escapeHTML(s.title)} 2" loading="lazy" />
               </div>
             </div>
           </article>
         `;
       }).join('');
-    }
-
-    function goPage(pageId) {
-      const valid = ['home', 'sites', 'craft', 'contact'];
-      const target = valid.includes(pageId) ? pageId : 'home';
-      document.querySelectorAll('.view-page').forEach(p => p.classList.toggle('active', p.id === 'page-' + target));
-      document.querySelectorAll('[data-page]').forEach(b => b.classList.toggle('active', b.dataset.page === target));
-      try { history.replaceState(null, '', '#' + target); } catch (_) {}
-      window.scrollTo({ top: 0, behavior: 'instant' });
-      if (target === 'sites') observeSites();
     }
 
     let _lbSite = null, _lbIdx = 0, _lbX = null;
@@ -571,26 +416,26 @@
     }
     function closeProjModal() { document.getElementById('projModal').classList.remove('open'); }
 
-    function sendWhatsApp(e) {
-      e.preventDefault();
-      const name = document.getElementById('qName').value.trim();
-      const loc = document.getElementById('qLoc').value.trim();
-      const msg = document.getElementById('qMsg').value.trim();
-      window.open(`https://wa.me/919224263821?text=${encodeURIComponent(`Hello Sanjay ji,\nName: ${name}\nSite: ${loc}\nWork: ${msg || 'Site discussion'}`)}`, '_blank', 'noopener');
-      e.target.reset();
-    }
+    renderSites();
 
-    let _siteIo = null;
-    function observeSites() {
-      if (_siteIo) _siteIo.disconnect();
-      _siteIo = new IntersectionObserver((entries) => {
-        entries.forEach(en => { if (en.isIntersecting) en.target.classList.add('in-view'); });
-      }, { threshold: 0.14 });
-      document.querySelectorAll('#page-sites .site-stage').forEach(el => _siteIo.observe(el));
-    }
+    /* Out-of-frame scroll triggers */
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(en => {
+        if (en.isIntersecting) en.target.classList.add('in-view');
+      });
+    }, { threshold: 0.14 });
+    document.querySelectorAll('.site-stage, #finale').forEach(el => io.observe(el));
 
-    function onFrame() {
-      document.querySelectorAll('#page-sites.active .site-stage.in-view .shot').forEach(el => {
+    /* Scroll progress + 3D parallax depth on photos & giant 25 */
+    const bar = document.getElementById('scrollBar');
+    const hero25 = document.getElementById('hero25');
+    function onScrollFrame() {
+      const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      const p = Math.max(0, Math.min(1, window.scrollY / maxScroll));
+      if (bar) bar.style.width = (p * 100).toFixed(1) + '%';
+      if (hero25) hero25.style.transform = `translate3d(0, ${(window.scrollY * 0.18).toFixed(1)}px, 0)`;
+
+      document.querySelectorAll('.site-stage.in-view .shot').forEach(el => {
         const d = parseFloat(el.dataset.depth) || 0;
         const r = el.getBoundingClientRect();
         const off = (r.top + r.height / 2) - (window.innerHeight / 2);
@@ -599,13 +444,9 @@
         const ry = Math.max(-7, Math.min(7, off * (d > 0 ? 0.008 : -0.008)));
         el.style.transform = `translate3d(0, ${ty.toFixed(1)}px, 0) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`;
       });
-      requestAnimationFrame(onFrame);
+      requestAnimationFrame(onScrollFrame);
     }
-
-    renderSites();
-    const initialHash = (location.hash || '').replace('#', '');
-    if (['home', 'sites', 'craft', 'contact'].includes(initialHash)) goPage(initialHash);
-    requestAnimationFrame(onFrame);
+    requestAnimationFrame(onScrollFrame);
   </script>
 </body>
 </html>
