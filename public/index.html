@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/vish.css?v=2" />
+  <link rel="stylesheet" href="/assets/vish.css?v=3" />
 </head>
 <body>
   <div class="wrap">
@@ -27,9 +27,9 @@
         <span>Vish Contractors</span>
       </a>
       <nav class="top-nav" aria-label="Primary navigation">
-        <a href="/" class="active"><span class="nav-ico" data-ico="home"></span><span>Home</span></a>
-        <a href="/portfolio"><span class="nav-ico" data-ico="grid"></span><span>Portfolio</span></a>
-        <a href="/contact"><span class="nav-ico" data-ico="phone"></span><span>Contact</span></a>
+        <a href="/" class="active"><span data-ico="home"></span><span>Home</span></a>
+        <a href="/portfolio"><span data-ico="grid"></span><span>Portfolio</span></a>
+        <a href="/contact"><span data-ico="phone"></span><span>Contact</span></a>
       </nav>
       <a href="tel:+919224263821" class="phone-badge" aria-label="Call +91 92242 63821">
         <span class="phone-ico" data-ico="phone"></span>
@@ -37,84 +37,38 @@
       </a>
     </header>
 
-    <!-- Signature Collage Top Half -->
-    <section aria-label="Previous Work Showcase">
-      <div class="poster-top">
-        <button type="button" class="photo-card tile-tall" onclick="window.VishUI.openLightbox('andheri', 0)">
+    <!-- Asymmetric Split Hero: Brand Identity Left + 3-Photo Bento Showcase Right -->
+    <section class="hero-split">
+      <div>
+        <div class="hero-kicker"><span data-ico="check"></span><span>Sanjay Vishwakarma &bull; Est. 2001</span></div>
+        <h1 class="mega-brand">Vish<br/>Contractors</h1>
+        <p class="hero-sub">Full Home Furnishing, Painting, Electric Work &amp; High-Rise Woodwork delivered end-to-end across Mumbai and outstation sites.</p>
+        <div class="trade-icons" id="tradeChips"></div>
+        <div class="cta-row" style="justify-content:flex-start;">
+          <a href="/portfolio" class="btn-navy"><span data-ico="grid"></span><span>View Full Portfolio</span></a>
+          <a href="https://wa.me/919224263821" target="_blank" rel="noopener" class="btn-cream"><span data-ico="whatsapp"></span><span>WhatsApp Quote</span></a>
+        </div>
+      </div>
+
+      <div class="hero-mosaic" aria-label="Featured Site Work">
+        <button type="button" class="photo-card lead-card" onclick="window.VishUI.openLightbox('andheri', 0)">
           <img src="/gallery/andheri-doors.jpg" alt="Teak Frame and Flush Door Installation in Andheri West" />
           <span class="tile-zoom" data-ico="expand"></span>
           <span class="city-pill"><span data-ico="pin"></span><span>Andheri West</span></span>
         </button>
 
-        <div class="top-right-col">
-          <a href="/portfolio" class="qr-row" aria-label="Scan QR or click to open Our Previous Work portfolio">
-            <span class="qr-label">Our Previous<br/>Work:</span>
-            <span class="qr-box"><img src="/icons/portfolio-qr.svg" alt="QR Code to Vish Contractors Portfolio" /></span>
-          </a>
-
-          <button type="button" class="photo-card tile-wide" onclick="window.VishUI.openLightbox('bandra', 0)">
+        <div class="hero-mosaic-col">
+          <button type="button" class="photo-card stack-card" onclick="window.VishUI.openLightbox('bandra', 0)">
             <img src="/gallery/bandra-wardrobe.jpg" alt="Fluted Walnut Wardrobe in Bandra" />
             <span class="tile-zoom" data-ico="expand"></span>
             <span class="city-pill"><span data-ico="pin"></span><span>Bandra</span></span>
           </button>
+          <button type="button" class="photo-card stack-card" onclick="window.VishUI.openLightbox('borivali', 0)">
+            <img src="/gallery/borivali-kitchen.jpg" alt="Parallel Modular Kitchen in Borivali" />
+            <span class="tile-zoom" data-ico="expand"></span>
+            <span class="city-pill"><span data-ico="pin"></span><span>Borivali</span></span>
+          </button>
         </div>
-      </div>
-
-      <div class="poster-mid">
-        <button type="button" class="photo-card" onclick="window.VishUI.openLightbox('borivali', 0)">
-          <img src="/gallery/borivali-kitchen.jpg" alt="Parallel Modular Kitchen in Borivali" />
-          <span class="tile-zoom" data-ico="expand"></span>
-          <span class="city-pill"><span data-ico="pin"></span><span>Borivali</span></span>
-        </button>
-        <button type="button" class="photo-card" onclick="window.VishUI.openLightbox('parel', 0)">
-          <img src="/gallery/parel-reception.jpg" alt="Curved Reception Desk in Lower Parel" />
-          <span class="tile-zoom" data-ico="expand"></span>
-          <span class="city-pill"><span data-ico="pin"></span><span>Lower Parel</span></span>
-        </button>
-      </div>
-
-      <!-- Centerpiece Identity Hero -->
-      <div class="hero-focal">
-        <div class="focal-phone-row">
-          <a href="tel:+919224263821" class="phone-badge">
-            <span class="phone-ico" data-ico="phone"></span>
-            <span>+91 92242 63821</span>
-          </a>
-        </div>
-        <h1 class="mega-brand">Vish<br/>Contractors</h1>
-        <p class="hero-sub">Full Home Furnishing, Painting, Electric Work &amp; High-Rise Woodwork</p>
-        <div class="trade-icons" id="tradeChips"></div>
-        <div class="cta-row">
-          <a href="/portfolio" class="btn-navy"><span data-ico="grid"></span><span>View Portfolio</span></a>
-          <a href="https://wa.me/919224263821" target="_blank" rel="noopener" class="btn-cream"><span data-ico="whatsapp"></span><span>WhatsApp Quote</span></a>
-        </div>
-      </div>
-
-      <!-- Signature Collage Bottom Half -->
-      <div class="poster-twin">
-        <button type="button" class="photo-card" onclick="window.VishUI.openLightbox('andheri', 1)">
-          <img src="/gallery/andheri-hallway.jpg" alt="Aligned Door Frames in Andheri West" />
-          <span class="tile-zoom" data-ico="expand"></span>
-          <span class="city-pill"><span data-ico="pin"></span><span>Andheri Tower</span></span>
-        </button>
-        <button type="button" class="photo-card" onclick="window.VishUI.openLightbox('bandra', 1)">
-          <img src="/gallery/bandra-living.jpg" alt="Living Console and Paneling in Bandra" />
-          <span class="tile-zoom" data-ico="expand"></span>
-          <span class="city-pill"><span data-ico="pin"></span><span>Bandra Living</span></span>
-        </button>
-      </div>
-
-      <div class="poster-bottom" style="padding-bottom:36px;">
-        <button type="button" class="photo-card bottom-feature" onclick="window.VishUI.openLightbox('borivali', 1)">
-          <img src="/gallery/borivali-pantry.jpg" alt="Tall Pantry and Crockery Joinery in Borivali" />
-          <span class="tile-zoom" data-ico="expand"></span>
-          <span class="city-pill"><span data-ico="pin"></span><span>Borivali Pantry</span></span>
-        </button>
-        <button type="button" class="photo-card bottom-feature" onclick="window.VishUI.openLightbox('parel', 1)">
-          <img src="/gallery/parel-office.jpg" alt="Executive Cabin Woodwork in Lower Parel" />
-          <span class="tile-zoom" data-ico="expand"></span>
-          <span class="city-pill"><span data-ico="pin"></span><span>Lower Parel Office</span></span>
-        </button>
       </div>
     </section>
 
@@ -129,6 +83,18 @@
       </div>
       <div class="stat-grid" id="statGrid"></div>
       <div class="city-strip" id="cityStrip"></div>
+    </section>
+
+    <!-- Executed Sites Visual Showcase (All 4 Sites / 8 Photos) -->
+    <section class="sec">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">Our Previous Work</div>
+          <h2 class="sec-h">Executed Spaces.</h2>
+        </div>
+        <a href="/portfolio" class="btn-navy"><span data-ico="grid"></span><span>Filter Full Archive</span></a>
+      </div>
+      <div class="home-sites-grid" id="homeSitesGrid"></div>
     </section>
 
     <!-- Complete Turnkey Services -->
@@ -161,9 +127,31 @@
           <div class="kicker">Site Protocol</div>
           <h2 class="sec-h">How We Hand Over On Time.</h2>
         </div>
-        <a href="/portfolio" class="btn-navy"><span data-ico="grid"></span><span>Explore Executed Work</span></a>
       </div>
       <div class="tri-grid" id="procGrid"></div>
+    </section>
+
+    <!-- Direct Consultation + Portfolio QR Card Banner -->
+    <section class="sec" style="border-top:0;padding-top:8px;">
+      <div class="qr-banner">
+        <div>
+          <div class="kicker">Direct Line &bull; Sanjay Vishwakarma</div>
+          <h2>Planning a home or tower site?</h2>
+          <p>Speak directly for itemized room-by-room or per-door rates, or scan the QR on any phone to view our client portfolio.</p>
+          <div class="cta-row" style="justify-content:flex-start;margin-top:20px;">
+            <a href="tel:+919224263821" class="btn-cream" style="border-color:var(--cream);"><span data-ico="phone"></span><span>+91 92242 63821</span></a>
+            <a href="https://wa.me/919224263821" target="_blank" rel="noopener" class="btn-cream" style="background:transparent;color:var(--cream);border-color:rgba(251,246,230,0.45);"><span data-ico="whatsapp"></span><span>WhatsApp Chat</span></a>
+          </div>
+        </div>
+
+        <a href="/portfolio" class="qr-widget" aria-label="Scan QR or tap to view portfolio">
+          <div class="qr-box"><img src="/icons/portfolio-qr.svg" alt="Portfolio QR Code" /></div>
+          <div>
+            <strong>Our Previous Work</strong>
+            <span>Scan or tap to open<br/>Client Portfolio</span>
+          </div>
+        </a>
+      </div>
     </section>
 
     <footer class="foot">
@@ -178,7 +166,7 @@
     <a href="/contact"><span data-ico="phone"></span><span>Contact</span></a>
   </nav>
 
-  <script src="/assets/sites-data.js?v=2"></script>
+  <script src="/assets/sites-data.js?v=3"></script>
   <script>
     const D = window.VISH_DATA;
     const I = window.VISH_ICONS || {};
@@ -197,7 +185,7 @@
     ].map(t => `<span class="trade-chip">${I[t.ico] || ''}<span>${t.txt}</span></span>`).join('');
 
     document.getElementById('statGrid').innerHTML = D.stats.map(s => `
-      <div class="cream-card stat-card">
+      <div class="cream-card">
         <div class="ico-badge">${I[s.icon] || ''}</div>
         <div class="stat-val">${s.value}</div>
         <div class="stat-lbl">${s.label}</div>
@@ -207,6 +195,28 @@
     document.getElementById('cityStrip').innerHTML = D.cities.map(c =>
       `<span class="c-tag">${I.pin || ''}<span>${c}</span></span>`
     ).join('');
+
+    document.getElementById('homeSitesGrid').innerHTML = D.sites.map(s => `
+      <article class="cream-card site-mini">
+        <div class="site-mini-photos">
+          ${s.photos.map((p, idx) => `
+            <button type="button" class="photo-card" onclick="window.VishUI.openLightbox('${s.id}', ${idx})">
+              <img src="${p.src}" alt="${p.caption}" loading="lazy" />
+              <span class="tile-zoom">${I.expand || ''}</span>
+              <span class="city-pill">${I.pin || ''}<span>${p.pill}</span></span>
+            </button>
+          `).join('')}
+        </div>
+        <div class="site-mini-foot">
+          <div>
+            <div class="kicker">${s.num} &bull; ${s.catLabel}</div>
+            <div class="site-mini-title">${s.title}</div>
+            <div class="site-mini-sub">${s.metrics}</div>
+          </div>
+          <div class="ico-badge soft" style="margin-bottom:0;">${I[s.icon] || ''}</div>
+        </div>
+      </article>
+    `).join('');
 
     document.getElementById('srvGrid').innerHTML = D.services.map(s => `
       <article class="cream-card">
