@@ -1,4 +1,29 @@
-/* Shared verified data & UI utilities for Vish Contractors */
+/* Shared verified data, crisp SVG icon library & UI utilities for Vish Contractors */
+window.VISH_ICONS = {
+  phone: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.8 21 3 13.2 3 3.7c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.2 1.1l-2.3 2.2z"/></svg>',
+  whatsapp: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20.5l1.5-5.3A8.5 8.5 0 1 1 21 11.5z"/><path d="M9.5 9.2c.3-.5.7-.5 1-.2l1 1.2c.2.3.2.6 0 .9l-.5.7a6.4 6.4 0 0 0 2.7 2.7l.7-.5c.3-.2.6-.2.9 0l1.2 1c.3.3.3.7-.2 1-.7.5-1.6.7-2.6.4-2.5-.8-4.7-3-5.5-5.5-.3-1-.1-1.9.3-2.7z"/></svg>',
+  home: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/><path d="M9.5 20v-6h5v6"/></svg>',
+  grid: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>',
+  share: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>',
+  expand: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>',
+  pin: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s6-5.7 6-11a6 6 0 1 0-12 0c0 5.3 6 11 6 11z"/><circle cx="12" cy="10" r="2.2"/></svg>',
+  calendar: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/><path d="M8 14h3M13 14h3M8 17h3"/></svg>',
+  door: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21h16"/><path d="M6 21V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17"/><rect x="9" y="6" width="6" height="5" rx="0.5"/><circle cx="15" cy="14" r="1" fill="currentColor"/></svg>',
+  city: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V9l4-2v14"/><path d="M9 21V4l6-1v18"/><path d="M15 21v-9l4 1v8"/></svg>',
+  key: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="14.5" r="4.5"/><path d="M10.8 11.2L20 2M17 5l3 3M14.5 7.5l2.5 2.5"/></svg>',
+  wardrobe: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="17" rx="2"/><path d="M12 3v17M3 16h18M9 9v3M15 9v3M6 20v2M18 20v2"/></svg>',
+  kitchen: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="6" rx="1"/><path d="M9 3v6M15 3v6"/><rect x="3" y="13" width="18" height="8" rx="1"/><path d="M9 13v8M15 13v8M6 16h1M12 16h1M18 16h1"/></svg>',
+  paint: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="14" height="5" rx="1.5"/><path d="M17 6.5h2.5A1.5 1.5 0 0 1 21 8v2.2a1.5 1.5 0 0 1-1.1 1.45L11 14v7"/></svg>',
+  electric: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.7.5 1.2 1.3 1.3 2.1h4.4c.1-.8.6-1.6 1.3-2.1A6 6 0 0 0 12 3z"/><path d="M12 7.5l-1.5 2.5h3L12 12.5"/></svg>',
+  commercial: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M8 7h2M14 7h2M8 11h2M14 11h2M8 15h2M14 15h2M10 21v-3h4v3"/></svg>',
+  ruler: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3l5 5L8 21l-5-5L16 3z"/><path d="M13 6l2 2M10 9l2 2M7 12l2 2"/></svg>',
+  team: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 20a6 6 0 0 1 12 0"/><path d="M15 20a4.5 4.5 0 0 1 6-3.5"/></svg>',
+  check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"/><path d="M9 12l2.2 2.2L15.5 9.8"/></svg>',
+  artBench: '<svg viewBox="0 0 220 96" fill="none" stroke="#20253A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="16" y1="80" x2="204" y2="80" stroke-opacity="0.3"/><rect x="34" y="54" width="152" height="8" rx="2" fill="#E6DABB"/><line x1="52" y1="62" x2="52" y2="80"/><line x1="168" y1="62" x2="168" y2="80"/><rect x="76" y="42" width="44" height="12" rx="3" fill="#20253A"/><path d="M88 42l4-10h12l-2 10" fill="#FBF6E6"/><path d="M126 48c7-9 17-7 16 1-1 6-9 5-7 0" stroke="#20253A"/><rect x="150" y="34" width="20" height="20" rx="2" stroke-dasharray="3 3"/></svg>',
+  artTrades: '<svg viewBox="0 0 220 96" fill="none" stroke="#20253A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="48" cy="48" r="22" fill="#E6DABB"/><path d="M40 38v20M56 38v20M40 48h16"/><circle cx="110" cy="48" r="22" fill="#E6DABB"/><rect x="99" y="38" width="16" height="6" rx="1.5" fill="#20253A"/><path d="M115 41h4v6l-9 3v8"/><circle cx="172" cy="48" r="22" fill="#E6DABB"/><path d="M174 35l-9 14h8l-2 12 9-14h-8z" fill="#20253A"/><path d="M70 48h18M132 48h18" stroke-dasharray="3 3"/></svg>',
+  artTowers: '<svg viewBox="0 0 220 96" fill="none" stroke="#20253A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="16" y1="82" x2="204" y2="82" stroke-opacity="0.3"/><rect x="36" y="28" width="40" height="54" rx="3" fill="#E6DABB"/><rect x="86" y="16" width="48" height="66" rx="3" fill="#20253A"/><rect x="144" y="34" width="40" height="48" rx="3" fill="#E6DABB"/><rect x="96" y="26" width="10" height="14" rx="1" fill="#FBF6E6"/><rect x="114" y="26" width="10" height="14" rx="1" fill="#FBF6E6"/><rect x="96" y="48" width="10" height="14" rx="1" fill="#FBF6E6"/><rect x="114" y="48" width="10" height="14" rx="1" fill="#FBF6E6"/><rect x="103" y="68" width="14" height="14" rx="1" fill="#E6DABB"/></svg>'
+};
+
 window.VISH_DATA = {
   brand: 'Vish Contractors',
   founder: 'Sanjay Vishwakarma',
@@ -12,34 +37,38 @@ window.VISH_DATA = {
     'Malad', 'Lower Parel', 'Vasai', 'Surat', 'Mangalore', 'Bangalore'
   ],
   stats: [
-    { value: '25+ Yrs', label: 'Founded 2001' },
-    { value: '650+', label: 'Doors & Frames' },
-    { value: '11 Cities', label: 'Sites Delivered' },
-    { value: 'Turnkey', label: 'Furnishing to Paint' }
+    { value: '25+ Yrs', label: 'Founded 2001', icon: 'calendar' },
+    { value: '650+', label: 'Doors & Frames', icon: 'door' },
+    { value: '11 Cities', label: 'Sites Delivered', icon: 'city' },
+    { value: 'Turnkey', label: 'Furnishing to Paint', icon: 'key' }
   ],
   services: [
     {
       num: '01',
       tag: 'FURNISHING & CARPENTRY',
       title: 'Full Home Furnishing',
+      icon: 'wardrobe',
       short: 'Wardrobes, beds, fluted wall paneling, TV consoles, study units, main & bedroom doors crafted end-to-end.'
     },
     {
       num: '02',
       tag: 'KITCHENS & STORAGE',
       title: 'Modular Kitchens',
+      icon: 'kitchen',
       short: 'BWP marine-ply and HDHMR modular kitchens, tall pantries, crockery displays & soft-close hardware.'
     },
     {
       num: '03',
       tag: 'SURFACE FINISH',
       title: 'Painting & Polishing',
+      icon: 'paint',
       short: 'Smooth acrylic putty, luxury interior emulsions, textured walls, melamine & PU timber polish.'
     },
     {
       num: '04',
       tag: 'SITE WIRING & LIGHTS',
       title: 'Electric & Lighting Work',
+      icon: 'electric',
       short: 'Concealed copper wiring, modular switchboards, false-ceiling cove & profile strip integration.'
     }
   ],
@@ -47,16 +76,19 @@ window.VISH_DATA = {
     {
       year: '2001',
       title: 'Started at the Bench',
+      art: 'artBench',
       body: 'Sanjay Vishwakarma began crafting solid teak frames, custom furniture, and door hardware by hand.'
     },
     {
       year: '2012',
       title: 'Full-Home Multi-Trade Teams',
+      art: 'artTrades',
       body: 'Brought carpentry, polishing, painting, and concealed electrical work under one coordinated contractor.'
     },
     {
       year: 'Today',
       title: 'Mumbai & Outstation Sites',
+      art: 'artTowers',
       body: 'Delivered residences, high-rise 650+ door packages, and commercial offices across Mumbai, Vasai, Surat, Mangalore & Bangalore.'
     }
   ],
@@ -64,16 +96,19 @@ window.VISH_DATA = {
     {
       step: '01',
       title: 'Clear Scope & Rates',
+      icon: 'ruler',
       body: 'Room-by-room and per-door estimates agreed upfront before material or site work starts.'
     },
     {
       step: '02',
       title: 'Single Point Execution',
+      icon: 'team',
       body: 'Coordinated karigar teams across carpentry, painting, polishing, and electrical so timelines stay tight.'
     },
     {
       step: '03',
       title: "Sanjay's Final Check",
+      icon: 'check',
       body: 'Personal inspection of every hinge, shutter alignment, paint finish, and switch point prior to handover.'
     }
   ],
@@ -82,6 +117,7 @@ window.VISH_DATA = {
       id: 'andheri',
       num: '01',
       category: 'doors',
+      icon: 'door',
       pill: 'Andheri West',
       catLabel: 'High-Rise Doors & Frames',
       location: 'Andheri West · 652+ Doors',
@@ -97,6 +133,7 @@ window.VISH_DATA = {
       id: 'bandra',
       num: '02',
       category: 'furnishing',
+      icon: 'wardrobe',
       pill: 'Bandra',
       catLabel: 'Full Home Furnishing',
       location: 'Bandra West · Turnkey Home',
@@ -112,6 +149,7 @@ window.VISH_DATA = {
       id: 'borivali',
       num: '03',
       category: 'kitchens',
+      icon: 'kitchen',
       pill: 'Borivali',
       catLabel: 'Kitchen & Crockery',
       location: 'Borivali · Penthouse',
@@ -127,6 +165,7 @@ window.VISH_DATA = {
       id: 'parel',
       num: '04',
       category: 'commercial',
+      icon: 'commercial',
       pill: 'Lower Parel',
       catLabel: 'Commercial Fit-Out',
       location: 'Lower Parel · Office Suite',
@@ -265,9 +304,10 @@ window.VishUI = (function () {
     try {
       await navigator.clipboard.writeText(targetUrl);
       if (btnEl) {
-        const prev = btnEl.textContent;
-        btnEl.textContent = 'Link Copied';
-        setTimeout(() => { btnEl.textContent = prev; }, 2200);
+        const span = btnEl.querySelector('span') || btnEl;
+        const prev = span.textContent;
+        span.textContent = 'Link Copied';
+        setTimeout(() => { span.textContent = prev; }, 2200);
       }
     } catch (_) {}
   }

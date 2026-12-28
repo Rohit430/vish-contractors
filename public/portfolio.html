@@ -25,12 +25,12 @@
         <span>Vish Contractors</span>
       </a>
       <nav class="top-nav" aria-label="Primary navigation">
-        <a href="/">Home</a>
-        <a href="/portfolio" class="active">Portfolio</a>
-        <a href="/contact">Contact</a>
+        <a href="/"><span data-ico="home"></span><span>Home</span></a>
+        <a href="/portfolio" class="active"><span data-ico="grid"></span><span>Portfolio</span></a>
+        <a href="/contact"><span data-ico="phone"></span><span>Contact</span></a>
       </nav>
       <a href="tel:+919224263821" class="phone-badge" aria-label="Call +91 92242 63821">
-        <span class="phone-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.8 21 3 13.2 3 3.7c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.2 1.1l-2.3 2.2z"/></svg></span>
+        <span class="phone-ico" data-ico="phone"></span>
         <span>+91 92242 63821</span>
       </a>
     </header>
@@ -43,18 +43,14 @@
           <p class="lead" style="margin-top:8px;">Full Home Furnishing, Painting, Electric Work &amp; Tower Doors. Tap any photo to inspect full screen.</p>
         </div>
         <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
-          <button type="button" id="shareBtn" class="btn-cream" onclick="window.VishUI.sharePage(this, 'Vish Contractors Portfolio')">Share Link</button>
-          <a href="/contact" class="btn-navy">Request Quote</a>
+          <button type="button" id="shareBtn" class="btn-cream" onclick="window.VishUI.sharePage(this, 'Vish Contractors Portfolio')">
+            <span data-ico="share"></span><span>Share Link</span>
+          </button>
+          <a href="/contact" class="btn-navy"><span data-ico="whatsapp"></span><span>Request Quote</span></a>
         </div>
       </div>
 
-      <div class="filter-bar" id="workFilters">
-        <button type="button" class="filter-btn active" onclick="filterWork('all', this)">All Sites (4)</button>
-        <button type="button" class="filter-btn" onclick="filterWork('doors', this)">Doors &amp; Frames</button>
-        <button type="button" class="filter-btn" onclick="filterWork('furnishing', this)">Home Furnishing</button>
-        <button type="button" class="filter-btn" onclick="filterWork('kitchens', this)">Kitchens</button>
-        <button type="button" class="filter-btn" onclick="filterWork('commercial', this)">Commercial</button>
-      </div>
+      <div class="filter-bar" id="workFilters"></div>
     </section>
 
     <section class="case-stack" id="allSites"></section>
@@ -76,14 +72,34 @@
   </div>
 
   <nav class="mob-dock" aria-label="Mobile navigation">
-    <a href="/">Home</a>
-    <a href="/portfolio" class="active">Portfolio</a>
-    <a href="/contact">Contact</a>
+    <a href="/"><span data-ico="home"></span><span>Home</span></a>
+    <a href="/portfolio" class="active"><span data-ico="grid"></span><span>Portfolio</span></a>
+    <a href="/contact"><span data-ico="phone"></span><span>Contact</span></a>
   </nav>
 
   <script src="/assets/sites-data.js"></script>
   <script>
     const D = window.VISH_DATA;
+    const I = window.VISH_ICONS;
+
+    document.querySelectorAll('[data-ico]').forEach(el => {
+      const k = el.getAttribute('data-ico');
+      if (I[k]) el.innerHTML = I[k];
+    });
+
+    const FILTERS = [
+      { id: 'all', ico: 'grid', lbl: 'All Sites (4)' },
+      { id: 'doors', ico: 'door', lbl: 'Doors & Frames' },
+      { id: 'furnishing', ico: 'wardrobe', lbl: 'Home Furnishing' },
+      { id: 'kitchens', ico: 'kitchen', lbl: 'Kitchens' },
+      { id: 'commercial', ico: 'commercial', lbl: 'Commercial' }
+    ];
+
+    document.getElementById('workFilters').innerHTML = FILTERS.map((f, i) => `
+      <button type="button" class="filter-btn ${i === 0 ? 'active' : ''}" onclick="filterWork('${f.id}', this)">
+        ${I[f.ico]}<span>${f.lbl}</span>
+      </button>
+    `).join('');
 
     function filterWork(cat, btn) {
       if (btn) {
@@ -94,19 +110,23 @@
       document.getElementById('allSites').innerHTML = list.map(s => `
         <article class="case-panel">
           <div>
-            <div class="kicker">${s.num} &bull; ${s.catLabel}</div>
+            <div style="display:flex;align-items:center;gap:12px;margin-bottom:6px;">
+              <div class="ico-badge soft" style="margin-bottom:0;">${I[s.icon]}</div>
+              <div class="kicker">${s.num} &bull; ${s.catLabel}</div>
+            </div>
             <h2 class="case-title">${s.title}</h2>
             <p class="lead">${s.scope}</p>
             <div class="city-strip" style="margin-top:14px;">
-              <span class="c-tag" style="background:var(--cream);">${s.location}</span>
-              <span class="c-tag" style="background:var(--cream);">${s.metrics}</span>
+              <span class="c-tag" style="background:var(--cream);">${I.pin}<span>${s.location}</span></span>
+              <span class="c-tag" style="background:var(--cream);">${I.check}<span>${s.metrics}</span></span>
             </div>
           </div>
           <div class="case-pair">
             ${s.photos.map((p, idx) => `
               <button type="button" class="photo-card" onclick="window.VishUI.openLightbox('${s.id}', ${idx})">
                 <img src="${p.src}" alt="${p.caption}" loading="lazy" />
-                <span class="city-pill">${p.pill}</span>
+                <span class="tile-zoom">${I.expand}</span>
+                <span class="city-pill">${I.pin}<span>${p.pill}</span></span>
               </button>
             `).join('')}
           </div>
@@ -114,7 +134,9 @@
       `).join('');
     }
 
-    document.getElementById('portCities').innerHTML = D.cities.map(c => `<span class="c-tag">${c}</span>`).join('');
+    document.getElementById('portCities').innerHTML = D.cities.map(c =>
+      `<span class="c-tag">${I.pin}<span>${c}</span></span>`
+    ).join('');
     filterWork('all');
   </script>
 </body>

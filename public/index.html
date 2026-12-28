@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Vish Contractors — Full Home Furnishing, Painting, Electric Work &amp; Doors</title>
   <meta name="description" content="Vish Contractors, led by Sanjay Vishwakarma since 2001 — Full Home Furnishing, Painting, Electric Work, High-Rise Doors &amp; Modular Kitchens across Mumbai, Vasai, Surat, Mangalore &amp; Bangalore." />
-  <meta name="keywords" content="Vish Contractors, Sanjay Vishwakarma, Full Home Furnishing, Painting, Electric Work, carpenter contractor Mumbai, high rise door fixing" />
   <link rel="canonical" href="https://vishcontractors.web.app/" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://vishcontractors.web.app/" />
@@ -19,20 +18,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/assets/vish.css" />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "HomeAndConstructionBusiness",
-    "name": "Vish Contractors",
-    "url": "https://vishcontractors.web.app/",
-    "image": "https://vishcontractors.web.app/icons/logo.png",
-    "telephone": "+91-92242-63821",
-    "foundingDate": "2001",
-    "founder": { "@type": "Person", "name": "Sanjay Vishwakarma" },
-    "areaServed": ["Mumbai", "Andheri", "Bandra", "Borivali", "Dadar", "Malad", "Lower Parel", "Vasai", "Surat", "Mangalore", "Bangalore"],
-    "description": "Full Home Furnishing, Painting, Electric Work, Modular Kitchens, and 650+ High-Rise Tower Door Execution since 2001."
-  }
-  </script>
 </head>
 <body>
   <div class="wrap">
@@ -42,12 +27,12 @@
         <span>Vish Contractors</span>
       </a>
       <nav class="top-nav" aria-label="Primary navigation">
-        <a href="/" class="active">Home</a>
-        <a href="/portfolio">Portfolio</a>
-        <a href="/contact">Contact</a>
+        <a href="/" class="active"><span class="nav-ico" data-ico="home"></span><span>Home</span></a>
+        <a href="/portfolio"><span class="nav-ico" data-ico="grid"></span><span>Portfolio</span></a>
+        <a href="/contact"><span class="nav-ico" data-ico="phone"></span><span>Contact</span></a>
       </nav>
       <a href="tel:+919224263821" class="phone-badge" aria-label="Call +91 92242 63821">
-        <span class="phone-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.8 21 3 13.2 3 3.7c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.2 1.1l-2.3 2.2z"/></svg></span>
+        <span class="phone-ico" data-ico="phone"></span>
         <span>+91 92242 63821</span>
       </a>
     </header>
@@ -57,7 +42,8 @@
       <div class="poster-top">
         <button type="button" class="photo-card tile-tall" onclick="window.VishUI.openLightbox('andheri', 0)">
           <img src="/gallery/andheri-doors.jpg" alt="Teak Frame and Flush Door Installation in Andheri West" />
-          <span class="city-pill">Andheri West</span>
+          <span class="tile-zoom" data-ico="expand"></span>
+          <span class="city-pill"><span data-ico="pin"></span><span>Andheri West</span></span>
         </button>
 
         <div class="top-right-col">
@@ -68,7 +54,8 @@
 
           <button type="button" class="photo-card tile-wide" onclick="window.VishUI.openLightbox('bandra', 0)">
             <img src="/gallery/bandra-wardrobe.jpg" alt="Fluted Walnut Wardrobe in Bandra" />
-            <span class="city-pill">Bandra</span>
+            <span class="tile-zoom" data-ico="expand"></span>
+            <span class="city-pill"><span data-ico="pin"></span><span>Bandra</span></span>
           </button>
         </div>
       </div>
@@ -76,11 +63,13 @@
       <div class="poster-mid">
         <button type="button" class="photo-card" onclick="window.VishUI.openLightbox('borivali', 0)">
           <img src="/gallery/borivali-kitchen.jpg" alt="Parallel Modular Kitchen in Borivali" />
-          <span class="city-pill">Borivali</span>
+          <span class="tile-zoom" data-ico="expand"></span>
+          <span class="city-pill"><span data-ico="pin"></span><span>Borivali</span></span>
         </button>
         <button type="button" class="photo-card" onclick="window.VishUI.openLightbox('parel', 0)">
           <img src="/gallery/parel-reception.jpg" alt="Curved Reception Desk in Lower Parel" />
-          <span class="city-pill">Lower Parel</span>
+          <span class="tile-zoom" data-ico="expand"></span>
+          <span class="city-pill"><span data-ico="pin"></span><span>Lower Parel</span></span>
         </button>
       </div>
 
@@ -88,16 +77,16 @@
       <div class="hero-focal">
         <div class="focal-phone-row">
           <a href="tel:+919224263821" class="phone-badge">
-            <span class="phone-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.8 21 3 13.2 3 3.7c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.2 1.1l-2.3 2.2z"/></svg></span>
+            <span class="phone-ico" data-ico="phone"></span>
             <span>+91 92242 63821</span>
           </a>
         </div>
         <h1 class="mega-brand">Vish<br/>Contractors</h1>
         <p class="hero-sub">Full Home Furnishing, Painting, Electric Work &amp; High-Rise Woodwork</p>
-        <div class="hero-meta">Sanjay Vishwakarma &bull; Est. 2001 &bull; 25+ Years Experience</div>
+        <div class="trade-icons" id="tradeChips"></div>
         <div class="cta-row">
-          <a href="/portfolio" class="btn-navy">View Full Portfolio &rarr;</a>
-          <a href="https://wa.me/919224263821" target="_blank" rel="noopener" class="btn-cream">WhatsApp Quote</a>
+          <a href="/portfolio" class="btn-navy"><span data-ico="grid"></span><span>View Portfolio</span></a>
+          <a href="https://wa.me/919224263821" target="_blank" rel="noopener" class="btn-cream"><span data-ico="whatsapp"></span><span>WhatsApp Quote</span></a>
         </div>
       </div>
 
@@ -105,22 +94,26 @@
       <div class="poster-twin">
         <button type="button" class="photo-card" onclick="window.VishUI.openLightbox('andheri', 1)">
           <img src="/gallery/andheri-hallway.jpg" alt="Aligned Door Frames in Andheri West" />
-          <span class="city-pill">Andheri Tower</span>
+          <span class="tile-zoom" data-ico="expand"></span>
+          <span class="city-pill"><span data-ico="pin"></span><span>Andheri Tower</span></span>
         </button>
         <button type="button" class="photo-card" onclick="window.VishUI.openLightbox('bandra', 1)">
           <img src="/gallery/bandra-living.jpg" alt="Living Console and Paneling in Bandra" />
-          <span class="city-pill">Bandra Living</span>
+          <span class="tile-zoom" data-ico="expand"></span>
+          <span class="city-pill"><span data-ico="pin"></span><span>Bandra Living</span></span>
         </button>
       </div>
 
       <div class="poster-bottom" style="padding-bottom:36px;">
         <button type="button" class="photo-card bottom-feature" onclick="window.VishUI.openLightbox('borivali', 1)">
           <img src="/gallery/borivali-pantry.jpg" alt="Tall Pantry and Crockery Joinery in Borivali" />
-          <span class="city-pill">Borivali Pantry</span>
+          <span class="tile-zoom" data-ico="expand"></span>
+          <span class="city-pill"><span data-ico="pin"></span><span>Borivali Pantry</span></span>
         </button>
         <button type="button" class="photo-card bottom-feature" onclick="window.VishUI.openLightbox('parel', 1)">
           <img src="/gallery/parel-office.jpg" alt="Executive Cabin Woodwork in Lower Parel" />
-          <span class="city-pill">Lower Parel Office</span>
+          <span class="tile-zoom" data-ico="expand"></span>
+          <span class="city-pill"><span data-ico="pin"></span><span>Lower Parel Office</span></span>
         </button>
       </div>
     </section>
@@ -132,7 +125,7 @@
           <div class="kicker">Trusted Track Record</div>
           <h2 class="sec-h">Scale &amp; City Footprint.</h2>
         </div>
-        <a href="/contact" class="btn-cream">Book Site Visit</a>
+        <a href="/contact" class="btn-cream"><span data-ico="calendar"></span><span>Book Site Visit</span></a>
       </div>
       <div class="stat-grid" id="statGrid"></div>
       <div class="city-strip" id="cityStrip"></div>
@@ -150,7 +143,7 @@
       <div class="srv-grid" id="srvGrid"></div>
     </section>
 
-    <!-- 25-Year Journey -->
+    <!-- 25-Year Journey with Custom Vector Scenes -->
     <section class="sec">
       <div class="sec-head">
         <div>
@@ -168,7 +161,7 @@
           <div class="kicker">Site Protocol</div>
           <h2 class="sec-h">How We Hand Over On Time.</h2>
         </div>
-        <a href="/portfolio" class="btn-navy">Explore Executed Work &rarr;</a>
+        <a href="/portfolio" class="btn-navy"><span data-ico="grid"></span><span>Explore Executed Work</span></a>
       </div>
       <div class="tri-grid" id="procGrid"></div>
     </section>
@@ -180,36 +173,57 @@
   </div>
 
   <nav class="mob-dock" aria-label="Mobile navigation">
-    <a href="/" class="active">Home</a>
-    <a href="/portfolio">Portfolio</a>
-    <a href="/contact">Contact</a>
+    <a href="/" class="active"><span data-ico="home"></span><span>Home</span></a>
+    <a href="/portfolio"><span data-ico="grid"></span><span>Portfolio</span></a>
+    <a href="/contact"><span data-ico="phone"></span><span>Contact</span></a>
   </nav>
 
   <script src="/assets/sites-data.js"></script>
   <script>
     const D = window.VISH_DATA;
+    const I = window.VISH_ICONS;
+
+    document.querySelectorAll('[data-ico]').forEach(el => {
+      const k = el.getAttribute('data-ico');
+      if (I[k]) el.innerHTML = I[k];
+    });
+
+    document.getElementById('tradeChips').innerHTML = [
+      { ico: 'wardrobe', txt: 'Furnishing' },
+      { ico: 'kitchen', txt: 'Kitchens' },
+      { ico: 'paint', txt: 'Painting' },
+      { ico: 'electric', txt: 'Electric' },
+      { ico: 'door', txt: '650+ Doors' }
+    ].map(t => `<span class="trade-chip">${I[t.ico]}<span>${t.txt}</span></span>`).join('');
 
     document.getElementById('statGrid').innerHTML = D.stats.map(s => `
-      <div class="cream-card">
+      <div class="cream-card stat-card">
+        <div class="ico-badge">${I[s.icon]}</div>
         <div class="stat-val">${s.value}</div>
         <div class="stat-lbl">${s.label}</div>
       </div>
     `).join('');
 
     document.getElementById('cityStrip').innerHTML = D.cities.map(c =>
-      `<span class="c-tag">${c}</span>`
+      `<span class="c-tag">${I.pin}<span>${c}</span></span>`
     ).join('');
 
     document.getElementById('srvGrid').innerHTML = D.services.map(s => `
       <article class="cream-card">
-        <div class="kicker">${s.num} &bull; ${s.tag}</div>
-        <h3>${s.title}</h3>
+        <div class="srv-top">
+          <div class="ico-badge">${I[s.icon]}</div>
+          <div>
+            <div class="kicker">${s.num} &bull; ${s.tag}</div>
+            <h3>${s.title}</h3>
+          </div>
+        </div>
         <p>${s.short}</p>
       </article>
     `).join('');
 
     document.getElementById('journeyGrid').innerHTML = D.journey.map(j => `
       <article class="cream-card">
+        <div class="art-box">${I[j.art]}</div>
         <div class="kicker">${j.year}</div>
         <h3>${j.title}</h3>
         <p>${j.body}</p>
@@ -218,6 +232,7 @@
 
     document.getElementById('procGrid').innerHTML = D.process.map(p => `
       <article class="cream-card">
+        <div class="ico-badge soft">${I[p.icon]}</div>
         <div class="kicker">Step ${p.step}</div>
         <h3>${p.title}</h3>
         <p>${p.body}</p>

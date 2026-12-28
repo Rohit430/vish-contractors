@@ -22,12 +22,12 @@
         <span>Vish Contractors</span>
       </a>
       <nav class="top-nav" aria-label="Primary navigation">
-        <a href="/">Home</a>
-        <a href="/portfolio">Portfolio</a>
-        <a href="/contact" class="active">Contact</a>
+        <a href="/"><span data-ico="home"></span><span>Home</span></a>
+        <a href="/portfolio"><span data-ico="grid"></span><span>Portfolio</span></a>
+        <a href="/contact" class="active"><span data-ico="phone"></span><span>Contact</span></a>
       </nav>
       <a href="tel:+919224263821" class="phone-badge" aria-label="Call +91 92242 63821">
-        <span class="phone-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.8 21 3 13.2 3 3.7c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.2 1.1l-2.3 2.2z"/></svg></span>
+        <span class="phone-ico" data-ico="phone"></span>
         <span>+91 92242 63821</span>
       </a>
     </header>
@@ -38,16 +38,22 @@
         <h1 class="sec-h" style="font-size:clamp(2.2rem,6vw,3.4rem);margin-top:8px;">Sanjay Vishwakarma</h1>
         <p class="lead" style="margin-top:12px;">Full Home Furnishing, Painting, Electric Work &amp; High-Rise Tower Door Execution across Mumbai &amp; outstation cities.</p>
 
-        <div class="cta-row" style="justify-content:flex-start;">
-          <a href="tel:+919224263821" class="btn-navy">Call +91 92242 63821</a>
-          <a href="https://wa.me/919224263821" target="_blank" rel="noopener" class="btn-cream">Direct WhatsApp</a>
+        <div class="quick-tiles">
+          <a href="tel:+919224263821" class="q-tile">
+            <span class="ico-badge" data-ico="phone"></span>
+            <div><strong>+91 92242 63821</strong><span>Direct Phone Call</span></div>
+          </a>
+          <a href="https://wa.me/919224263821" target="_blank" rel="noopener" class="q-tile">
+            <span class="ico-badge" data-ico="whatsapp"></span>
+            <div><strong>WhatsApp Chat</strong><span>Photos &amp; Estimates</span></div>
+          </a>
         </div>
 
-        <div class="cream-card" style="margin-top:26px;display:flex;align-items:center;justify-content:space-between;gap:16px;">
+        <div class="cream-card" style="margin-top:18px;display:flex;align-items:center;justify-content:space-between;gap:16px;">
           <div>
             <div class="kicker">Shareable Link</div>
             <div style="font-family:var(--disp);font-size:1.2rem;font-weight:800;margin-top:4px;">Scan Portfolio QR</div>
-            <p style="font-size:0.84rem;color:var(--slate);margin-top:4px;">Show or scan right on site to open our project archive.</p>
+            <p style="font-size:0.84rem;color:var(--slate);margin-top:4px;">Scan or tap on site to open executed work photos.</p>
           </div>
           <a href="/portfolio" class="qr-box" style="width:92px;height:92px;">
             <img src="/icons/portfolio-qr.svg" alt="Portfolio QR Code" />
@@ -61,19 +67,20 @@
       </div>
 
       <div class="cream-card">
+        <div class="ico-badge soft" data-ico="ruler"></div>
         <div class="kicker">WhatsApp Site Brief</div>
         <h2 class="sec-h" style="font-size:1.75rem;margin-bottom:16px;">Request an Estimate.</h2>
         <form onsubmit="return window.VishUI.openWhatsAppInquiry(this)">
           <div class="v-field">
-            <label for="cName">Your Name / Firm</label>
+            <label for="cName"><span data-ico="team"></span><span>Your Name / Firm</span></label>
             <input id="cName" name="name" type="text" placeholder="Homeowner, Architect, or Builder name" required />
           </div>
           <div class="v-field">
-            <label for="cArea">Site City / Locality</label>
+            <label for="cArea"><span data-ico="pin"></span><span>Site City / Locality</span></label>
             <input id="cArea" name="area" type="text" placeholder="e.g. Bandra, Dadar, Andheri, Surat, Vasai, Bangalore" required />
           </div>
           <div class="v-field">
-            <label for="cScope">Work Scope</label>
+            <label for="cScope"><span data-ico="wardrobe"></span><span>Work Scope</span></label>
             <select id="cScope" name="scope">
               <option value="Full Home Furnishing (Woodwork + Turnkey)">Full Home Furnishing (Woodwork + Turnkey)</option>
               <option value="Complete Home: Furnishing + Painting + Electric">Complete Home: Furnishing + Painting + Electric</option>
@@ -84,10 +91,10 @@
             </select>
           </div>
           <div class="v-field">
-            <label for="cNotes">Site Notes (Optional)</label>
+            <label for="cNotes"><span data-ico="check"></span><span>Site Notes (Optional)</span></label>
             <textarea id="cNotes" name="details" rows="3" placeholder="Apartment configuration, door count, or target start month"></textarea>
           </div>
-          <button type="submit" class="btn-navy" style="width:100%;">Send Brief on WhatsApp &rarr;</button>
+          <button type="submit" class="btn-navy" style="width:100%;"><span data-ico="whatsapp"></span><span>Send Brief on WhatsApp</span></button>
         </form>
       </div>
     </section>
@@ -99,15 +106,20 @@
   </div>
 
   <nav class="mob-dock" aria-label="Mobile navigation">
-    <a href="/">Home</a>
-    <a href="/portfolio">Portfolio</a>
-    <a href="/contact" class="active">Contact</a>
+    <a href="/"><span data-ico="home"></span><span>Home</span></a>
+    <a href="/portfolio"><span data-ico="grid"></span><span>Portfolio</span></a>
+    <a href="/contact" class="active"><span data-ico="phone"></span><span>Contact</span></a>
   </nav>
 
   <script src="/assets/sites-data.js"></script>
   <script>
+    const I = window.VISH_ICONS;
+    document.querySelectorAll('[data-ico]').forEach(el => {
+      const k = el.getAttribute('data-ico');
+      if (I[k]) el.innerHTML = I[k];
+    });
     document.getElementById('contactCities').innerHTML = window.VISH_DATA.cities.map(c =>
-      `<span class="c-tag" style="background:var(--cream);">${c}</span>`
+      `<span class="c-tag" style="background:var(--cream);">${I.pin}<span>${c}</span></span>`
     ).join('');
   </script>
 </body>
