@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Portfolio — Vish Contractors | Executed Woodwork &amp; Sites</title>
+  <meta name="description" content="Explore executed sites by Vish Contractors across Andheri West, Bandra West, Borivali &amp; Lower Parel — high-rise doors, turnkey interiors, kitchens &amp; commercial fit-outs." />
+  <link rel="canonical" href="https://vishcontractors.web.app/portfolio" />
+  <meta property="og:title" content="Vish Contractors — Project Portfolio" />
+  <meta property="og:description" content="Andheri West (652+ Doors), Bandra West Residence, Borivali Penthouse &amp; Lower Parel Office Fit-Out." />
+  <meta property="og:image" content="https://vishcontractors.web.app/icons/logo.png" />
+  <meta name="theme-color" content="#08090B" />
+  <link rel="icon" href="./icons/logo.png" type="image/png" />
+  <link rel="apple-touch-icon" href="./icons/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/studio.css" />
+</head>
+<body>
+  <div class="scroll-bar" id="scrollBar"></div>
+
+  <main class="flow" style="padding-top:44px;">
+    <section class="fly-left in" style="margin-bottom:36px;">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:14px;">
+        <div>
+          <div class="kicker">Vish Contractors &bull; Est. 2001</div>
+          <h1 class="mega" style="font-size:clamp(2rem,7vw,3.6rem);">Client <span class="script-acc">Portfolio.</span></h1>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button type="button" id="shareBtn" class="btn" onclick="sharePortfolio()">Share Link</button>
+          <a href="https://wa.me/919224263821?text=Hello%20Sanjay%20ji%2C%20I%20saw%20your%20Vish%20Contractors%20portfolio%20and%20would%20like%20to%20discuss%20a%20site." target="_blank" rel="noopener" class="btn gold">Request Quote</a>
+        </div>
+      </div>
+
+      <div id="workFilters" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;">
+        <button type="button" class="btn gold" onclick="filterWork('all', this)">All Sites (4)</button>
+        <button type="button" class="btn" onclick="filterWork('doors', this)">Doors</button>
+        <button type="button" class="btn" onclick="filterWork('interiors', this)">Interiors</button>
+        <button type="button" class="btn" onclick="filterWork('kitchens', this)">Kitchens</button>
+        <button type="button" class="btn" onclick="filterWork('commercial', this)">Commercial</button>
+      </div>
+    </section>
+
+    <section class="sites-wrap" id="allSites"></section>
+  </main>
+
+  <nav class="float-dock" aria-label="Site navigation">
+    <a href="./index.html">Home</a>
+    <a href="./portfolio" class="active">Portfolio</a>
+    <a href="./contact.html">Contact</a>
+  </nav>
+
+  <script src="./assets/studio.js"></script>
+  <script>
+    function filterWork(cat, btn) {
+      document.querySelectorAll('#workFilters .btn').forEach(b => b.classList.remove('gold'));
+      if (btn) btn.classList.add('gold');
+      const list = cat === 'all' ? VISH_SITES : VISH_SITES.filter(s => s.category === cat);
+      renderSiteStages('allSites', list);
+    }
+
+    async function sharePortfolio() {
+      const shareData = {
+        title: 'Vish Contractors — Project Portfolio',
+        text: 'Executed Woodwork, High-Rise Doors & Interiors by Vish Contractors (Sanjay Vishwakarma)',
+        url: 'https://vishcontractors.web.app/portfolio'
+      };
+      if (navigator.share) {
+        try { await navigator.share(shareData); return; } catch (_) {}
+      }
+      try {
+        await navigator.clipboard.writeText(shareData.url);
+        const b = document.getElementById('shareBtn');
+        if (b) { b.textContent = 'Copied Link ✓'; setTimeout(() => { b.textContent = 'Share Link'; }, 2000); }
+      } catch (_) {}
+    }
+
+    renderSiteStages('allSites', VISH_SITES);
+  </script>
+</body>
+</html>

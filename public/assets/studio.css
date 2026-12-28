@@ -164,6 +164,53 @@ body {
 .btn.gold { background: var(--gold); color: #0B0A08; border-color: transparent; }
 .btn:hover { transform: translateY(-2px); }
 
+/* Homepage Architectural Info Grids */
+.stat-strip {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px;
+  margin-top: 26px; max-width: 560px;
+}
+.stat-cell {
+  padding: 14px 12px; border-radius: 18px 6px 18px 6px;
+  background: var(--glass); border: 1px solid var(--line);
+  backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+}
+.stat-cell strong {
+  display: block; font-family: var(--disp); font-size: clamp(1.15rem, 3.8vw, 1.6rem);
+  font-weight: 800; line-height: 1.05;
+  background: var(--gold); -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+}
+.stat-cell span {
+  display: block; margin-top: 4px; font-size: 0.65rem; font-weight: 700;
+  letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+}
+
+.cap-grid {
+  display: grid; grid-template-columns: 1fr; gap: 14px;
+}
+@media (min-width: 640px) { .cap-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 960px) { .cap-grid { grid-template-columns: repeat(4, 1fr); } }
+
+.cap-card {
+  padding: 22px 20px; border-radius: 24px 6px 24px 6px;
+  background: var(--glass); border: 1px solid var(--line);
+  backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+  box-shadow: 0 20px 46px rgba(0, 0, 0, 0.55);
+  transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s;
+}
+.cap-card:hover { transform: translateY(-4px); border-color: var(--g1); }
+.cap-num { font-family: var(--disp); font-size: 0.72rem; color: var(--g2); letter-spacing: 0.2em; margin-bottom: 10px; }
+.cap-card h3 { font-family: var(--disp); font-size: 1.05rem; color: #fff; margin-bottom: 6px; }
+.cap-card p { font-size: 0.82rem; color: var(--muted); line-height: 1.5; }
+
+.story-desc {
+  margin-top: 8px; font-size: 0.84rem; color: var(--muted); max-width: 38ch; line-height: 1.55;
+}
+.story-beat.flip .story-desc { margin-left: auto; }
+
+.assure-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+@media (min-width: 768px) { .assure-grid { grid-template-columns: repeat(3, 1fr); gap: 18px; } }
+.site-scope { font-size: 0.78rem; color: var(--muted); margin-top: 5px; }
+
 /* Animated Story Journey Scenes (Minimal Text + Expressive Character Vignettes) */
 .story-band {
   padding: 36px 0 80px;

@@ -5,6 +5,7 @@ const VISH_SITES = [
     title: 'Tower Doors',
     scriptWord: '& Frames',
     category: 'doors',
+    scope: 'Main, Bedroom & Bathroom Doors · Frames, Hinges & Mortise Hardware',
     photos: ['./gallery/andheri-doors.jpg', './gallery/andheri-hallway.jpg']
   },
   {
@@ -13,6 +14,7 @@ const VISH_SITES = [
     title: 'Walnut',
     scriptWord: 'Interiors',
     category: 'interiors',
+    scope: 'Floor-to-Ceiling Fluted Wardrobes, TV Console & Concealed Paneling',
     photos: ['./gallery/bandra-wardrobe.jpg', './gallery/bandra-living.jpg']
   },
   {
@@ -21,6 +23,7 @@ const VISH_SITES = [
     title: 'Kitchen',
     scriptWord: '& Joinery',
     category: 'kitchens',
+    scope: 'Marine-Ply & HDHMR Kitchen, Tall Pantry & Glass Crockery Joinery',
     photos: ['./gallery/borivali-kitchen.jpg', './gallery/borivali-pantry.jpg']
   },
   {
@@ -29,6 +32,7 @@ const VISH_SITES = [
     title: 'Executive',
     scriptWord: 'Spaces',
     category: 'commercial',
+    scope: 'Curved Reception Desk, Timber Acoustic Slats & Executive Cabins',
     photos: ['./gallery/parel-office.jpg', './gallery/parel-reception.jpg']
   }
 ];
@@ -141,6 +145,7 @@ function renderSiteStages(containerId, list = VISH_SITES) {
         <div class="site-head ${headFly}">
           <div class="site-loc">${escapeHTML(s.location)}</div>
           <h2 class="site-name">${escapeHTML(s.title)} <span class="script-acc" style="color:var(--g1);">${escapeHTML(s.scriptWord)}</span></h2>
+          ${s.scope ? `<div class="site-scope">${escapeHTML(s.scope)}</div>` : ''}
         </div>
         <div class="photo-duo">
           <div class="shot shot-a ${shotAFly}" data-depth="0.06" onclick="openLightbox('${escapeHTML(s.id)}', 0)">

@@ -7,6 +7,18 @@
       "**/.*",
       "**/node_modules/**"
     ],
+    "redirects": [
+      {
+        "source": "/work.html",
+        "destination": "/portfolio",
+        "type": 301
+      },
+      {
+        "source": "/work",
+        "destination": "/portfolio",
+        "type": 301
+      }
+    ],
     "headers": [
       {
         "source": "**/*.@(jpg|jpeg|gif|png|webp|svg|ico)",
