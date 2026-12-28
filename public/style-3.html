@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Vish Contractors — Studio 03 | Monograph Split</title>
+  <meta name="theme-color" content="#FAF9F6" />
+  <link rel="icon" href="./icons/logo.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FAF9F6;
+      --ink: #161614;
+      --olive: #3F4E3C;
+      --ochre: #B5843A;
+      --muted: #6C6B66;
+      --line: rgba(22, 22, 20, 0.12);
+      --serif: 'Fraunces', Georgia, serif;
+      --sans: 'DM Sans', sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { overflow-x: clip; }
+    body {
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--ink);
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 92px;
+    }
+    @media (min-width: 900px) { body { padding-bottom: 0; } }
+
+    .split-layout { display: grid; grid-template-columns: 1fr; }
+    @media (min-width: 900px) { .split-layout { grid-template-columns: 44% 56%; min-height: 100vh; } }
+
+    .left-pane {
+      padding: 28px 22px 36px;
+      border-bottom: 1px solid var(--line);
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    @media (min-width: 900px) {
+      .left-pane {
+        position: sticky; top: 0; height: 100vh;
+        padding: 44px 44px 86px; border-bottom: 0; border-right: 1px solid var(--line);
+      }
+    }
+
+    .tag { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--olive); }
+    .title {
+      font-family: var(--serif); font-size: clamp(2.2rem, 5.5vw, 3.7rem);
+      font-weight: 500; line-height: 1.02; margin: 14px 0;
+    }
+    .title em { font-style: italic; color: var(--ochre); }
+    .sub { font-size: 0.94rem; color: var(--muted); max-width: 38ch; line-height: 1.6; }
+
+    .chapters { margin-top: 26px; display: flex; flex-direction: column; gap: 10px; }
+    .chap {
+      display: flex; justify-content: space-between; align-items: baseline;
+      padding: 10px 0; border-bottom: 1px solid var(--line);
+      text-decoration: none; color: var(--ink); font-size: 0.88rem; font-weight: 500;
+      transition: padding-left 0.2s;
+    }
+    .chap:hover { padding-left: 8px; color: var(--olive); }
+    .chap span { font-size: 0.72rem; color: var(--muted); }
+
+    .contact-bar { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+    .btn {
+      padding: 11px 20px; border-radius: 999px; font-size: 0.78rem; font-weight: 700;
+      text-decoration: none; border: 1px solid var(--ink); color: var(--ink); transition: all 0.2s;
+    }
+    .btn.olive { background: var(--olive); color: #FAF9F6; border-color: var(--olive); }
+
+    .right-pane { padding: 24px 18px 96px; display: flex; flex-direction: column; gap: 40px; }
+    @media (min-width: 900px) { .right-pane { padding: 44px 44px 96px; gap: 60px; } }
+
+    .plate {
+      opacity: 0; transform: translateY(28px);
+      transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .plate.in { opacity: 1; transform: translateY(0); }
+    .plate-img { overflow: hidden; border-radius: 12px; aspect-ratio: 16 / 11; background: #EAE6DC; }
+    .plate-img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.65s ease; }
+    .plate:hover .plate-img img { transform: scale(1.03); }
+    .plate-foot {
+      display: flex; justify-content: space-between; align-items: baseline; margin-top: 10px;
+    }
+    .plate-foot strong { font-family: var(--serif); font-size: 1.25rem; font-weight: 500; }
+    .plate-foot span { font-size: 0.74rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em; }
+
+    .style-dock {
+      position: fixed; bottom: calc(12px + env(safe-area-inset-bottom)); left: 50%; transform: translateX(-50%);
+      z-index: 200; display: flex; gap: 4px; padding: 5px; border-radius: 999px;
+      background: rgba(22, 22, 20, 0.92); backdrop-filter: blur(14px);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.25);
+    }
+    .style-dock a {
+      padding: 8px 13px; border-radius: 999px; font-size: 0.7rem; font-weight: 700;
+      letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none;
+      color: rgba(250, 249, 246, 0.7); white-space: nowrap;
+    }
+    .style-dock a.active { background: #FAF9F6; color: #161614; }
+  </style>
+</head>
+<body>
+  <div class="split-layout">
+    <aside class="left-pane">
+      <div>
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:22px;">
+          <img src="./icons/logo.png" alt="Vish Contractors" style="width:34px;height:34px;border-radius:50%;object-fit:cover;border:1px solid var(--line);" />
+          <span class="tag">Vish Contractors &bull; Est. 2001</span>
+        </div>
+        <h1 class="title">Architectural Woodwork <em>by</em> Sanjay Vishwakarma.</h1>
+        <p class="sub">Twenty-five years turning raw timber into high-rise door systems, fluted walnut residences, modular kitchens, and quiet commercial spaces across Mumbai.</p>
+        <div class="chapters">
+          <a href="#p-andheri" class="chap"><span>01 / 04</span><strong>Andheri West Tower &mdash; 652 Doors</strong></a>
+          <a href="#p-bandra" class="chap"><span>02 / 04</span><strong>Bandra West &mdash; Walnut Residence</strong></a>
+          <a href="#p-borivali" class="chap"><span>03 / 04</span><strong>Borivali &mdash; Kitchen &amp; Pantry</strong></a>
+          <a href="#p-parel" class="chap"><span>04 / 04</span><strong>Lower Parel &mdash; Commercial Suite</strong></a>
+        </div>
+      </div>
+      <div class="contact-bar">
+        <a href="tel:+919224263821" class="btn olive">Call +91 92242 63821</a>
+        <a href="./portfolio" class="btn">All Projects</a>
+      </div>
+    </aside>
+
+    <main class="right-pane">
+      <article class="plate" id="p-andheri">
+        <div class="plate-img"><img src="./gallery/andheri-doors.jpg" alt="Andheri West Doors" /></div>
+        <div class="plate-foot"><strong>Andheri West Tower</strong><span>652+ Doors &amp; Frames</span></div>
+      </article>
+      <article class="plate" id="p-bandra">
+        <div class="plate-img"><img src="./gallery/bandra-wardrobe.jpg" alt="Bandra Residence" /></div>
+        <div class="plate-foot"><strong>Bandra West Residence</strong><span>Fluted Walnut Joinery</span></div>
+      </article>
+      <article class="plate" id="p-borivali">
+        <div class="plate-img"><img src="./gallery/borivali-kitchen.jpg" alt="Borivali Kitchen" /></div>
+        <div class="plate-foot"><strong>Borivali Penthouse</strong><span>Marine-Ply Kitchen</span></div>
+      </article>
+      <article class="plate" id="p-parel">
+        <div class="plate-img"><img src="./gallery/parel-reception.jpg" alt="Lower Parel" /></div>
+        <div class="plate-foot"><strong>Lower Parel Suite</strong><span>Reception &amp; Acoustic Slats</span></div>
+      </article>
+    </main>
+  </div>
+
+  <nav class="style-dock" aria-label="Switch Website Style">
+    <a href="./">Main</a>
+    <a href="./style-1">01 Linen</a>
+    <a href="./style-2">02 Bento</a>
+    <a href="./style-3" class="active">03 Split</a>
+  </nav>
+
+  <script>
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); }), { threshold: 0.12 });
+    document.querySelectorAll('.plate').forEach(el => io.observe(el));
+  </script>
+</body>
+</html>
