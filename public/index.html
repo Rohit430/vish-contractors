@@ -8,445 +8,64 @@
   <meta property="og:title" content="Vish Contractors" />
   <meta property="og:image" content="./icons/logo.png" />
   <meta name="theme-color" content="#0A0B0E" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <link rel="icon" href="./icons/logo.png" type="image/png" />
   <link rel="apple-touch-icon" href="./icons/logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --bg: #0A0B0E;
-      --ink: #F5F3EE;
-      --muted: #8B8E95;
-      --g1: #F5E1A4;
-      --g2: #D5B063;
-      --gold: linear-gradient(135deg, #F6E3AB 0%, #D5B063 54%, #9A722A 100%);
-      --line: rgba(213, 176, 99, 0.28);
-      --disp: 'Cinzel', Georgia, serif;
-      --script: 'Great Vibes', cursive;
-      --sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-    }
-
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; overflow-x: clip; }
-    body {
-      font-family: var(--sans);
-      background:
-        radial-gradient(circle at 82% 8%, rgba(213, 176, 99, 0.09) 0%, transparent 38%),
-        radial-gradient(circle at 14% 72%, rgba(213, 176, 99, 0.06) 0%, transparent 42%),
-        var(--bg);
-      color: var(--ink);
-      overflow-x: clip;
-      -webkit-font-smoothing: antialiased;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .scroll-bar {
-      position: fixed; top: 0; left: 0; height: 2px; width: 0%; z-index: 120;
-      background: var(--gold);
-    }
-
-    /* Unboxed Top Mark */
-    .top-mark {
-      position: fixed; top: calc(14px + env(safe-area-inset-top)); left: 18px; right: 18px;
-      z-index: 100; display: flex; align-items: center; justify-content: space-between;
-      pointer-events: none;
-    }
-    .mark-link {
-      pointer-events: auto; display: inline-flex; align-items: center; gap: 10px;
-      text-decoration: none;
-    }
-    .mark-link img {
-      width: 34px; height: 34px; border-radius: 50%; object-fit: cover;
-      border: 1px solid var(--g2);
-    }
-    .mark-link span {
-      font-family: var(--disp); font-size: 0.74rem; font-weight: 700; letter-spacing: 0.16em;
-      color: var(--g1);
-    }
-    .top-call {
-      pointer-events: auto; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.16em;
-      text-transform: uppercase; color: var(--g1); text-decoration: none;
-      border-bottom: 1px solid var(--line); padding-bottom: 2px;
-    }
-
-    /* Out-of-Frame 3D Entrances */
-    .fly-left {
-      opacity: 0;
-      transform: translate3d(-44vw, 36px, -120px) rotateY(20deg) rotateZ(-4deg);
-      transition: opacity 0.95s cubic-bezier(0.16, 1, 0.3, 1), transform 1.05s cubic-bezier(0.16, 1, 0.3, 1);
-      will-change: transform, opacity;
-    }
-    .fly-right {
-      opacity: 0;
-      transform: translate3d(44vw, 36px, -120px) rotateY(-20deg) rotateZ(4deg);
-      transition: opacity 0.95s cubic-bezier(0.16, 1, 0.3, 1), transform 1.05s cubic-bezier(0.16, 1, 0.3, 1);
-      will-change: transform, opacity;
-    }
-    .fly-up {
-      opacity: 0;
-      transform: translate3d(0, 110px, -90px) rotateX(16deg);
-      transition: opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1), transform 1s cubic-bezier(0.16, 1, 0.3, 1);
-      will-change: transform, opacity;
-    }
-    .in-view .fly-left,
-    .in-view .fly-right,
-    .in-view .fly-up,
-    .fly-left.in,
-    .fly-right.in,
-    .fly-up.in {
-      opacity: 1;
-      transform: translate3d(0, 0, 0) rotateY(0deg) rotateX(0deg) rotateZ(0deg);
-    }
-
-    .flow {
-      width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 20px;
-      perspective: 1400px;
-    }
-
-    /* Opening Scene */
-    .hero {
-      min-height: 92vh;
-      display: flex; flex-direction: column; justify-content: center;
-      position: relative; padding: 96px 0 48px;
-      perspective: 1400px;
-    }
-    .hero-25 {
-      position: absolute; right: -2vw; top: 18vh;
-      font-family: var(--disp); font-weight: 800; line-height: 0.85;
-      font-size: clamp(8rem, 32vw, 18rem);
-      background: linear-gradient(180deg, rgba(213, 176, 99, 0.14), transparent 82%);
-      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-      pointer-events: none; user-select: none;
-    }
-    .kicker {
-      font-size: 0.66rem; font-weight: 700; letter-spacing: 0.28em; text-transform: uppercase;
-      color: var(--g2); margin-bottom: 12px;
-    }
-    .mega {
-      font-family: var(--disp);
-      font-size: clamp(2.2rem, 8.8vw, 4.7rem);
-      font-weight: 800; line-height: 0.98; letter-spacing: 0.03em;
-      background: var(--gold); -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-    }
-    .script-acc {
-      font-family: var(--script); font-weight: 400; font-size: 1.28em;
-      letter-spacing: 0.01em; text-transform: none; display: inline-block; padding: 0 4px;
-    }
-    .owner-line {
-      margin-top: 14px; font-size: 1.55rem; color: var(--g1);
-      font-family: var(--script);
-    }
-
-    /* Multi-Photo Asymmetric Site Showcases */
-    .sites-wrap {
-      display: flex; flex-direction: column; gap: 110px;
-      padding: 40px 0 90px;
-    }
-    @media (min-width: 768px) {
-      .sites-wrap { gap: 150px; }
-    }
-
-    .site-stage {
-      position: relative;
-      display: flex; flex-direction: column; gap: 18px;
-      perspective: 1400px;
-    }
-    .site-stage.align-right .site-head { align-self: flex-end; text-align: right; }
-
-    .site-head {
-      max-width: 480px;
-      z-index: 4;
-    }
-    .site-loc {
-      font-size: 0.64rem; font-weight: 700; letter-spacing: 0.26em; text-transform: uppercase;
-      color: var(--g2);
-    }
-    .site-name {
-      font-family: var(--disp); font-size: clamp(1.45rem, 5vw, 2.3rem);
-      font-weight: 700; color: #fff; margin-top: 4px; line-height: 1.08;
-    }
-
-    /* Scattered Dual-Photo 3D Layering (Zero Box Containers) */
-    .photo-duo {
-      position: relative;
-      min-height: 310px;
-      display: flex; align-items: center;
-      perspective: 1200px;
-    }
-    @media (min-width: 768px) {
-      .photo-duo { min-height: 410px; }
-    }
-
-    .shot {
-      position: relative; cursor: pointer;
-      transform-style: preserve-3d;
-      will-change: transform, opacity;
-    }
-    .shot img {
-      width: 100%; height: 100%; object-fit: cover; display: block;
-      box-shadow: 0 32px 80px rgba(0, 0, 0, 0.88), 0 0 0 1px rgba(213, 176, 99, 0.25);
-      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), filter 0.4s;
-    }
-    .shot:hover img { filter: brightness(1.06); transform: scale(1.03); }
-
-    /* Lead Photo + Offset Secondary Photo */
-    .shot-a {
-      width: 74vw; max-width: 460px; height: 240px; z-index: 2;
-    }
-    .shot-b {
-      width: 56vw; max-width: 340px; height: 195px; z-index: 3;
-      margin-left: -26vw; margin-top: 110px;
-    }
-    .site-stage.align-right .photo-duo { justify-content: flex-end; }
-    .site-stage.align-right .shot-a { order: 2; margin-left: -24vw; }
-    .site-stage.align-right .shot-b { order: 1; margin-left: 0; margin-top: 110px; }
-
-    @media (min-width: 768px) {
-      .shot-a { width: 42vw; max-width: 540px; height: 340px; }
-      .shot-b { width: 30vw; max-width: 390px; height: 260px; margin-left: -10vw; margin-top: 130px; }
-      .site-stage.align-right .shot-a { margin-left: -10vw; }
-      .site-stage.align-right .shot-b { margin-top: 130px; }
-    }
-
-    /* Signature Finale */
-    .finale {
-      min-height: 70vh;
-      display: flex; flex-direction: column; justify-content: center; align-items: flex-end; text-align: right;
-      padding: 60px 0 90px;
-    }
-    .sig-row {
-      display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; justify-content: flex-end;
-    }
-    .sig-btn {
-      padding: 12px 24px; border-radius: 999px; font-size: 0.74rem; font-weight: 800;
-      letter-spacing: 0.14em; text-transform: uppercase; text-decoration: none;
-      border: 1px solid var(--line); color: var(--g1);
-      transition: transform 0.2s;
-    }
-    .sig-btn.gold { background: var(--gold); color: #0A0B0E; border-color: transparent; }
-    .sig-btn:hover { transform: translateY(-2px); }
-
-    /* Multi-Photo 3D Lightbox */
-    .modal-backdrop {
-      position: fixed; inset: 0; z-index: 500;
-      background: rgba(5, 6, 9, 0.94); backdrop-filter: blur(16px);
-      display: none; align-items: center; justify-content: center; padding: 16px;
-      perspective: 1400px;
-    }
-    .modal-backdrop.open { display: flex; }
-    .modal-view {
-      max-width: 780px; width: 100%;
-      animation: modal3dIn 0.48s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    @keyframes modal3dIn {
-      from { opacity: 0; transform: rotateX(16deg) scale(0.9) translateY(30px); }
-      to   { opacity: 1; transform: rotateX(0) scale(1) translateY(0); }
-    }
-    .modal-frame {
-      position: relative; overflow: hidden;
-      box-shadow: 0 36px 90px rgba(0, 0, 0, 0.95), 0 0 0 1px var(--line);
-    }
-    .modal-frame img {
-      width: 100%; max-height: 70vh; object-fit: cover; display: block;
-    }
-    .lb-nav {
-      position: absolute; top: 50%; transform: translateY(-50%);
-      width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line);
-      background: rgba(10, 11, 14, 0.72); color: var(--g1); font-size: 1.1rem;
-      cursor: pointer; display: flex; align-items: center; justify-content: center;
-      backdrop-filter: blur(8px);
-    }
-    .lb-prev { left: 10px; }
-    .lb-next { right: 10px; }
-    .lb-dots {
-      display: flex; gap: 6px; align-items: center;
-    }
-    .lb-dot {
-      width: 7px; height: 7px; border-radius: 50%; background: rgba(213, 176, 99, 0.3);
-      cursor: pointer; transition: all 0.2s;
-    }
-    .lb-dot.active { width: 20px; border-radius: 999px; background: var(--g1); }
-  </style>
+  <link rel="stylesheet" href="./assets/studio.css" />
 </head>
 <body>
   <div class="scroll-bar" id="scrollBar"></div>
 
-  <header class="top-mark">
-    <a href="#top" class="mark-link">
+  <header class="top-nav">
+    <a href="./index.html" class="brand">
       <img src="./icons/logo.png" alt="Vish Contractors" />
       <span>VISH CONTRACTORS</span>
     </a>
-    <a href="tel:+919224263821" class="top-call">+91 92242 63821</a>
+    <nav class="nav-links">
+      <a href="./index.html" class="active">Home</a>
+      <a href="./work.html">Work</a>
+      <a href="./craft.html">Craft</a>
+      <a href="./contact.html">Contact</a>
+    </nav>
+    <a href="tel:+919224263821" class="nav-cta">Call</a>
   </header>
 
-  <main id="top" class="flow">
-    <!-- Hero -->
-    <section class="hero in-view">
-      <div class="hero-25" id="hero25">25</div>
-      <div class="fly-left">
+  <main class="flow">
+    <section style="min-height:88vh;display:flex;flex-direction:column;justify-content:center;position:relative;padding:104px 0 40px;">
+      <div class="hero-25" id="hero25" style="right:-2vw;top:16vh;">25</div>
+      <div class="fly-left in">
         <div class="kicker">Mumbai &amp; MMR</div>
         <h1 class="mega">25 Years <span class="script-acc">of</span><br/>Woodwork <span class="script-acc">&amp;</span> Doors.</h1>
-        <div class="owner-line">Sanjay Vishwakarma</div>
+        <div style="margin-top:14px;font-family:var(--script);font-size:1.7rem;color:var(--g1);">Sanjay Vishwakarma</div>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;">
+          <a href="./work.html" class="btn gold">Explore Sites →</a>
+          <a href="./craft.html" class="btn">The Craft</a>
+        </div>
       </div>
     </section>
 
-    <!-- Multi-Photo Sites (Photos Speak for Themselves) -->
-    <section class="sites-wrap" id="sitesWrap"></section>
+    <!-- Featured Two Sites -->
+    <section class="sites-wrap" id="homeSites"></section>
 
-    <!-- Signature -->
-    <section class="finale" id="finale">
-      <div class="fly-right">
-        <div class="kicker">Vish Contractors</div>
-        <h2 class="mega">Sanjay <span class="script-acc">Vishwakarma</span></h2>
-        <div class="sig-row">
-          <a href="tel:+919224263821" class="sig-btn gold">+91 92242 63821</a>
-          <a href="https://wa.me/919224263821" target="_blank" rel="noopener" class="sig-btn">WhatsApp</a>
-        </div>
+    <section class="reveal-stage" style="padding:20px 0 80px;display:flex;justify-content:flex-end;">
+      <div class="fly-right" style="text-align:right;">
+        <a href="./work.html" class="btn gold">All 4 Sites →</a>
       </div>
     </section>
   </main>
 
-  <div id="projModal" class="modal-backdrop" onclick="if(event.target===this) closeProjModal()">
-    <div class="modal-view" ontouchstart="_lbX=event.touches[0].clientX" ontouchend="if(_lbX!==null){const dx=event.changedTouches[0].clientX-_lbX;if(Math.abs(dx)>40)stepLightbox(dx<0?1:-1);}_lbX=null;">
-      <div class="modal-frame">
-        <img id="pmImg" src="" alt="" />
-        <button type="button" class="lb-nav lb-prev" aria-label="Previous photo" onclick="stepLightbox(-1)">‹</button>
-        <button type="button" class="lb-nav lb-next" aria-label="Next photo" onclick="stepLightbox(1)">›</button>
-      </div>
-      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:14px;">
-        <div>
-          <div id="pmLoc" style="font-size:0.64rem;font-weight:700;letter-spacing:0.22em;text-transform:uppercase;color:var(--g2);"></div>
-          <div id="pmTitle" style="font-family:var(--disp);font-size:1.15rem;font-weight:700;color:#fff;margin-top:2px;"></div>
-        </div>
-        <div class="lb-dots" id="lbDots"></div>
-        <button type="button" class="sig-btn" style="padding:8px 16px;" onclick="closeProjModal()">Close</button>
-      </div>
-    </div>
-  </div>
+  <nav class="mob-dock" aria-label="Mobile navigation">
+    <a href="./index.html" class="active">Home</a>
+    <a href="./work.html">Work</a>
+    <a href="./craft.html">Craft</a>
+    <a href="./contact.html">Contact</a>
+  </nav>
 
+  <script src="./assets/studio.js"></script>
   <script>
-    const SITES = [
-      {
-        id: 'andheri',
-        location: 'Andheri West · 652+ Doors',
-        title: 'Tower Doors',
-        scriptWord: '& Frames',
-        photos: ['./gallery/andheri-doors.jpg', './gallery/andheri-hallway.jpg']
-      },
-      {
-        id: 'bandra',
-        location: 'Bandra West · Residence',
-        title: 'Walnut',
-        scriptWord: 'Interiors',
-        photos: ['./gallery/bandra-wardrobe.jpg', './gallery/bandra-living.jpg']
-      },
-      {
-        id: 'borivali',
-        location: 'Borivali · Penthouse',
-        title: 'Kitchen',
-        scriptWord: '& Joinery',
-        photos: ['./gallery/borivali-kitchen.jpg', './gallery/borivali-pantry.jpg']
-      },
-      {
-        id: 'parel',
-        location: 'Lower Parel · Commercial',
-        title: 'Executive',
-        scriptWord: 'Spaces',
-        photos: ['./gallery/parel-office.jpg', './gallery/parel-reception.jpg']
-      }
-    ];
-
-    function escapeHTML(s) {
-      return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-    }
-
-    function renderSites() {
-      const wrap = document.getElementById('sitesWrap');
-      if (!wrap) return;
-      wrap.innerHTML = SITES.map((s, idx) => {
-        const right = idx % 2 === 1;
-        const headFly = right ? 'fly-right' : 'fly-left';
-        const shotAFly = right ? 'fly-right' : 'fly-left';
-        const shotBFly = right ? 'fly-left' : 'fly-right';
-        return `
-          <article class="site-stage ${right ? 'align-right' : ''}" data-site="${escapeHTML(s.id)}">
-            <div class="site-head ${headFly}">
-              <div class="site-loc">${escapeHTML(s.location)}</div>
-              <h2 class="site-name">${escapeHTML(s.title)} <span class="script-acc" style="color:var(--g1);">${escapeHTML(s.scriptWord)}</span></h2>
-            </div>
-            <div class="photo-duo">
-              <div class="shot shot-a ${shotAFly}" data-depth="0.06" onclick="openLightbox('${escapeHTML(s.id)}', 0)">
-                <img src="${escapeHTML(s.photos[0])}" alt="${escapeHTML(s.title)} 1" loading="lazy" />
-              </div>
-              <div class="shot shot-b ${shotBFly}" data-depth="-0.08" onclick="openLightbox('${escapeHTML(s.id)}', 1)">
-                <img src="${escapeHTML(s.photos[1])}" alt="${escapeHTML(s.title)} 2" loading="lazy" />
-              </div>
-            </div>
-          </article>
-        `;
-      }).join('');
-    }
-
-    let _lbSite = null, _lbIdx = 0, _lbX = null;
-    function openLightbox(siteId, idx = 0) {
-      const s = SITES.find(x => x.id === siteId);
-      if (!s) return;
-      _lbSite = s;
-      _lbIdx = Math.max(0, Math.min(s.photos.length - 1, idx));
-      updateLightbox();
-      document.getElementById('projModal').classList.add('open');
-    }
-    function stepLightbox(delta) {
-      if (!_lbSite) return;
-      _lbIdx = (_lbIdx + delta + _lbSite.photos.length) % _lbSite.photos.length;
-      updateLightbox();
-    }
-    function updateLightbox() {
-      if (!_lbSite) return;
-      document.getElementById('pmImg').src = _lbSite.photos[_lbIdx];
-      document.getElementById('pmImg').alt = _lbSite.title;
-      document.getElementById('pmLoc').textContent = `${_lbSite.location} · ${_lbIdx + 1} / ${_lbSite.photos.length}`;
-      document.getElementById('pmTitle').textContent = `${_lbSite.title} ${_lbSite.scriptWord}`;
-      document.getElementById('lbDots').innerHTML = _lbSite.photos.map((_, i) =>
-        `<span class="lb-dot ${i === _lbIdx ? 'active' : ''}" onclick="_lbIdx=${i};updateLightbox();"></span>`
-      ).join('');
-    }
-    function closeProjModal() { document.getElementById('projModal').classList.remove('open'); }
-
-    renderSites();
-
-    /* Out-of-frame scroll triggers */
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach(en => {
-        if (en.isIntersecting) en.target.classList.add('in-view');
-      });
-    }, { threshold: 0.14 });
-    document.querySelectorAll('.site-stage, #finale').forEach(el => io.observe(el));
-
-    /* Scroll progress + 3D parallax depth on photos & giant 25 */
-    const bar = document.getElementById('scrollBar');
-    const hero25 = document.getElementById('hero25');
-    function onScrollFrame() {
-      const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
-      const p = Math.max(0, Math.min(1, window.scrollY / maxScroll));
-      if (bar) bar.style.width = (p * 100).toFixed(1) + '%';
-      if (hero25) hero25.style.transform = `translate3d(0, ${(window.scrollY * 0.18).toFixed(1)}px, 0)`;
-
-      document.querySelectorAll('.site-stage.in-view .shot').forEach(el => {
-        const d = parseFloat(el.dataset.depth) || 0;
-        const r = el.getBoundingClientRect();
-        const off = (r.top + r.height / 2) - (window.innerHeight / 2);
-        const ty = off * d;
-        const rx = Math.max(-7, Math.min(7, off * -0.01));
-        const ry = Math.max(-7, Math.min(7, off * (d > 0 ? 0.008 : -0.008)));
-        el.style.transform = `translate3d(0, ${ty.toFixed(1)}px, 0) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`;
-      });
-      requestAnimationFrame(onScrollFrame);
-    }
-    requestAnimationFrame(onScrollFrame);
+    renderSiteStages('homeSites', VISH_SITES.slice(0, 2));
   </script>
 </body>
 </html>

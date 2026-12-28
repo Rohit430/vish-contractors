@@ -3,95 +3,55 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Contact Sanjay Vishwakarma — Vish Contractors</title>
+  <title>Contact — Vish Contractors</title>
   <meta name="theme-color" content="#0A0B0E" />
   <link rel="icon" href="./icons/logo.png" type="image/png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css" />
-  <style>
-    .contact-grid {
-      display: grid; grid-template-columns: 1fr; gap: 26px; margin-top: 28px;
-    }
-    @media (min-width: 820px) { .contact-grid { grid-template-columns: 0.95fr 1.05fr; gap: 36px; align-items: start; } }
-    .c-form { display: flex; flex-direction: column; gap: 14px; }
-    .f-inp {
-      width: 100%; padding: 12px 14px; border-radius: 14px;
-      border: 1px solid var(--glass-border); background: rgba(255, 255, 255, 0.04);
-      color: var(--ink); font-size: 16px; outline: none; font-family: inherit;
-    }
-    .f-inp:focus { border-color: var(--gold-1); background: rgba(255, 255, 255, 0.08); }
-    .chip-row { display: flex; flex-wrap: wrap; gap: 8px; }
-    .c-chip {
-      padding: 7px 14px; border-radius: 999px; font-size: 0.72rem; font-weight: 700;
-      background: rgba(255,255,255,0.04); color: var(--muted); border: 1px solid var(--glass-border);
-      cursor: pointer; transition: all 0.16s;
-    }
-    .c-chip.active { background: var(--gold-grad); color: #0A0B0E; border-color: transparent; }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/studio.css" />
 </head>
 <body>
-  <main class="page-shell">
-    <section class="reveal-stage in-view">
-      <div class="fly-left">
-        <div class="kicker">Mumbai &amp; MMR &bull; Site Visits</div>
-        <h1 class="mega">Walk <span class="script-acc">Your</span> Site<br/>with Sanjay.</h1>
-        <p class="lead">Call directly or send your building location and scope on WhatsApp — no sales desk, you speak straight with Sanjay Vishwakarma.</p>
-      </div>
-    </section>
+  <div class="scroll-bar" id="scrollBar"></div>
 
-    <section class="contact-grid reveal-stage in-view">
-      <div class="glass-plate fly-left">
-        <div class="kicker">Principal Contractor</div>
-        <div style="font-family:var(--script);font-size:2rem;color:var(--gold-1);line-height:1.15;">Sanjay Vishwakarma</div>
-        <div style="font-size:0.86rem;color:var(--muted);margin:6px 0 20px;">Vish Contractors &bull; 25+ Years Experience</div>
-        <div style="display:flex;flex-direction:column;gap:12px;">
-          <a href="tel:+919224263821" class="btn gold" style="width:100%;">Call +91 92242 63821</a>
-          <a href="https://wa.me/919224263821" target="_blank" rel="noopener" class="btn" style="width:100%;">Message on WhatsApp</a>
-        </div>
-        <div style="margin-top:20px;padding-top:16px;border-top:1px solid var(--glass-border);font-size:0.8rem;color:var(--muted);">
-          Service Areas: Andheri, Bandra, Borivali, Malad, Kandivali, Lower Parel, Thane &amp; MMR.
+  <header class="top-nav">
+    <a href="./index.html" class="brand">
+      <img src="./icons/logo.png" alt="Vish Contractors" />
+      <span>VISH CONTRACTORS</span>
+    </a>
+    <nav class="nav-links">
+      <a href="./index.html">Home</a>
+      <a href="./work.html">Work</a>
+      <a href="./craft.html">Craft</a>
+      <a href="./contact.html" class="active">Contact</a>
+    </nav>
+    <a href="tel:+919224263821" class="nav-cta">Call</a>
+  </header>
+
+  <main class="flow" style="min-height:86vh;display:flex;flex-direction:column;justify-content:center;padding-top:96px;">
+    <div class="glass-panel fly-up in" style="max-width:560px;align-self:center;width:100%;">
+      <div style="display:flex;align-items:center;gap:14px;margin-bottom:18px;">
+        <img src="./icons/logo.png" alt="Vish Contractors" style="width:54px;height:54px;border-radius:50%;border:1.5px solid var(--g2);object-fit:cover;" />
+        <div>
+          <div class="kicker" style="margin-bottom:2px;">Vish Contractors</div>
+          <div style="font-family:var(--script);font-size:1.75rem;color:var(--g1);line-height:1;">Sanjay Vishwakarma</div>
         </div>
       </div>
-
-      <form class="glass-plate c-form fly-right" onsubmit="sendWhatsAppNote(event)">
-        <div class="kicker" style="margin-bottom:0;">Send Site Details</div>
-        <div class="chip-row" id="workChips">
-          <button type="button" class="c-chip active" onclick="pickType(this, 'Doors & Frames')">Doors &amp; Frames</button>
-          <button type="button" class="c-chip" onclick="pickType(this, 'Full Home Woodwork')">Full Home</button>
-          <button type="button" class="c-chip" onclick="pickType(this, 'Modular Kitchen')">Kitchen</button>
-          <button type="button" class="c-chip" onclick="pickType(this, 'Commercial Fit-Out')">Commercial</button>
-        </div>
-        <input type="hidden" id="wType" value="Doors & Frames" />
-        <input id="wName" class="f-inp" type="text" placeholder="Your Name / Builder Firm *" required />
-        <input id="wLoc" class="f-inp" type="text" placeholder="Site Area (e.g. Andheri West) *" required />
-        <textarea id="wMsg" class="f-inp" rows="3" placeholder="Brief scope (e.g. 300 doors & frames, or 3 BHK woodwork)..."></textarea>
-        <button type="submit" class="btn gold" style="width:100%;">Open WhatsApp with Note →</button>
-      </form>
-    </section>
+      <div style="font-size:0.84rem;color:var(--muted);margin-bottom:22px;">Mumbai &amp; MMR &bull; 25 Years</div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;">
+        <a href="tel:+919224263821" class="btn gold">+91 92242 63821</a>
+        <a href="https://wa.me/919224263821" target="_blank" rel="noopener" class="btn">WhatsApp</a>
+      </div>
+    </div>
   </main>
 
-  <script src="./shared.js"></script>
-  <script>
-    mountChrome('contact');
-    initScrollMotion();
+  <nav class="mob-dock" aria-label="Mobile navigation">
+    <a href="./index.html">Home</a>
+    <a href="./work.html">Work</a>
+    <a href="./craft.html">Craft</a>
+    <a href="./contact.html" class="active">Contact</a>
+  </nav>
 
-    function pickType(btn, val) {
-      document.querySelectorAll('#workChips .c-chip').forEach(c => c.classList.remove('active'));
-      btn.classList.add('active');
-      document.getElementById('wType').value = val;
-    }
-    function sendWhatsAppNote(e) {
-      e.preventDefault();
-      const name = document.getElementById('wName').value.trim();
-      const loc = document.getElementById('wLoc').value.trim();
-      const type = document.getElementById('wType').value;
-      const msg = document.getElementById('wMsg').value.trim();
-      const txt = `Namaste Sanjay ji,\nName: ${name}\nWork: ${type}\nLocation: ${loc}\nNote: ${msg || 'Would like to discuss site work.'}`;
-      window.open(`https://wa.me/919224263821?text=${encodeURIComponent(txt)}`, '_blank', 'noopener');
-      e.target.reset();
-    }
-  </script>
+  <script src="./assets/studio.js"></script>
 </body>
 </html>
