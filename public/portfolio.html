@@ -3,80 +3,119 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Portfolio — Vish Contractors | Executed Woodwork &amp; Sites</title>
-  <meta name="description" content="Explore executed sites by Vish Contractors across Andheri West, Bandra West, Borivali &amp; Lower Parel — high-rise doors, turnkey interiors, kitchens &amp; commercial fit-outs." />
+  <title>Portfolio — Vish Contractors | Executed Sites</title>
+  <meta name="description" content="Explore executed sites by Vish Contractors across Andheri West, Bandra, Borivali &amp; Lower Parel — Doors, Home Furnishing, Modular Kitchens &amp; Commercial Fit-Outs." />
   <link rel="canonical" href="https://vishcontractors.web.app/portfolio" />
   <meta property="og:title" content="Vish Contractors — Project Portfolio" />
-  <meta property="og:description" content="Andheri West (652+ Doors), Bandra West Residence, Borivali Penthouse &amp; Lower Parel Office Fit-Out." />
+  <meta property="og:description" content="Full Home Furnishing, Painting, Electric Work &amp; High-Rise Doors by Sanjay Vishwakarma (+91 92242 63821)." />
   <meta property="og:image" content="https://vishcontractors.web.app/icons/logo.png" />
-  <meta name="theme-color" content="#08090B" />
-  <link rel="icon" href="./icons/logo.png" type="image/png" />
-  <link rel="apple-touch-icon" href="./icons/logo.png" />
+  <meta name="theme-color" content="#FBF6E6" />
+  <link rel="icon" href="/icons/logo.png" type="image/png" />
+  <link rel="apple-touch-icon" href="/icons/logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./assets/studio.css" />
+  <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/vish.css" />
 </head>
 <body>
-  <div class="scroll-bar" id="scrollBar"></div>
+  <div class="wrap">
+    <header class="topbar">
+      <a href="/" class="brand-link">
+        <img src="/icons/logo.png" alt="Vish Contractors" />
+        <span>Vish Contractors</span>
+      </a>
+      <nav class="top-nav" aria-label="Primary navigation">
+        <a href="/">Home</a>
+        <a href="/portfolio" class="active">Portfolio</a>
+        <a href="/contact">Contact</a>
+      </nav>
+      <a href="tel:+919224263821" class="phone-badge" aria-label="Call +91 92242 63821">
+        <span class="phone-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.8 21 3 13.2 3 3.7c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.2 1.1l-2.3 2.2z"/></svg></span>
+        <span>+91 92242 63821</span>
+      </a>
+    </header>
 
-  <main class="flow" style="padding-top:44px;">
-    <section class="fly-left in" style="margin-bottom:36px;">
-      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:14px;">
+    <section style="padding:32px 0 12px;">
+      <div class="sec-head" style="margin-bottom:0;">
         <div>
-          <div class="kicker">Vish Contractors &bull; Est. 2001</div>
-          <h1 class="mega" style="font-size:clamp(2rem,7vw,3.6rem);">Client <span class="script-acc">Portfolio.</span></h1>
+          <div class="kicker">Our Previous Work &bull; Est. 2001</div>
+          <h1 class="sec-h" style="font-size:clamp(2.1rem,6vw,3.4rem);">Client Portfolio.</h1>
+          <p class="lead" style="margin-top:8px;">Full Home Furnishing, Painting, Electric Work &amp; Tower Doors. Tap any photo to inspect full screen.</p>
         </div>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          <button type="button" id="shareBtn" class="btn" onclick="sharePortfolio()">Share Link</button>
-          <a href="https://wa.me/919224263821?text=Hello%20Sanjay%20ji%2C%20I%20saw%20your%20Vish%20Contractors%20portfolio%20and%20would%20like%20to%20discuss%20a%20site." target="_blank" rel="noopener" class="btn gold">Request Quote</a>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+          <button type="button" id="shareBtn" class="btn-cream" onclick="window.VishUI.sharePage(this, 'Vish Contractors Portfolio')">Share Link</button>
+          <a href="/contact" class="btn-navy">Request Quote</a>
         </div>
       </div>
 
-      <div id="workFilters" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;">
-        <button type="button" class="btn gold" onclick="filterWork('all', this)">All Sites (4)</button>
-        <button type="button" class="btn" onclick="filterWork('doors', this)">Doors</button>
-        <button type="button" class="btn" onclick="filterWork('interiors', this)">Interiors</button>
-        <button type="button" class="btn" onclick="filterWork('kitchens', this)">Kitchens</button>
-        <button type="button" class="btn" onclick="filterWork('commercial', this)">Commercial</button>
+      <div class="filter-bar" id="workFilters">
+        <button type="button" class="filter-btn active" onclick="filterWork('all', this)">All Sites (4)</button>
+        <button type="button" class="filter-btn" onclick="filterWork('doors', this)">Doors &amp; Frames</button>
+        <button type="button" class="filter-btn" onclick="filterWork('furnishing', this)">Home Furnishing</button>
+        <button type="button" class="filter-btn" onclick="filterWork('kitchens', this)">Kitchens</button>
+        <button type="button" class="filter-btn" onclick="filterWork('commercial', this)">Commercial</button>
       </div>
     </section>
 
-    <section class="sites-wrap" id="allSites"></section>
-  </main>
+    <section class="case-stack" id="allSites"></section>
 
-  <nav class="float-dock" aria-label="Site navigation">
-    <a href="./index.html">Home</a>
-    <a href="./portfolio" class="active">Portfolio</a>
-    <a href="./contact.html">Contact</a>
+    <section class="sec">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">Active Cities</div>
+          <h2 class="sec-h">Executed Across Regions.</h2>
+        </div>
+      </div>
+      <div class="city-strip" id="portCities"></div>
+    </section>
+
+    <footer class="foot">
+      <span>Sanjay Vishwakarma &bull; +91 92242 63821</span>
+      <span><a href="/" style="margin-right:16px;">Home</a><a href="/contact">Book Site Visit</a></span>
+    </footer>
+  </div>
+
+  <nav class="mob-dock" aria-label="Mobile navigation">
+    <a href="/">Home</a>
+    <a href="/portfolio" class="active">Portfolio</a>
+    <a href="/contact">Contact</a>
   </nav>
 
-  <script src="./assets/studio.js"></script>
+  <script src="/assets/sites-data.js"></script>
   <script>
+    const D = window.VISH_DATA;
+
     function filterWork(cat, btn) {
-      document.querySelectorAll('#workFilters .btn').forEach(b => b.classList.remove('gold'));
-      if (btn) btn.classList.add('gold');
-      const list = cat === 'all' ? VISH_SITES : VISH_SITES.filter(s => s.category === cat);
-      renderSiteStages('allSites', list);
-    }
-
-    async function sharePortfolio() {
-      const shareData = {
-        title: 'Vish Contractors — Project Portfolio',
-        text: 'Executed Woodwork, High-Rise Doors & Interiors by Vish Contractors (Sanjay Vishwakarma)',
-        url: 'https://vishcontractors.web.app/portfolio'
-      };
-      if (navigator.share) {
-        try { await navigator.share(shareData); return; } catch (_) {}
+      if (btn) {
+        document.querySelectorAll('#workFilters .filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
       }
-      try {
-        await navigator.clipboard.writeText(shareData.url);
-        const b = document.getElementById('shareBtn');
-        if (b) { b.textContent = 'Copied Link ✓'; setTimeout(() => { b.textContent = 'Share Link'; }, 2000); }
-      } catch (_) {}
+      const list = cat === 'all' ? D.sites : D.sites.filter(s => s.category === cat);
+      document.getElementById('allSites').innerHTML = list.map(s => `
+        <article class="case-panel">
+          <div>
+            <div class="kicker">${s.num} &bull; ${s.catLabel}</div>
+            <h2 class="case-title">${s.title}</h2>
+            <p class="lead">${s.scope}</p>
+            <div class="city-strip" style="margin-top:14px;">
+              <span class="c-tag" style="background:var(--cream);">${s.location}</span>
+              <span class="c-tag" style="background:var(--cream);">${s.metrics}</span>
+            </div>
+          </div>
+          <div class="case-pair">
+            ${s.photos.map((p, idx) => `
+              <button type="button" class="photo-card" onclick="window.VishUI.openLightbox('${s.id}', ${idx})">
+                <img src="${p.src}" alt="${p.caption}" loading="lazy" />
+                <span class="city-pill">${p.pill}</span>
+              </button>
+            `).join('')}
+          </div>
+        </article>
+      `).join('');
     }
 
-    renderSiteStages('allSites', VISH_SITES);
+    document.getElementById('portCities').innerHTML = D.cities.map(c => `<span class="c-tag">${c}</span>`).join('');
+    filterWork('all');
   </script>
 </body>
 </html>

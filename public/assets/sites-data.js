@@ -1,141 +1,141 @@
-/* Shared verified data & UI utilities for Vish Contractors multi-style websites */
+/* Shared verified data & UI utilities for Vish Contractors */
 window.VISH_DATA = {
   brand: 'Vish Contractors',
   founder: 'Sanjay Vishwakarma',
   since: '2001',
+  tagline: 'Full Home Furnishing, Painting, Electric Work',
   phoneDisplay: '+91 92242 63821',
   phoneHref: 'tel:+919224263821',
   waBase: 'https://wa.me/919224263821',
-  region: 'Mumbai & MMR',
+  cities: [
+    'Mumbai', 'Andheri', 'Bandra', 'Borivali', 'Dadar',
+    'Malad', 'Lower Parel', 'Vasai', 'Surat', 'Mangalore', 'Bangalore'
+  ],
   stats: [
     { value: '25+ Yrs', label: 'Founded 2001' },
     { value: '650+', label: 'Doors & Frames' },
-    { value: 'Mumbai', label: '& MMR Sites' }
+    { value: '11 Cities', label: 'Sites Delivered' },
+    { value: 'Turnkey', label: 'Furnishing to Paint' }
   ],
-  capabilities: [
+  services: [
     {
       num: '01',
-      tag: 'HIGH-RISE TOWERS',
-      title: 'Doors & Frames',
-      short: 'Main, bedroom & bathroom doors, teak frames, hinges, mortise locks & tower handover.',
-      deliverables: ['Teak & flush shutter fitting', 'Tower-wide frame alignment', 'Mortise locks, hinges & stoppers', 'Floor-by-floor builder handover'],
-      preview: '/gallery/andheri-hallway.jpg'
+      tag: 'FURNISHING & CARPENTRY',
+      title: 'Full Home Furnishing',
+      short: 'Wardrobes, beds, fluted wall paneling, TV consoles, study units, main & bedroom doors crafted end-to-end.'
     },
     {
       num: '02',
-      tag: 'RESIDENCES',
-      title: 'Turnkey Interiors',
-      short: 'Full apartment woodwork — floor-to-ceiling wardrobes, fluted wall paneling, TV consoles & veneer.',
-      deliverables: ['Floor-to-ceiling wardrobes', 'Fluted walnut & veneer walls', 'Custom beds & study units', 'Floating TV consoles'],
-      preview: '/gallery/bandra-wardrobe.jpg'
+      tag: 'KITCHENS & STORAGE',
+      title: 'Modular Kitchens',
+      short: 'BWP marine-ply and HDHMR modular kitchens, tall pantries, crockery displays & soft-close hardware.'
     },
     {
       num: '03',
-      tag: 'KITCHENS',
-      title: 'Modular Kitchens',
-      short: 'Moisture-resistant marine-ply & HDHMR kitchens, tall pantries, glass crockery & soft-close hardware.',
-      deliverables: ['BWP marine-ply & HDHMR carcass', 'Tall pantry pull-outs', 'Illuminated glass crockery', 'Soft-close channel systems'],
-      preview: '/gallery/borivali-kitchen.jpg'
+      tag: 'SURFACE FINISH',
+      title: 'Painting & Polishing',
+      short: 'Smooth acrylic putty, luxury interior emulsions, textured walls, melamine & PU timber polish.'
     },
     {
       num: '04',
-      tag: 'COMMERCIAL',
-      title: 'Commercial Fit-Outs',
-      short: 'Curved reception desks, acoustic timber slats, conference rooms & executive cabins on schedule.',
-      deliverables: ['Curved reception counters', 'Vertical acoustic timber slats', 'Conference & boardroom tables', 'Executive cabin paneling'],
-      preview: '/gallery/parel-reception.jpg'
+      tag: 'SITE WIRING & LIGHTS',
+      title: 'Electric & Lighting Work',
+      short: 'Concealed copper wiring, modular switchboards, false-ceiling cove & profile strip integration.'
     }
   ],
   journey: [
     {
       year: '2001',
-      title: 'At the Bench',
-      body: 'Sanjay Vishwakarma began at the workshop bench — planing solid teak by hand, cutting mortises, and learning tolerances that hold for decades.'
+      title: 'Started at the Bench',
+      body: 'Sanjay Vishwakarma began crafting solid teak frames, custom furniture, and door hardware by hand.'
     },
     {
       year: '2012',
-      title: 'Built Karigar Teams',
-      body: 'Expanded from hands-on craftsmanship to leading specialized teams delivering complete apartment woodwork across Bandra, Borivali, and suburban Mumbai.'
+      title: 'Full-Home Multi-Trade Teams',
+      body: 'Brought carpentry, polishing, painting, and concealed electrical work under one coordinated contractor.'
     },
     {
-      year: 'Today · 650+',
-      title: 'Tower & Turnkey Scale',
-      body: 'Executing 650+ door packages in residential high-rises alongside bespoke residences and commercial offices — personally inspected before handover.'
+      year: 'Today',
+      title: 'Mumbai & Outstation Sites',
+      body: 'Delivered residences, high-rise 650+ door packages, and commercial offices across Mumbai, Vasai, Surat, Mangalore & Bangalore.'
     }
   ],
   process: [
     {
       step: '01',
       title: 'Clear Scope & Rates',
-      body: 'Itemized room-by-room or per-door estimates agreed upfront before material or site mobilization.'
+      body: 'Room-by-room and per-door estimates agreed upfront before material or site work starts.'
     },
     {
       step: '02',
-      title: 'Daily Floor Tracking',
-      body: 'Dedicated teams for frames, shutters, hardware, and laminate finishing tracked floor-wise on site.'
+      title: 'Single Point Execution',
+      body: 'Coordinated karigar teams across carpentry, painting, polishing, and electrical so timelines stay tight.'
     },
     {
       step: '03',
       title: "Sanjay's Final Check",
-      body: 'Principal contractor walk-through checking every hinge, gap, polish edge, and lock prior to client handover.'
+      body: 'Personal inspection of every hinge, shutter alignment, paint finish, and switch point prior to handover.'
     }
   ],
-  areas: ['Andheri West & East', 'Bandra & Juhu', 'Borivali & Kandivali', 'Lower Parel & Worli', 'Malad & Goregaon', 'Thane & MMR'],
   sites: [
     {
       id: 'andheri',
       num: '01',
       category: 'doors',
-      catLabel: 'High-Rise Doors',
+      pill: 'Andheri West',
+      catLabel: 'High-Rise Doors & Frames',
       location: 'Andheri West · 652+ Doors',
       title: 'Andheri West Residential Tower',
-      scope: 'Main, Bedroom & Bathroom Doors · Teak Frames, Hinges & Mortise Hardware',
+      scope: 'Main, bedroom & bathroom door hanging, solid teak frames, hinges, mortise locks & tower handover.',
       metrics: '652+ Doors Installed',
       photos: [
-        { src: '/gallery/andheri-doors.jpg', caption: 'Teak Frame & Flush Door Installation' },
-        { src: '/gallery/andheri-hallway.jpg', caption: 'Aligned Corridor & Bedroom Door Frames' }
+        { src: '/gallery/andheri-doors.jpg', caption: 'Teak Frame & Flush Door Installation', pill: 'Andheri West' },
+        { src: '/gallery/andheri-hallway.jpg', caption: 'Aligned Corridor & Bedroom Door Frames', pill: 'Andheri Tower' }
       ]
     },
     {
       id: 'bandra',
       num: '02',
-      category: 'interiors',
-      catLabel: 'Turnkey Residence',
-      location: 'Bandra West · Residence',
+      category: 'furnishing',
+      pill: 'Bandra',
+      catLabel: 'Full Home Furnishing',
+      location: 'Bandra West · Turnkey Home',
       title: 'Bandra West Walnut Residence',
-      scope: 'Floor-to-Ceiling Fluted Wardrobes, Living Room TV Console & Concealed Paneling',
-      metrics: 'Full Home Turnkey Woodwork',
+      scope: 'Floor-to-ceiling fluted wardrobes, living room TV console, concealed paneling & warm lighting integration.',
+      metrics: 'Turnkey Furnishing + Lighting',
       photos: [
-        { src: '/gallery/bandra-wardrobe.jpg', caption: 'Full-Height Fluted Walnut Wardrobe' },
-        { src: '/gallery/bandra-living.jpg', caption: 'Living Room Console & Veneer Wall' }
+        { src: '/gallery/bandra-wardrobe.jpg', caption: 'Full-Height Fluted Walnut Wardrobe', pill: 'Bandra' },
+        { src: '/gallery/bandra-living.jpg', caption: 'Living Console, Wall Panel & Paint', pill: 'Bandra Living' }
       ]
     },
     {
       id: 'borivali',
       num: '03',
       category: 'kitchens',
-      catLabel: 'Kitchen & Pantry',
+      pill: 'Borivali',
+      catLabel: 'Kitchen & Crockery',
       location: 'Borivali · Penthouse',
       title: 'Borivali Penthouse Kitchen',
-      scope: 'Marine-Ply & HDHMR Kitchen, Tall Pantry & Illuminated Glass Crockery Joinery',
-      metrics: 'BWP Marine-Ply + Soft-Close',
+      scope: 'Moisture-resistant BWP marine-ply & HDHMR kitchen, tall pantry, illuminated glass crockery & soft-close fit-out.',
+      metrics: 'Marine-Ply + Profile Lighting',
       photos: [
-        { src: '/gallery/borivali-kitchen.jpg', caption: 'Parallel Modular Kitchen & Island Joinery' },
-        { src: '/gallery/borivali-pantry.jpg', caption: 'Custom Pantry & Glass Crockery Unit' }
+        { src: '/gallery/borivali-kitchen.jpg', caption: 'Parallel Modular Kitchen & Island', pill: 'Borivali' },
+        { src: '/gallery/borivali-pantry.jpg', caption: 'Tall Pantry & Illuminated Crockery Unit', pill: 'Borivali Pantry' }
       ]
     },
     {
       id: 'parel',
       num: '04',
       category: 'commercial',
+      pill: 'Lower Parel',
       catLabel: 'Commercial Fit-Out',
-      location: 'Lower Parel · Commercial',
+      location: 'Lower Parel · Office Suite',
       title: 'Lower Parel Executive Suite',
-      scope: 'Curved Reception Desk, Vertical Acoustic Timber Slats & Executive Cabins',
-      metrics: 'Executive Office Turnkey',
+      scope: 'Curved walnut reception counter, vertical acoustic timber slats, concealed electricals & executive cabins.',
+      metrics: 'Commercial Turnkey Fit-Out',
       photos: [
-        { src: '/gallery/parel-reception.jpg', caption: 'Curved Reception Desk & Timber Slats' },
-        { src: '/gallery/parel-office.jpg', caption: 'Executive Cabin & Acoustic Woodwork' }
+        { src: '/gallery/parel-reception.jpg', caption: 'Curved Reception Desk & Slats', pill: 'Lower Parel' },
+        { src: '/gallery/parel-office.jpg', caption: 'Executive Cabin & Acoustic Woodwork', pill: 'Lower Parel Office' }
       ]
     }
   ]
@@ -150,21 +150,21 @@ window.VishUI = (function () {
     if (document.getElementById('vishLightbox')) return;
     const style = document.createElement('style');
     style.textContent = `
-      .vlb-backdrop { position: fixed; inset: 0; z-index: 900; background: rgba(10, 10, 10, 0.92); backdrop-filter: blur(10px); display: none; align-items: center; justify-content: center; padding: 18px; }
+      .vlb-backdrop { position: fixed; inset: 0; z-index: 900; background: rgba(24, 28, 44, 0.92); backdrop-filter: blur(10px); display: none; align-items: center; justify-content: center; padding: 18px; }
       .vlb-backdrop.open { display: flex; }
-      .vlb-box { width: min(94vw, 860px); color: #fff; }
-      .vlb-frame { position: relative; border-radius: 12px; overflow: hidden; background: #141414; aspect-ratio: 16 / 10; display: flex; align-items: center; justify-content: center; }
+      .vlb-box { width: min(94vw, 860px); color: #FBF6E6; }
+      .vlb-frame { position: relative; border-radius: 22px; overflow: hidden; background: #141826; aspect-ratio: 16 / 10; display: flex; align-items: center; justify-content: center; }
       .vlb-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
-      .vlb-arrow { position: absolute; top: 50%; transform: translateY(-50%); width: 42px; height: 42px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.28); background: rgba(0,0,0,0.58); color: #fff; font-size: 22px; cursor: pointer; display: grid; place-items: center; }
+      .vlb-arrow { position: absolute; top: 50%; transform: translateY(-50%); width: 42px; height: 42px; border-radius: 999px; border: 1px solid rgba(251,246,230,0.32); background: rgba(32,37,58,0.72); color: #FBF6E6; font-size: 22px; cursor: pointer; display: grid; place-items: center; }
       .vlb-prev { left: 12px; }
       .vlb-next { right: 12px; }
       .vlb-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-top: 14px; }
-      .vlb-title { font-size: 1.05rem; font-weight: 700; }
-      .vlb-sub { font-size: 0.78rem; color: rgba(255,255,255,0.7); margin-top: 2px; }
-      .vlb-close { padding: 8px 18px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.35); background: transparent; color: #fff; font-weight: 600; font-size: 0.78rem; cursor: pointer; }
+      .vlb-title { font-family: 'League Spartan', sans-serif; font-size: 1.2rem; font-weight: 700; }
+      .vlb-sub { font-size: 0.82rem; color: rgba(251,246,230,0.76); margin-top: 2px; }
+      .vlb-close { padding: 9px 20px; border-radius: 999px; border: 1px solid rgba(251,246,230,0.4); background: transparent; color: #FBF6E6; font-weight: 700; font-size: 0.8rem; cursor: pointer; }
       .vlb-dots { display: flex; gap: 6px; }
-      .vlb-dot { width: 8px; height: 8px; border-radius: 999px; background: rgba(255,255,255,0.3); cursor: pointer; }
-      .vlb-dot.on { width: 22px; background: #fff; }
+      .vlb-dot { width: 8px; height: 8px; border-radius: 999px; background: rgba(251,246,230,0.32); cursor: pointer; }
+      .vlb-dot.on { width: 22px; background: #FBF6E6; }
     `;
     document.head.appendChild(style);
 
@@ -253,10 +253,10 @@ window.VishUI = (function () {
   }
 
   async function sharePage(btnEl, title, url) {
-    const targetUrl = url || window.location.href;
+    const targetUrl = url || 'https://vishcontractors.web.app/portfolio';
     const payload = {
       title: title || 'Vish Contractors — Project Portfolio',
-      text: 'Executed Woodwork, High-Rise Doors & Interiors by Vish Contractors (Sanjay Vishwakarma)',
+      text: 'Full Home Furnishing, Painting, Electric Work & Woodwork by Vish Contractors (Sanjay Vishwakarma)',
       url: targetUrl
     };
     if (navigator.share) {
@@ -276,15 +276,15 @@ window.VishUI = (function () {
     const fd = new FormData(form);
     const name = (fd.get('name') || '').toString().trim() || 'Client';
     const area = (fd.get('area') || '').toString().trim() || 'Mumbai / MMR';
-    const scope = (fd.get('scope') || '').toString().trim() || 'Carpentry / Interior Work';
+    const scope = (fd.get('scope') || '').toString().trim() || 'Full Home Furnishing';
     const details = (fd.get('details') || '').toString().trim();
     const lines = [
       'Hello Sanjay ji,',
       `Name: ${name}`,
-      `Site Location: ${area}`,
+      `Site City / Locality: ${area}`,
       `Work Scope: ${scope}`
     ];
-    if (details) lines.push(`Notes: ${details}`);
+    if (details) lines.push(`Details: ${details}`);
     const url = `${window.VISH_DATA.waBase}?text=${encodeURIComponent(lines.join('\n'))}`;
     window.open(url, '_blank', 'noopener');
     return false;
